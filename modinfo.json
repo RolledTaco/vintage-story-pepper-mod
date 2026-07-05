@@ -1,0 +1,13 @@
+﻿{
+    "type":  "code",
+    "modid":  "peppermod",
+    "name":  "Pepper Mod",
+    "authors":  [
+                    "RolledTaco"
+                ],
+    "description":  "Adds perennial pepper plants, pepper seeds, and pepper foods to Vintage Story.",
+    "version":  "0.1.0",
+    "dependencies":  {
+                         "game":  ""
+                     }
+}
