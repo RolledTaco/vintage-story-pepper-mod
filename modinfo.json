@@ -6,7 +6,7 @@
                     "RolledTaco"
                 ],
     "description":  "Adds perennial pepper plants, pepper seeds, and pepper foods to Vintage Story.",
-    "version":  "0.2.0",
+    "version":  "0.3.1",
     "dependencies":  {
                          "game":  "",
                          "survival": ""
