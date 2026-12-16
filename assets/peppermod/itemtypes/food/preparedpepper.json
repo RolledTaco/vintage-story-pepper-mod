@@ -17,40 +17,153 @@
         "serrano",
         "cayenne",
         "poblano",
-        "bell-pepper",
         "banana-pepper",
-        "ghost-pepper"
+        "ghost-pepper",
+        "bell-pepper",
+        "bell-pepper-red",
+        "bell-pepper-orange",
+        "bell-pepper-yellow"
       ]
     }
   ],
   "creativeinventory": {
     "general": [
-      "*"
+      "preparedpepper-baked-jalapeno",
+      "preparedpepper-baked-serrano",
+      "preparedpepper-baked-habanero",
+      "preparedpepper-dried-jalapeno",
+      "preparedpepper-dried-serrano",
+      "preparedpepper-dried-habanero",
+      "preparedpepper-baked-cayenne",
+      "preparedpepper-dried-cayenne",
+      "preparedpepper-baked-poblano",
+      "preparedpepper-dried-poblano",
+      "preparedpepper-baked-banana-pepper",
+      "preparedpepper-dried-banana-pepper",
+      "preparedpepper-baked-ghost-pepper",
+      "preparedpepper-dried-ghost-pepper",
+      "preparedpepper-baked-bell-pepper",
+      "preparedpepper-dried-bell-pepper",
+      "preparedpepper-baked-bell-pepper-red",
+      "preparedpepper-dried-bell-pepper-red",
+      "preparedpepper-baked-bell-pepper-orange",
+      "preparedpepper-dried-bell-pepper-orange",
+      "preparedpepper-baked-bell-pepper-yellow",
+      "preparedpepper-dried-bell-pepper-yellow"
     ],
     "items": [
-      "*"
+      "preparedpepper-baked-jalapeno",
+      "preparedpepper-baked-serrano",
+      "preparedpepper-baked-habanero",
+      "preparedpepper-dried-jalapeno",
+      "preparedpepper-dried-serrano",
+      "preparedpepper-dried-habanero",
+      "preparedpepper-baked-cayenne",
+      "preparedpepper-dried-cayenne",
+      "preparedpepper-baked-poblano",
+      "preparedpepper-dried-poblano",
+      "preparedpepper-baked-banana-pepper",
+      "preparedpepper-dried-banana-pepper",
+      "preparedpepper-baked-ghost-pepper",
+      "preparedpepper-dried-ghost-pepper",
+      "preparedpepper-baked-bell-pepper",
+      "preparedpepper-dried-bell-pepper",
+      "preparedpepper-baked-bell-pepper-red",
+      "preparedpepper-dried-bell-pepper-red",
+      "preparedpepper-baked-bell-pepper-orange",
+      "preparedpepper-dried-bell-pepper-orange",
+      "preparedpepper-baked-bell-pepper-yellow",
+      "preparedpepper-dried-bell-pepper-yellow"
     ]
   },
   "maxstacksize": 64,
   "nutritionPropsByType": {
-    "*-habanero": {
+    "preparedpepper-baked-jalapeno": {
       "satiety": 20,
-      "health": 0,
       "foodcategory": "Vegetable"
     },
-    "*-jalapeno": {
-      "satiety": 20,
-      "health": 0,
+    "preparedpepper-dried-jalapeno": {
+      "satiety": 10,
       "foodcategory": "Vegetable"
     },
-    "*-serrano": {
-      "satiety": 20,
-      "health": 0,
+    "preparedpepper-baked-habanero": {
+      "satiety": 15,
       "foodcategory": "Vegetable"
     },
-    "*": {
-      "satiety": 80,
-      "health": 0,
+    "preparedpepper-dried-habanero": {
+      "satiety": 8,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-baked-serrano": {
+      "satiety": 10,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-dried-serrano": {
+      "satiety": 5,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-baked-cayenne": {
+      "satiety": 10,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-dried-cayenne": {
+      "satiety": 5,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-baked-poblano": {
+      "satiety": 45,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-dried-poblano": {
+      "satiety": 25,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-baked-banana-pepper": {
+      "satiety": 25,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-dried-banana-pepper": {
+      "satiety": 15,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-baked-ghost-pepper": {
+      "satiety": 10,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-dried-ghost-pepper": {
+      "satiety": 5,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-baked-bell-pepper": {
+      "satiety": 60,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-dried-bell-pepper": {
+      "satiety": 30,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-baked-bell-pepper-red": {
+      "satiety": 60,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-dried-bell-pepper-red": {
+      "satiety": 30,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-baked-bell-pepper-orange": {
+      "satiety": 60,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-dried-bell-pepper-orange": {
+      "satiety": 30,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-baked-bell-pepper-yellow": {
+      "satiety": 60,
+      "foodcategory": "Vegetable"
+    },
+    "preparedpepper-dried-bell-pepper-yellow": {
+      "satiety": 30,
       "foodcategory": "Vegetable"
     }
   },
@@ -69,9 +182,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.4554793121425114,
-          "z": -0.0012871104150440312
+          "x": -0.00017595291137695312,
+          "y": -0.4489540660381317,
+          "z": 0.0031087100505828857
         },
         "rotation": {
           "x": 90,
@@ -83,7 +196,50 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.43885949475576674
+        "scale": 0.42182449
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-jalapeno"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.00023758411407470703,
+          "y": -0.43455203413963317,
+          "z": 0.004199504852294922
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.56983304
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 60,
+        "foodcategory": "Vegetable"
       }
     },
     "preparedpepper-baked-habanero": {
@@ -100,9 +256,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": -0.0005802662823872143,
-          "y": -0.4298872208061529,
-          "z": -0.029127268912121706
+          "x": 0.0019802451133728027,
+          "y": -0.41044106125831603,
+          "z": -0.010552048683166504
         },
         "rotation": {
           "x": 90,
@@ -114,7 +270,50 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.6385365393908365
+        "scale": 0.6478742
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-habanero"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": 0.0019802451133728027,
+          "y": -0.41044106125831603,
+          "z": -0.010552048683166504
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.6478742
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 40,
+        "foodcategory": "Vegetable"
       }
     },
     "preparedpepper-baked-serrano": {
@@ -131,9 +330,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0.005390206015478119,
-          "y": -0.468895775,
-          "z": -0.009820306532308412
+          "x": -0.0011096596717834473,
+          "y": -0.46390875220298766,
+          "z": 0.004918158054351807
         },
         "rotation": {
           "x": 90,
@@ -145,7 +344,257 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.46
+        "scale": 0.41297424
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-serrano"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.0014990568161010742,
+          "y": -0.45475398540496825,
+          "z": 0.006643831729888916
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.5578775
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 35,
+        "foodcategory": "Vegetable"
+      }
+    },
+    "preparedpepper-dried-jalapeno": {
+      "peppermodSpice": 6.25,
+      "peppermodScoville": 1250,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:preparedpepper-baked-jalapeno"
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0009848177433013916,
+          "y": -0.45608486771583556,
+          "z": -0.006267845630645752
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.4655866
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": 0.0013303756713867188,
+          "y": -0.4441848003864288,
+          "z": -0.00846707820892334
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.6289503
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 10,
+        "foodcategory": "Vegetable"
+      }
+    },
+    "preparedpepper-dried-habanero": {
+      "peppermodSpice": 12.5,
+      "peppermodScoville": 62500,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:preparedpepper-baked-habanero"
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0002804398536682129,
+          "y": -0.4113363528251648,
+          "z": -0.01779395341873169
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.85007894
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": 0.0002804398536682129,
+          "y": -0.4113363528251648,
+          "z": -0.01779395341873169
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.85007894
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 8,
+        "foodcategory": "Vegetable"
+      }
+    },
+    "preparedpepper-dried-serrano": {
+      "peppermodSpice": 10,
+      "peppermodScoville": 3750,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:preparedpepper-baked-serrano"
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.00432741641998291,
+          "y": -0.4677563512325287,
+          "z": -0.007884621620178223
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.46394107
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.005845844745635986,
+          "y": -0.4599515104293823,
+          "z": -0.010651111602783203
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.6267274
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 5,
+        "foodcategory": "Vegetable"
       }
     },
     "preparedpepper-baked-cayenne": {
@@ -162,9 +611,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.40249999999999997,
-          "z": -0.005636254436130322
+          "x": -0.009324371814727783,
+          "y": -0.4706573390960693,
+          "z": -0.0019085407257080078
         },
         "rotation": {
           "x": 90,
@@ -176,7 +625,50 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.3607202839123406
+        "scale": 0.3706373
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-cayenne"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.012596070766448975,
+          "y": -0.4638704562187195,
+          "z": -0.0025781989097595215
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.50068545
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 30,
+        "foodcategory": "Vegetable"
       }
     },
     "preparedpepper-baked-poblano": {
@@ -193,9 +685,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.40249999999999997,
-          "z": -0.005636254436130322
+          "x": 0.006741225719451904,
+          "y": -0.4492893123626709,
+          "z": -0.00047260522842407227
         },
         "rotation": {
           "x": 90,
@@ -207,26 +699,34 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.3607202839123406
-      }
-    },
-    "preparedpepper-baked-bell-pepper": {
-      "peppermodSpice": 0,
-      "peppermodScoville": 0,
-      "bakingProperties": {
-        "temp": 160,
-        "levelFrom": 0.4,
-        "levelTo": 0.8,
-        "startScaleY": 1,
-        "endScaleY": 1,
-        "initialCode": "peppermod:vegetable-bell-pepper",
-        "resultCode": "peppermod:preparedpepper-dried-bell-pepper"
+        "scale": 0.4096668
       },
-      "onDisplayTransform": {
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-poblano"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.40249999999999997,
-          "z": -0.005636254436130322
+          "x": 0.009106546640396118,
+          "y": -0.4350048804283142,
+          "z": -0.0006384849548339844
         },
         "rotation": {
           "x": 90,
@@ -238,7 +738,11 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.3607202839123406
+        "scale": 0.5534096
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 130,
+        "foodcategory": "Vegetable"
       }
     },
     "preparedpepper-baked-banana-pepper": {
@@ -255,9 +759,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.40249999999999997,
-          "z": -0.005636254436130322
+          "x": -0.004960417747497559,
+          "y": -0.4576510691642761,
+          "z": -0.005233883857727051
         },
         "rotation": {
           "x": 90,
@@ -269,7 +773,50 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.3607202839123406
+        "scale": 0.38916016
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-banana-pepper"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.006700992584228516,
+          "y": -0.4463004970550537,
+          "z": -0.007070302963256836
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.52570754
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 65,
+        "foodcategory": "Vegetable"
       }
     },
     "preparedpepper-baked-ghost-pepper": {
@@ -286,9 +833,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.40249999999999997,
-          "z": -0.005636254436130322
+          "x": 0.007333040237426758,
+          "y": -0.4551772379875183,
+          "z": 0.006095260381698608
         },
         "rotation": {
           "x": 90,
@@ -300,25 +847,69 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.3607202839123406
+        "scale": 0.39797464
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-ghost-pepper"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": 0.009906083345413208,
+          "y": -0.4429586434364319,
+          "z": 0.008233964443206787
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.5376149
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 30,
+        "foodcategory": "Vegetable"
       }
     },
-    "preparedpepper-dried-jalapeno": {
-      "peppermodSpice": 6.25,
-      "peppermodScoville": 1250,
+    "preparedpepper-baked-bell-pepper": {
+      "peppermodSpice": 0,
+      "peppermodScoville": 0,
       "bakingProperties": {
         "temp": 160,
-        "levelFrom": 0.8,
-        "levelTo": 1,
+        "levelFrom": 0.4,
+        "levelTo": 0.8,
         "startScaleY": 1,
         "endScaleY": 1,
-        "initialCode": "peppermod:preparedpepper-baked-jalapeno"
+        "initialCode": "peppermod:vegetable-bell-pepper",
+        "resultCode": "peppermod:preparedpepper-dried-bell-pepper"
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.4554793121425114,
-          "z": -0.0012871104150440312
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
         },
         "rotation": {
           "x": 90,
@@ -330,25 +921,69 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.43885949475576674
+        "scale": 0.473994
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-bell-pepper"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 120,
+        "foodcategory": "Vegetable"
       }
     },
-    "preparedpepper-dried-habanero": {
-      "peppermodSpice": 12.5,
-      "peppermodScoville": 62500,
+    "preparedpepper-baked-bell-pepper-red": {
+      "peppermodSpice": 0,
+      "peppermodScoville": 0,
       "bakingProperties": {
         "temp": 160,
-        "levelFrom": 0.8,
-        "levelTo": 1,
+        "levelFrom": 0.4,
+        "levelTo": 0.8,
         "startScaleY": 1,
         "endScaleY": 1,
-        "initialCode": "peppermod:preparedpepper-baked-habanero"
+        "initialCode": "peppermod:vegetable-bell-pepper-red",
+        "resultCode": "peppermod:preparedpepper-dried-bell-pepper-red"
       },
       "onDisplayTransform": {
         "translation": {
-          "x": -0.0005802662823872143,
-          "y": -0.4298872208061529,
-          "z": -0.029127268912121706
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
         },
         "rotation": {
           "x": 90,
@@ -360,25 +995,69 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.6385365393908365
+        "scale": 0.473994
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-bell-pepper"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 120,
+        "foodcategory": "Vegetable"
       }
     },
-    "preparedpepper-dried-serrano": {
-      "peppermodSpice": 10,
-      "peppermodScoville": 3750,
+    "preparedpepper-baked-bell-pepper-orange": {
+      "peppermodSpice": 0,
+      "peppermodScoville": 0,
       "bakingProperties": {
         "temp": 160,
-        "levelFrom": 0.8,
-        "levelTo": 1,
+        "levelFrom": 0.4,
+        "levelTo": 0.8,
         "startScaleY": 1,
         "endScaleY": 1,
-        "initialCode": "peppermod:preparedpepper-baked-serrano"
+        "initialCode": "peppermod:vegetable-bell-pepper-orange",
+        "resultCode": "peppermod:preparedpepper-dried-bell-pepper-orange"
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0.005390206015478119,
-          "y": -0.468895775,
-          "z": -0.009820306532308412
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
         },
         "rotation": {
           "x": 90,
@@ -390,7 +1069,124 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.46
+        "scale": 0.473994
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-bell-pepper"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 120,
+        "foodcategory": "Vegetable"
+      }
+    },
+    "preparedpepper-baked-bell-pepper-yellow": {
+      "peppermodSpice": 0,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.4,
+        "levelTo": 0.8,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:vegetable-bell-pepper-yellow",
+        "resultCode": "peppermod:preparedpepper-dried-bell-pepper-yellow"
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-bell-pepper"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 120,
+        "foodcategory": "Vegetable"
       }
     },
     "preparedpepper-dried-cayenne": {
@@ -406,9 +1202,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.40249999999999997,
-          "z": -0.005636254436130322
+          "x": -0.00805443525314331,
+          "y": -0.4742768907546997,
+          "z": -0.0024580955505371094
         },
         "rotation": {
           "x": 90,
@@ -420,7 +1216,46 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.3607202839123406
+        "scale": 0.396423
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.010880589485168457,
+          "y": -0.4687600040435791,
+          "z": -0.0033205151557922363
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.5355188
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 5,
+        "foodcategory": "Vegetable"
       }
     },
     "preparedpepper-dried-poblano": {
@@ -436,9 +1271,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.40249999999999997,
-          "z": -0.005636254436130322
+          "x": 0.005046099424362183,
+          "y": -0.4567418897151947,
+          "z": -0.001707613468170166
         },
         "rotation": {
           "x": 90,
@@ -450,25 +1285,30 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.3607202839123406
-      }
-    },
-    "preparedpepper-dried-bell-pepper": {
-      "peppermodSpice": 0,
-      "peppermodScoville": 0,
-      "bakingProperties": {
-        "temp": 160,
-        "levelFrom": 0.8,
-        "levelTo": 1,
-        "startScaleY": 1,
-        "endScaleY": 1,
-        "initialCode": "peppermod:preparedpepper-baked-bell-pepper"
+        "scale": 0.44035867
       },
-      "onDisplayTransform": {
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.40249999999999997,
-          "z": -0.005636254436130322
+          "x": 0.006816655397415161,
+          "y": -0.44507237315177917,
+          "z": -0.002306818962097168
         },
         "rotation": {
           "x": 90,
@@ -480,7 +1320,11 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.3607202839123406
+        "scale": 0.5948705
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 25,
+        "foodcategory": "Vegetable"
       }
     },
     "preparedpepper-dried-banana-pepper": {
@@ -496,9 +1340,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.40249999999999997,
-          "z": -0.005636254436130322
+          "x": -0.004582524299621582,
+          "y": -0.46359219193458556,
+          "z": -0.006422579288482666
         },
         "rotation": {
           "x": 90,
@@ -510,7 +1354,46 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.3607202839123406
+        "scale": 0.4180104
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.0061904191970825195,
+          "y": -0.45432626247406005,
+          "z": -0.00867605209350586
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.5646807
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 15,
+        "foodcategory": "Vegetable"
       }
     },
     "preparedpepper-dried-ghost-pepper": {
@@ -526,9 +1409,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.40249999999999997,
-          "z": -0.005636254436130322
+          "x": 0.0055449604988098145,
+          "y": -0.4616966152191162,
+          "z": 0.005621284246444702
         },
         "rotation": {
           "x": 90,
@@ -540,7 +1423,322 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.3607202839123406
+        "scale": 0.4256144
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": 0.007490575313568115,
+          "y": -0.45176564693450927,
+          "z": 0.007593691349029541
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.5749528
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 5,
+        "foodcategory": "Vegetable"
+      }
+    },
+    "preparedpepper-dried-bell-pepper": {
+      "peppermodSpice": 0,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:preparedpepper-baked-bell-pepper"
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0013103485107421875,
+          "y": -0.41066308856010436,
+          "z": -0.02376842498779297
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.5750585
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.0013935565948486328,
+          "y": -0.4056225621700287,
+          "z": -0.02527850866317749
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.6115938
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 30,
+        "foodcategory": "Vegetable"
+      }
+    },
+    "preparedpepper-dried-bell-pepper-red": {
+      "peppermodSpice": 0,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:preparedpepper-baked-bell-pepper-red"
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0013103485107421875,
+          "y": -0.41066308856010436,
+          "z": -0.02376842498779297
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.5750585
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.0013935565948486328,
+          "y": -0.4056225621700287,
+          "z": -0.02527850866317749
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.6115938
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 30,
+        "foodcategory": "Vegetable"
+      }
+    },
+    "preparedpepper-dried-bell-pepper-orange": {
+      "peppermodSpice": 0,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:preparedpepper-baked-bell-pepper-orange"
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0013103485107421875,
+          "y": -0.41066308856010436,
+          "z": -0.02376842498779297
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.5750585
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.0013935565948486328,
+          "y": -0.4056225621700287,
+          "z": -0.02527850866317749
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.6115938
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 30,
+        "foodcategory": "Vegetable"
+      }
+    },
+    "preparedpepper-dried-bell-pepper-yellow": {
+      "peppermodSpice": 0,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:preparedpepper-baked-bell-pepper-yellow"
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0013103485107421875,
+          "y": -0.41066308856010436,
+          "z": -0.02376842498779297
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.5750585
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-preserve"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.0013935565948486328,
+          "y": -0.4056225621700287,
+          "z": -0.02527850866317749
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.6115938
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 30,
+        "foodcategory": "Vegetable"
       }
     }
   },
@@ -556,16 +1754,16 @@
         "z": 0
       },
       "rotation": {
-        "x": -18,
-        "y": 25,
-        "z": -30
+        "x": 15,
+        "y": -25,
+        "z": 159
       },
       "origin": {
         "x": 0.5,
         "y": 0.5,
         "z": 0.5
       },
-      "scale": 2
+      "scale": 3.23
     },
     "*-jalapeno": {
       "translation": {
@@ -574,16 +1772,16 @@
         "z": 0
       },
       "rotation": {
-        "x": -18,
+        "x": 12,
         "y": 25,
-        "z": -40
+        "z": 140
       },
       "origin": {
         "x": 0.5,
         "y": 0.5,
         "z": 0.5
       },
-      "scale": 1.85
+      "scale": 2.02
     },
     "*-serrano": {
       "translation": {
@@ -592,9 +1790,45 @@
         "z": 0
       },
       "rotation": {
-        "x": -18,
+        "x": 12,
         "y": 25,
-        "z": -35
+        "z": 144
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 2.21
+    },
+    "*-cayenne": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 1.68
+    },
+    "*-poblano": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
       },
       "origin": {
         "x": 0.5,
@@ -603,97 +1837,511 @@
       },
       "scale": 1.85
     },
-    "*": {
+    "*-banana-pepper": {
       "translation": {
         "x": 0,
         "y": 0,
         "z": 0
       },
       "rotation": {
-        "x": -35,
-        "y": 45,
-        "z": 0
+        "x": 12,
+        "y": 25,
+        "z": 140
       },
       "origin": {
         "x": 0.5,
         "y": 0.5,
         "z": 0.5
       },
-      "scale": 2.2
+      "scale": 1.76
+    },
+    "*-ghost-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 1.8
+    },
+    "*-bell-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 2.44
+    },
+    "*-bell-pepper-red": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 2.44
+    },
+    "*-bell-pepper-orange": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 2.44
+    },
+    "*-bell-pepper-yellow": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 2.44
     }
   },
   "groundTransformByType": {
-    "*-habanero": {
+    "preparedpepper-baked-jalapeno": {
       "translation": {
         "x": 0,
-        "y": 0.01275279649718438,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
-        "x": 0,
-        "y": 20,
-        "z": 82
+        "x": 90,
+        "y": 0,
+        "z": 0
       },
       "origin": {
-        "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "x": 0.50042,
+        "y": 0.49263,
+        "z": 0.59731
       },
-      "scale": 1.25
+      "scale": 2.35
     },
-    "*-jalapeno": {
+    "preparedpepper-dried-jalapeno": {
       "translation": {
         "x": 0,
-        "y": 0.04,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
-        "x": 0,
-        "y": 20,
-        "z": 88
+        "x": 90,
+        "y": 0,
+        "z": 0
       },
       "origin": {
-        "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "x": 0.49788,
+        "y": 0.51346,
+        "z": 0.57284
       },
-      "scale": 1.25
+      "scale": 2.35
     },
-    "*-serrano": {
+    "preparedpepper-baked-serrano": {
       "translation": {
         "x": 0,
-        "y": 0.0254434884249087,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
-        "x": 0,
-        "y": 20,
-        "z": 88
+        "x": 90,
+        "y": 0,
+        "z": 0
       },
       "origin": {
-        "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "x": 0.50269,
+        "y": 0.48809,
+        "z": 0.56318
       },
-      "scale": 1.25
+      "scale": 2.35
     },
-    "*": {
+    "preparedpepper-dried-serrano": {
       "translation": {
         "x": 0,
-        "y": 0.04,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
-        "x": 0,
-        "y": 20,
+        "x": 90,
+        "y": 0,
         "z": 0
       },
       "origin": {
-        "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "x": 0.50933,
+        "y": 0.51699,
+        "z": 0.54795
       },
-      "scale": 1.25
+      "scale": 2.35
+    },
+    "preparedpepper-baked-habanero": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49694,
+        "y": 0.51629,
+        "z": 0.6228
+      },
+      "scale": 3.45
+    },
+    "preparedpepper-dried-habanero": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49967,
+        "y": 0.52093,
+        "z": 0.59254
+      },
+      "scale": 3.45
+    },
+    "preparedpepper-baked-cayenne": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.52516,
+        "y": 0.50515,
+        "z": 0.55219
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-baked-poblano": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.48354,
+        "y": 0.50115,
+        "z": 0.59938
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-baked-banana-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.51275,
+        "y": 0.51345,
+        "z": 0.58312
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-baked-ghost-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.48157,
+        "y": 0.48468,
+        "z": 0.5875
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-baked-bell-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50188,
+        "y": 0.54323,
+        "z": 0.67752
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-baked-bell-pepper-red": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50188,
+        "y": 0.54323,
+        "z": 0.67752
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-baked-bell-pepper-orange": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50188,
+        "y": 0.54323,
+        "z": 0.67752
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-baked-bell-pepper-yellow": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50188,
+        "y": 0.54323,
+        "z": 0.67752
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-dried-cayenne": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.52032,
+        "y": 0.5062,
+        "z": 0.53966
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-dried-poblano": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.48854,
+        "y": 0.50388,
+        "z": 0.57553
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-dried-banana-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.51096,
+        "y": 0.51536,
+        "z": 0.56318
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-dried-ghost-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.48697,
+        "y": 0.48679,
+        "z": 0.5665
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-dried-bell-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50228,
+        "y": 0.54133,
+        "z": 0.63796
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-dried-bell-pepper-red": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50228,
+        "y": 0.54133,
+        "z": 0.63796
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-dried-bell-pepper-orange": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50228,
+        "y": 0.54133,
+        "z": 0.63796
+      },
+      "scale": 2.35
+    },
+    "preparedpepper-dried-bell-pepper-yellow": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50228,
+        "y": 0.54133,
+        "z": 0.63796
+      },
+      "scale": 2.35
     }
   },
   "tpHandTransformByType": {
@@ -751,23 +2399,149 @@
       },
       "scale": 0.69
     },
-    "*": {
+    "*-cayenne": {
       "translation": {
-        "x": -0.35,
-        "y": -0.05,
-        "z": -0.55
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
       },
       "rotation": {
-        "x": 35,
-        "y": 20,
-        "z": -20
+        "x": 0,
+        "y": 0,
+        "z": -76
       },
       "origin": {
         "x": 0.5,
-        "y": 0.5,
+        "y": 0.1,
         "z": 0.5
       },
-      "scale": 0.65
+      "scale": 0.69
+    },
+    "*-poblano": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-banana-pepper": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-ghost-pepper": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-bell-pepper": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-bell-pepper-red": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-bell-pepper-orange": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-bell-pepper-yellow": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
     }
   },
   "fpHandTransformByType": {
@@ -825,7 +2599,7 @@
       },
       "scale": 0.65
     },
-    "*": {
+    "*-cayenne": {
       "translation": {
         "x": 0.1,
         "y": -0.1,
@@ -841,15 +2615,133 @@
         "y": 0.5,
         "z": 0.5
       },
-      "scale": 0.8
-    }
-  },
-  "textures": {
-    "base": {
-      "base": "item/food/prepared/pepper-skins"
+      "scale": 0.55
     },
-    "stem": {
-      "base": "block/plant/{type}/stem"
+    "*-poblano": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-banana-pepper": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-ghost-pepper": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-bell-pepper": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-bell-pepper-red": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-bell-pepper-orange": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-bell-pepper-yellow": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
     }
   },
   "combustiblePropsByType": {
@@ -901,21 +2793,197 @@
     ]
   },
   "texturesByType": {
-    "*-habanero": {
+    "preparedpepper-baked-jalapeno": {
       "base": {
-        "base": "block/plant/habanero/pepper"
+        "base": "item/food/pepper/jalapeno-baked"
       },
       "stem": {
-        "base": "block/plant/habanero/stem"
+        "base": "block/plant/pepper-common/oldwood"
       }
     },
-    "*": {
+    "preparedpepper-dried-jalapeno": {
       "base": {
-        "base": "item/food/prepared/pepper-skins"
+        "base": "item/food/pepper/jalapeno-dried"
       },
       "stem": {
-        "base": "block/plant/{type}/stem"
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-baked-serrano": {
+      "base": {
+        "base": "item/food/pepper/serrano-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-dried-serrano": {
+      "base": {
+        "base": "item/food/pepper/serrano-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-baked-habanero": {
+      "base": {
+        "base": "item/food/pepper/habanero-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-dried-habanero": {
+      "base": {
+        "base": "item/food/pepper/habanero-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-baked-cayenne": {
+      "base": {
+        "base": "item/food/pepper/cayenne-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-baked-poblano": {
+      "base": {
+        "base": "item/food/pepper/poblano-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-baked-banana-pepper": {
+      "base": {
+        "base": "item/food/pepper/banana-pepper-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-baked-ghost-pepper": {
+      "base": {
+        "base": "item/food/pepper/ghost-pepper-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-baked-bell-pepper": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-baked-bell-pepper-red": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-red-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-baked-bell-pepper-orange": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-orange-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-baked-bell-pepper-yellow": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-yellow-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-dried-cayenne": {
+      "base": {
+        "base": "item/food/pepper/cayenne-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-dried-poblano": {
+      "base": {
+        "base": "item/food/pepper/poblano-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-dried-banana-pepper": {
+      "base": {
+        "base": "item/food/pepper/banana-pepper-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-dried-ghost-pepper": {
+      "base": {
+        "base": "item/food/pepper/ghost-pepper-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-dried-bell-pepper": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-dried-bell-pepper-red": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-red-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-dried-bell-pepper-orange": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-orange-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      }
+    },
+    "preparedpepper-dried-bell-pepper-yellow": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-yellow-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
       }
     }
-  }
+  },
+  "behaviors": [
+    {
+      "name": "GroundStorable",
+      "properties": {
+        "layout": "Quadrants",
+        "collisionBox": {
+          "x1": 0,
+          "y1": 0,
+          "z1": 0,
+          "x2": 1,
+          "y2": 0.125,
+          "z2": 1
+        }
+      }
+    }
+  ]
 }

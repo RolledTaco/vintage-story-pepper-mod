@@ -1,0 +1,244 @@
+[
+  {
+    "code": "pickledpepper",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-jalapeno",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:pickledpepper-jalapeno",
+      "stackSize": 1
+    }
+  },
+  {
+    "code": "pickledpepper",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-habanero",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:pickledpepper-habanero",
+      "stackSize": 1
+    }
+  },
+  {
+    "code": "pickledpepper",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-serrano",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:pickledpepper-serrano",
+      "stackSize": 1
+    }
+  },
+  {
+    "code": "pickledpepper",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-cayenne",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:pickledpepper-cayenne",
+      "stackSize": 1
+    }
+  },
+  {
+    "code": "pickledpepper",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-poblano",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:pickledpepper-poblano",
+      "stackSize": 1
+    }
+  },
+  {
+    "code": "pickledpepper",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-banana-pepper",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:pickledpepper-banana-pepper",
+      "stackSize": 1
+    }
+  },
+  {
+    "code": "pickledpepper",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-ghost-pepper",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:pickledpepper-ghost-pepper",
+      "stackSize": 1
+    }
+  },
+  {
+    "code": "pickledpepper",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:pickledpepper-bell-pepper",
+      "stackSize": 1
+    }
+  },
+  {
+    "code": "pickledpepper",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper-red",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:pickledpepper-bell-pepper-red",
+      "stackSize": 1
+    }
+  },
+  {
+    "code": "pickledpepper",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper-orange",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:pickledpepper-bell-pepper-orange",
+      "stackSize": 1
+    }
+  },
+  {
+    "code": "pickledpepper",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper-yellow",
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:pickledpepper-bell-pepper-yellow",
+      "stackSize": 1
+    }
+  }
+]

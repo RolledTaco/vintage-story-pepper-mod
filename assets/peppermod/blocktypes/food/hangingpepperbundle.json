@@ -16,7 +16,15 @@
       "states": [
         "jalapeno",
         "habanero",
-        "serrano"
+        "serrano",
+        "cayenne",
+        "poblano",
+        "banana-pepper",
+        "ghost-pepper",
+        "bell-pepper",
+        "bell-pepper-red",
+        "bell-pepper-orange",
+        "bell-pepper-yellow"
       ]
     }
   ],
@@ -40,99 +48,339 @@
   "selectionBoxesByType": {
     "hangingpepperbundle-raw-jalapeno": [
       {
-        "x1": 0.33556616201374434,
-        "y1": 0.015540571849789714,
-        "z1": 0.30969375455473014,
-        "x2": 0.6761013830327421,
+        "x1": 0.33210129690170287,
+        "y1": 0.021156304478645367,
+        "z1": 0.3223576064109802,
+        "x2": 0.6665625457763672,
         "y2": 1,
-        "z2": 0.651720220629644
+        "z2": 0.6813110594749451
       }
     ],
     "hangingpepperbundle-baked-jalapeno": [
       {
-        "x1": 0.33556616201374434,
-        "y1": 0.015540571849789714,
-        "z1": 0.30969375455473014,
-        "x2": 0.6761013830327421,
+        "x1": 0.33210129690170287,
+        "y1": 0.021156304478645367,
+        "z1": 0.3223576064109802,
+        "x2": 0.6665625457763672,
         "y2": 1,
-        "z2": 0.651720220629644
+        "z2": 0.6813110594749451
       }
     ],
     "hangingpepperbundle-dried-jalapeno": [
       {
-        "x1": 0.33556616201374434,
-        "y1": 0.015540571849789714,
-        "z1": 0.30969375455473014,
-        "x2": 0.6761013830327421,
+        "x1": 0.3570924515724182,
+        "y1": 0.04293247401714329,
+        "z1": 0.3462354655265808,
+        "x2": 0.6437013630867005,
         "y2": 1,
-        "z2": 0.651720220629644
+        "z2": 0.6580631618499756
       }
     ],
     "hangingpepperbundle-raw-habanero": [
       {
-        "x1": 0.3705663837531077,
-        "y1": 0.10244762929813954,
-        "z1": 0.35746202924878206,
-        "x2": 0.6414479539865077,
+        "x1": 0.3222810740470886,
+        "y1": 0.11472357153892522,
+        "z1": 0.3206665630340576,
+        "x2": 0.6641518955230713,
         "y2": 1,
-        "z2": 0.6244281793196031
+        "z2": 0.6808531169891358
       }
     ],
     "hangingpepperbundle-baked-habanero": [
       {
-        "x1": 0.3705663837531077,
-        "y1": 0.10244762929813954,
-        "z1": 0.35746202924878206,
-        "x2": 0.6414479539865077,
+        "x1": 0.3222810740470886,
+        "y1": 0.11472357153892522,
+        "z1": 0.3206665630340576,
+        "x2": 0.6641518955230713,
         "y2": 1,
-        "z2": 0.6244281793196031
+        "z2": 0.6808531169891358
       }
     ],
     "hangingpepperbundle-dried-habanero": [
       {
-        "x1": 0.3705663837531077,
-        "y1": 0.10244762929813954,
-        "z1": 0.35746202924878206,
-        "x2": 0.6414479539865077,
+        "x1": 0.35186724019050597,
+        "y1": 0.1251238071918488,
+        "z1": 0.3485855574607849,
+        "x2": 0.6391105537414551,
         "y2": 1,
-        "z2": 0.6244281793196031
+        "z2": 0.6537278776168823
       }
     ],
     "hangingpepperbundle-raw-serrano": [
       {
-        "x1": 0.36649079139276836,
-        "y1": 0.034487472455820664,
-        "z1": 0.343028530833694,
-        "x2": 0.642644390016458,
+        "x1": 0.36020756912231444,
+        "y1": 0.023836919069290204,
+        "z1": 0.3495611066818237,
+        "x2": 0.63979123878479,
         "y2": 1,
-        "z2": 0.6203523860464535
+        "z2": 0.6551037316322327
       }
     ],
     "hangingpepperbundle-baked-serrano": [
       {
-        "x1": 0.36649079139276836,
-        "y1": 0.034487472455820664,
-        "z1": 0.343028530833694,
-        "x2": 0.642644390016458,
+        "x1": 0.36020756912231444,
+        "y1": 0.023836919069290204,
+        "z1": 0.3495611066818237,
+        "x2": 0.63979123878479,
         "y2": 1,
-        "z2": 0.6203523860464535
+        "z2": 0.6551037316322327
       }
     ],
     "hangingpepperbundle-dried-serrano": [
       {
-        "x1": 0.36649079139276836,
-        "y1": 0.034487472455820664,
-        "z1": 0.343028530833694,
-        "x2": 0.642644390016458,
+        "x1": 0.3704511637687683,
+        "y1": 0.045734100937843365,
+        "z1": 0.3571356053352356,
+        "x2": 0.6330426816940308,
         "y2": 1,
-        "z2": 0.6203523860464535
+        "z2": 0.6482201700210571
+      }
+    ],
+    "hangingpepperbundle-raw-cayenne": [
+      {
+        "x1": 0.3541087920665741,
+        "y1": 0.006174669563770338,
+        "z1": 0.34085024547576903,
+        "x2": 0.6476507668495178,
+        "y2": 1,
+        "z2": 0.6648480777740479
+      }
+    ],
+    "hangingpepperbundle-raw-poblano": [
+      {
+        "x1": 0.3038082535266876,
+        "y1": 0.02166061192750935,
+        "z1": 0.2883995885848999,
+        "x2": 0.7006803040504456,
+        "y2": 1,
+        "z2": 0.7160379772186279
+      }
+    ],
+    "hangingpepperbundle-raw-banana-pepper": [
+      {
+        "x1": 0.33395541858673095,
+        "y1": 0.023045950531959576,
+        "z1": 0.32442278814315795,
+        "x2": 0.6644794230461121,
+        "y2": 1,
+        "z2": 0.6792434339523316
+      }
+    ],
+    "hangingpepperbundle-raw-ghost-pepper": [
+      {
+        "x1": 0.339165549993515,
+        "y1": 0.04441645830869679,
+        "z1": 0.3274894471168518,
+        "x2": 0.6626357321739197,
+        "y2": 1,
+        "z2": 0.6763839011192322
+      }
+    ],
+    "hangingpepperbundle-raw-bell-pepper": [
+      {
+        "x1": 0.28206459832191466,
+        "y1": 0.09935436487197881,
+        "z1": 0.27546222162246703,
+        "x2": 0.709621298789978,
+        "y2": 1,
+        "z2": 0.7261718397140503
+      }
+    ],
+    "hangingpepperbundle-raw-bell-pepper-red": [
+      {
+        "x1": 0.28206459832191466,
+        "y1": 0.09935436487197881,
+        "z1": 0.27546222162246703,
+        "x2": 0.709621298789978,
+        "y2": 1,
+        "z2": 0.7261718397140503
+      }
+    ],
+    "hangingpepperbundle-raw-bell-pepper-orange": [
+      {
+        "x1": 0.28206459832191466,
+        "y1": 0.09935436487197881,
+        "z1": 0.27546222162246703,
+        "x2": 0.709621298789978,
+        "y2": 1,
+        "z2": 0.7261718397140503
+      }
+    ],
+    "hangingpepperbundle-raw-bell-pepper-yellow": [
+      {
+        "x1": 0.28206459832191466,
+        "y1": 0.09935436487197881,
+        "z1": 0.27546222162246703,
+        "x2": 0.709621298789978,
+        "y2": 1,
+        "z2": 0.7261718397140503
+      }
+    ],
+    "hangingpepperbundle-baked-cayenne": [
+      {
+        "x1": 0.3541087920665741,
+        "y1": 0.006174669563770338,
+        "z1": 0.34085024547576903,
+        "x2": 0.6476507668495178,
+        "y2": 1,
+        "z2": 0.6648480777740479
+      }
+    ],
+    "hangingpepperbundle-baked-poblano": [
+      {
+        "x1": 0.3038082535266876,
+        "y1": 0.02166061192750935,
+        "z1": 0.2883995885848999,
+        "x2": 0.7006803040504456,
+        "y2": 1,
+        "z2": 0.7160379772186279
+      }
+    ],
+    "hangingpepperbundle-baked-banana-pepper": [
+      {
+        "x1": 0.33395541858673095,
+        "y1": 0.023045950531959576,
+        "z1": 0.32442278814315795,
+        "x2": 0.6644794230461121,
+        "y2": 1,
+        "z2": 0.6792434339523316
+      }
+    ],
+    "hangingpepperbundle-baked-ghost-pepper": [
+      {
+        "x1": 0.339165549993515,
+        "y1": 0.04441645830869679,
+        "z1": 0.3274894471168518,
+        "x2": 0.6626357321739197,
+        "y2": 1,
+        "z2": 0.6763839011192322
+      }
+    ],
+    "hangingpepperbundle-baked-bell-pepper": [
+      {
+        "x1": 0.28206459832191466,
+        "y1": 0.09935436487197881,
+        "z1": 0.27546222162246703,
+        "x2": 0.709621298789978,
+        "y2": 1,
+        "z2": 0.7261718397140503
+      }
+    ],
+    "hangingpepperbundle-baked-bell-pepper-red": [
+      {
+        "x1": 0.28206459832191466,
+        "y1": 0.09935436487197881,
+        "z1": 0.27546222162246703,
+        "x2": 0.709621298789978,
+        "y2": 1,
+        "z2": 0.7261718397140503
+      }
+    ],
+    "hangingpepperbundle-baked-bell-pepper-orange": [
+      {
+        "x1": 0.28206459832191466,
+        "y1": 0.09935436487197881,
+        "z1": 0.27546222162246703,
+        "x2": 0.709621298789978,
+        "y2": 1,
+        "z2": 0.7261718397140503
+      }
+    ],
+    "hangingpepperbundle-baked-bell-pepper-yellow": [
+      {
+        "x1": 0.28206459832191466,
+        "y1": 0.09935436487197881,
+        "z1": 0.27546222162246703,
+        "x2": 0.709621298789978,
+        "y2": 1,
+        "z2": 0.7261718397140503
+      }
+    ],
+    "hangingpepperbundle-dried-cayenne": [
+      {
+        "x1": 0.3718627805709839,
+        "y1": 0.031040572524070782,
+        "z1": 0.35845832180976867,
+        "x2": 0.6309925799369812,
+        "y2": 1,
+        "z2": 0.6473713998794556
+      }
+    ],
+    "hangingpepperbundle-dried-poblano": [
+      {
+        "x1": 0.33484403443336486,
+        "y1": 0.03814088642597203,
+        "z1": 0.31935439658164977,
+        "x2": 0.6706737761497498,
+        "y2": 1,
+        "z2": 0.6856104021072388
+      }
+    ],
+    "hangingpepperbundle-dried-banana-pepper": [
+      {
+        "x1": 0.3584025020599365,
+        "y1": 0.046877541542053265,
+        "z1": 0.3476952130794525,
+        "x2": 0.6422290091514588,
+        "y2": 1,
+        "z2": 0.6566019539833069
+      }
+    ],
+    "hangingpepperbundle-dried-ghost-pepper": [
+      {
+        "x1": 0.362957578420639,
+        "y1": 0.06255953848361974,
+        "z1": 0.3508041615486145,
+        "x2": 0.640195954322815,
+        "y2": 1,
+        "z2": 0.6535317783355713
+      }
+    ],
+    "hangingpepperbundle-dried-bell-pepper": [
+      {
+        "x1": 0.3187326307296753,
+        "y1": 0.11321515679359441,
+        "z1": 0.31044043254852294,
+        "x2": 0.6761173491477966,
+        "y2": 1,
+        "z2": 0.6922297959327698
+      }
+    ],
+    "hangingpepperbundle-dried-bell-pepper-red": [
+      {
+        "x1": 0.3187326307296753,
+        "y1": 0.11321515679359441,
+        "z1": 0.31044043254852294,
+        "x2": 0.6761173491477966,
+        "y2": 1,
+        "z2": 0.6922297959327698
+      }
+    ],
+    "hangingpepperbundle-dried-bell-pepper-orange": [
+      {
+        "x1": 0.3187326307296753,
+        "y1": 0.11321515679359441,
+        "z1": 0.31044043254852294,
+        "x2": 0.6761173491477966,
+        "y2": 1,
+        "z2": 0.6922297959327698
+      }
+    ],
+    "hangingpepperbundle-dried-bell-pepper-yellow": [
+      {
+        "x1": 0.3187326307296753,
+        "y1": 0.11321515679359441,
+        "z1": 0.31044043254852294,
+        "x2": 0.6761173491477966,
+        "y2": 1,
+        "z2": 0.6922297959327698
       }
     ]
   },
   "shapeByType": {
     "hangingpepperbundle-raw-jalapeno": {
       "base": "item/food/bundle/raw/jalapeno",
-      "offsetY": -0.053299809338597695,
+      "offsetY": -0.05286289453506465,
       "overlays": [
         {
           "base": "block/food/bundle-hook"
@@ -141,7 +389,7 @@
     },
     "hangingpepperbundle-baked-jalapeno": {
       "base": "item/food/bundle/baked/jalapeno",
-      "offsetY": -0.053299809338597695,
+      "offsetY": -0.05286289453506465,
       "overlays": [
         {
           "base": "block/food/bundle-hook"
@@ -150,7 +398,7 @@
     },
     "hangingpepperbundle-dried-jalapeno": {
       "base": "item/food/bundle/dried/jalapeno",
-      "offsetY": -0.053299809338597695,
+      "offsetY": -0.05286289453506465,
       "overlays": [
         {
           "base": "block/food/bundle-hook"
@@ -159,7 +407,7 @@
     },
     "hangingpepperbundle-raw-habanero": {
       "base": "item/food/bundle/raw/habanero",
-      "offsetY": -0.053299809338597695,
+      "offsetY": -0.05286289453506465,
       "overlays": [
         {
           "base": "block/food/bundle-hook"
@@ -168,7 +416,7 @@
     },
     "hangingpepperbundle-baked-habanero": {
       "base": "item/food/bundle/baked/habanero",
-      "offsetY": -0.053299809338597695,
+      "offsetY": -0.05286289453506465,
       "overlays": [
         {
           "base": "block/food/bundle-hook"
@@ -177,7 +425,7 @@
     },
     "hangingpepperbundle-dried-habanero": {
       "base": "item/food/bundle/dried/habanero",
-      "offsetY": -0.053299809338597695,
+      "offsetY": -0.05286289453506465,
       "overlays": [
         {
           "base": "block/food/bundle-hook"
@@ -186,7 +434,7 @@
     },
     "hangingpepperbundle-raw-serrano": {
       "base": "item/food/bundle/raw/serrano",
-      "offsetY": -0.053299809338597695,
+      "offsetY": -0.05286289453506465,
       "overlays": [
         {
           "base": "block/food/bundle-hook"
@@ -195,7 +443,7 @@
     },
     "hangingpepperbundle-baked-serrano": {
       "base": "item/food/bundle/baked/serrano",
-      "offsetY": -0.053299809338597695,
+      "offsetY": -0.05286289453506465,
       "overlays": [
         {
           "base": "block/food/bundle-hook"
@@ -204,7 +452,223 @@
     },
     "hangingpepperbundle-dried-serrano": {
       "base": "item/food/bundle/dried/serrano",
-      "offsetY": -0.053299809338597695,
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-raw-cayenne": {
+      "base": "item/food/bundle/raw/cayenne",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-raw-poblano": {
+      "base": "item/food/bundle/raw/poblano",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-raw-banana-pepper": {
+      "base": "item/food/bundle/raw/banana-pepper",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-raw-ghost-pepper": {
+      "base": "item/food/bundle/raw/ghost-pepper",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-raw-bell-pepper": {
+      "base": "item/food/bundle/raw/bell-pepper",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-raw-bell-pepper-red": {
+      "base": "item/food/bundle/raw/bell-pepper-red",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-raw-bell-pepper-orange": {
+      "base": "item/food/bundle/raw/bell-pepper-orange",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-raw-bell-pepper-yellow": {
+      "base": "item/food/bundle/raw/bell-pepper-yellow",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-baked-cayenne": {
+      "base": "item/food/bundle/baked/cayenne",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-baked-poblano": {
+      "base": "item/food/bundle/baked/poblano",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-baked-banana-pepper": {
+      "base": "item/food/bundle/baked/banana-pepper",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-baked-ghost-pepper": {
+      "base": "item/food/bundle/baked/ghost-pepper",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-baked-bell-pepper": {
+      "base": "item/food/bundle/baked/bell-pepper",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-baked-bell-pepper-red": {
+      "base": "item/food/bundle/baked/bell-pepper-red",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-baked-bell-pepper-orange": {
+      "base": "item/food/bundle/baked/bell-pepper-orange",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-baked-bell-pepper-yellow": {
+      "base": "item/food/bundle/baked/bell-pepper-yellow",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-dried-cayenne": {
+      "base": "item/food/bundle/dried/cayenne",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-dried-poblano": {
+      "base": "item/food/bundle/dried/poblano",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-dried-banana-pepper": {
+      "base": "item/food/bundle/dried/banana-pepper",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-dried-ghost-pepper": {
+      "base": "item/food/bundle/dried/ghost-pepper",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-dried-bell-pepper": {
+      "base": "item/food/bundle/dried/bell-pepper",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-dried-bell-pepper-red": {
+      "base": "item/food/bundle/dried/bell-pepper-red",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-dried-bell-pepper-orange": {
+      "base": "item/food/bundle/dried/bell-pepper-orange",
+      "offsetY": -0.05286289453506465,
+      "overlays": [
+        {
+          "base": "block/food/bundle-hook"
+        }
+      ]
+    },
+    "hangingpepperbundle-dried-bell-pepper-yellow": {
+      "base": "item/food/bundle/dried/bell-pepper-yellow",
+      "offsetY": -0.05286289453506465,
       "overlays": [
         {
           "base": "block/food/bundle-hook"
@@ -215,128 +679,464 @@
   "texturesByType": {
     "hangingpepperbundle-raw-jalapeno": {
       "base": {
-        "base": "block/plant/jalapeno/pepper"
+        "base": "item/food/pepper/jalapeno"
       },
       "stem": {
-        "base": "block/plant/jalapeno/stem"
+        "base": "block/plant/pepper-common/stem"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       },
       "hook": {
-        "base": "game:block/metal/ingot/iron"
+        "base": "block/food/hook"
       }
     },
     "hangingpepperbundle-baked-jalapeno": {
       "base": {
-        "base": "item/food/prepared/pepper-skins"
+        "base": "item/food/pepper/jalapeno-baked"
       },
       "stem": {
-        "base": "block/plant/jalapeno/stem"
+        "base": "block/plant/pepper-common/oldwood"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       },
       "hook": {
-        "base": "game:block/metal/ingot/iron"
+        "base": "block/food/hook"
       }
     },
     "hangingpepperbundle-dried-jalapeno": {
       "base": {
-        "base": "item/food/prepared/pepper-skins"
+        "base": "item/food/pepper/jalapeno-dried"
       },
       "stem": {
-        "base": "block/plant/jalapeno/stem"
+        "base": "block/plant/pepper-common/oldwood"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       },
       "hook": {
-        "base": "game:block/metal/ingot/iron"
+        "base": "block/food/hook"
       }
     },
     "hangingpepperbundle-raw-habanero": {
       "base": {
-        "base": "block/plant/habanero/pepper"
+        "base": "item/food/pepper/habanero"
       },
       "stem": {
-        "base": "block/plant/habanero/stem"
+        "base": "block/plant/pepper-common/stem"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       },
       "hook": {
-        "base": "game:block/metal/ingot/iron"
+        "base": "block/food/hook"
       }
     },
     "hangingpepperbundle-baked-habanero": {
       "base": {
-        "base": "block/plant/habanero/pepper"
+        "base": "item/food/pepper/habanero-baked"
       },
       "stem": {
-        "base": "block/plant/habanero/stem"
+        "base": "block/plant/pepper-common/oldwood"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       },
       "hook": {
-        "base": "game:block/metal/ingot/iron"
+        "base": "block/food/hook"
       }
     },
     "hangingpepperbundle-dried-habanero": {
       "base": {
-        "base": "block/plant/habanero/pepper"
+        "base": "item/food/pepper/habanero-dried"
       },
       "stem": {
-        "base": "block/plant/habanero/stem"
+        "base": "block/plant/pepper-common/oldwood"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       },
       "hook": {
-        "base": "game:block/metal/ingot/iron"
+        "base": "block/food/hook"
       }
     },
     "hangingpepperbundle-raw-serrano": {
       "base": {
-        "base": "block/plant/serrano/pepper"
+        "base": "item/food/pepper/serrano"
       },
       "stem": {
-        "base": "block/plant/serrano/stem"
+        "base": "block/plant/pepper-common/stem"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       },
       "hook": {
-        "base": "game:block/metal/ingot/iron"
+        "base": "block/food/hook"
       }
     },
     "hangingpepperbundle-baked-serrano": {
       "base": {
-        "base": "item/food/prepared/pepper-skins"
+        "base": "item/food/pepper/serrano-baked"
       },
       "stem": {
-        "base": "block/plant/serrano/stem"
+        "base": "block/plant/pepper-common/oldwood"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       },
       "hook": {
-        "base": "game:block/metal/ingot/iron"
+        "base": "block/food/hook"
       }
     },
     "hangingpepperbundle-dried-serrano": {
       "base": {
-        "base": "item/food/prepared/pepper-skins"
+        "base": "item/food/pepper/serrano-dried"
       },
       "stem": {
-        "base": "block/plant/serrano/stem"
+        "base": "block/plant/pepper-common/oldwood"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       },
       "hook": {
-        "base": "game:block/metal/ingot/iron"
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-raw-cayenne": {
+      "base": {
+        "base": "item/food/pepper/cayenne"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-raw-poblano": {
+      "base": {
+        "base": "item/food/pepper/poblano"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-raw-banana-pepper": {
+      "base": {
+        "base": "item/food/pepper/banana-pepper"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-raw-ghost-pepper": {
+      "base": {
+        "base": "item/food/pepper/ghost-pepper"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-raw-bell-pepper": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-raw-bell-pepper-red": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-red"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-raw-bell-pepper-orange": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-orange"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-raw-bell-pepper-yellow": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-yellow"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-baked-cayenne": {
+      "base": {
+        "base": "item/food/pepper/cayenne-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-baked-poblano": {
+      "base": {
+        "base": "item/food/pepper/poblano-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-baked-banana-pepper": {
+      "base": {
+        "base": "item/food/pepper/banana-pepper-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-baked-ghost-pepper": {
+      "base": {
+        "base": "item/food/pepper/ghost-pepper-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-baked-bell-pepper": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-baked-bell-pepper-red": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-red-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-baked-bell-pepper-orange": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-orange-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-baked-bell-pepper-yellow": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-yellow-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-dried-cayenne": {
+      "base": {
+        "base": "item/food/pepper/cayenne-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-dried-poblano": {
+      "base": {
+        "base": "item/food/pepper/poblano-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-dried-banana-pepper": {
+      "base": {
+        "base": "item/food/pepper/banana-pepper-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-dried-ghost-pepper": {
+      "base": {
+        "base": "item/food/pepper/ghost-pepper-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-dried-bell-pepper": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-dried-bell-pepper-red": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-red-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-dried-bell-pepper-orange": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-orange-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
+      }
+    },
+    "hangingpepperbundle-dried-bell-pepper-yellow": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-yellow-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      },
+      "hook": {
+        "base": "block/food/hook"
       }
     }
   },

@@ -1,0 +1,278 @@
+{
+  "code": "peppermash",
+  "variantgroups": [
+    {
+      "code": "type",
+      "states": [
+        "jalapeno",
+        "habanero",
+        "serrano",
+        "cayenne",
+        "poblano",
+        "banana-pepper",
+        "ghost-pepper",
+        "bell-pepper",
+        "bell-pepper-red",
+        "bell-pepper-orange",
+        "bell-pepper-yellow"
+      ]
+    }
+  ],
+  "creativeinventory": {
+    "general": [
+      "*"
+    ],
+    "items": [
+      "*"
+    ]
+  },
+  "maxstacksize": 64,
+  "shape": {
+    "base": "item/food/mash"
+  },
+  "textures": {
+    "base": {
+      "base": "item/food/mash/{type}"
+    }
+  },
+  "attributesByType": {
+    "*-jalapeno": {
+      "peppermodSpice": 25,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:sauce-title",
+            "text": "peppermod:sauce-method"
+          },
+          {
+            "title": "peppermod:bottles-title",
+            "text": "peppermod:bottles-method"
+          }
+        ]
+      },
+      "inContainerTexture": {
+        "base": "peppermod:item/food/mash/jalapeno"
+      }
+    },
+    "*-habanero": {
+      "peppermodSpice": 50,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:sauce-title",
+            "text": "peppermod:sauce-method"
+          },
+          {
+            "title": "peppermod:bottles-title",
+            "text": "peppermod:bottles-method"
+          }
+        ]
+      },
+      "inContainerTexture": {
+        "base": "peppermod:item/food/mash/habanero"
+      }
+    },
+    "*-serrano": {
+      "peppermodSpice": 40,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:sauce-title",
+            "text": "peppermod:sauce-method"
+          },
+          {
+            "title": "peppermod:bottles-title",
+            "text": "peppermod:bottles-method"
+          }
+        ]
+      },
+      "inContainerTexture": {
+        "base": "peppermod:item/food/mash/serrano"
+      }
+    },
+    "*-cayenne": {
+      "peppermodSpice": 50,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:sauce-title",
+            "text": "peppermod:sauce-method"
+          },
+          {
+            "title": "peppermod:bottles-title",
+            "text": "peppermod:bottles-method"
+          }
+        ]
+      },
+      "inContainerTexture": {
+        "base": "peppermod:item/food/mash/cayenne"
+      }
+    },
+    "*-poblano": {
+      "peppermodSpice": 15,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:sauce-title",
+            "text": "peppermod:sauce-method"
+          },
+          {
+            "title": "peppermod:bottles-title",
+            "text": "peppermod:bottles-method"
+          }
+        ]
+      },
+      "inContainerTexture": {
+        "base": "peppermod:item/food/mash/poblano"
+      }
+    },
+    "*-banana-pepper": {
+      "peppermodSpice": 10,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:sauce-title",
+            "text": "peppermod:sauce-method"
+          },
+          {
+            "title": "peppermod:bottles-title",
+            "text": "peppermod:bottles-method"
+          }
+        ]
+      },
+      "inContainerTexture": {
+        "base": "peppermod:item/food/mash/banana-pepper"
+      }
+    },
+    "*-ghost-pepper": {
+      "peppermodSpice": 100,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:sauce-title",
+            "text": "peppermod:sauce-method"
+          },
+          {
+            "title": "peppermod:bottles-title",
+            "text": "peppermod:bottles-method"
+          }
+        ]
+      },
+      "inContainerTexture": {
+        "base": "peppermod:item/food/mash/ghost-pepper"
+      }
+    },
+    "*-bell-pepper": {
+      "peppermodSpice": 0,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:sauce-title",
+            "text": "peppermod:sauce-method"
+          },
+          {
+            "title": "peppermod:bottles-title",
+            "text": "peppermod:bottles-method"
+          }
+        ]
+      },
+      "inContainerTexture": {
+        "base": "peppermod:item/food/mash/bell-pepper"
+      }
+    },
+    "*-bell-pepper-red": {
+      "peppermodSpice": 0,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:sauce-title",
+            "text": "peppermod:sauce-method"
+          },
+          {
+            "title": "peppermod:bottles-title",
+            "text": "peppermod:bottles-method"
+          }
+        ]
+      },
+      "inContainerTexture": {
+        "base": "peppermod:item/food/mash/bell-pepper-red"
+      }
+    },
+    "*-bell-pepper-orange": {
+      "peppermodSpice": 0,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:sauce-title",
+            "text": "peppermod:sauce-method"
+          },
+          {
+            "title": "peppermod:bottles-title",
+            "text": "peppermod:bottles-method"
+          }
+        ]
+      },
+      "inContainerTexture": {
+        "base": "peppermod:item/food/mash/bell-pepper-orange"
+      }
+    },
+    "*-bell-pepper-yellow": {
+      "peppermodSpice": 0,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:sauce-title",
+            "text": "peppermod:sauce-method"
+          },
+          {
+            "title": "peppermod:bottles-title",
+            "text": "peppermod:bottles-method"
+          }
+        ]
+      },
+      "inContainerTexture": {
+        "base": "peppermod:item/food/mash/bell-pepper-yellow"
+      }
+    }
+  },
+  "transitionableProps": [
+    {
+      "type": "Perish",
+      "freshHours": {
+        "avg": 720
+      },
+      "transitionHours": {
+        "avg": 168
+      },
+      "transitionedStack": {
+        "type": "item",
+        "code": "game:rot"
+      },
+      "transitionRatio": 1
+    }
+  ],
+  "guiTransform": {
+    "rotation": {
+      "x": -28,
+      "y": 32,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 1.52
+  },
+  "groundTransform": {
+    "scale": 1.8
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.8,
+      "y": -0.45,
+      "z": -0.55
+    },
+    "scale": 0.6
+  }
+}

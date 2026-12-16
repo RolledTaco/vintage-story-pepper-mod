@@ -1,0 +1,86 @@
+[
+  {
+    "op": "add",
+    "file": "peppermod:itemtypes/food/preparedpepper.json",
+    "path": "/grindingPropsByType",
+    "value": {
+      "preparedpepper-dried-jalapeno": {
+        "groundStack": {
+          "type": "item",
+          "code": "peppermod:crushedpepper-jalapeno",
+          "quantity": 2
+        }
+      },
+      "preparedpepper-dried-serrano": {
+        "groundStack": {
+          "type": "item",
+          "code": "peppermod:crushedpepper-serrano",
+          "quantity": 2
+        }
+      },
+      "preparedpepper-dried-habanero": {
+        "groundStack": {
+          "type": "item",
+          "code": "peppermod:crushedpepper-habanero",
+          "quantity": 2
+        }
+      },
+      "preparedpepper-dried-cayenne": {
+        "groundStack": {
+          "type": "item",
+          "code": "peppermod:crushedpepper-cayenne",
+          "quantity": 3
+        }
+      },
+      "preparedpepper-dried-poblano": {
+        "groundStack": {
+          "type": "item",
+          "code": "peppermod:crushedpepper-poblano",
+          "quantity": 2
+        }
+      },
+      "preparedpepper-dried-banana-pepper": {
+        "groundStack": {
+          "type": "item",
+          "code": "peppermod:crushedpepper-banana-pepper",
+          "quantity": 2
+        }
+      },
+      "preparedpepper-dried-ghost-pepper": {
+        "groundStack": {
+          "type": "item",
+          "code": "peppermod:crushedpepper-ghost-pepper",
+          "quantity": 2
+        }
+      },
+      "preparedpepper-dried-bell-pepper": {
+        "groundStack": {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper",
+          "quantity": 2
+        }
+      },
+      "preparedpepper-dried-bell-pepper-red": {
+        "groundStack": {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-red",
+          "quantity": 2
+        }
+      },
+      "preparedpepper-dried-bell-pepper-orange": {
+        "groundStack": {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-orange",
+          "quantity": 2
+        }
+      },
+      "preparedpepper-dried-bell-pepper-yellow": {
+        "groundStack": {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-yellow",
+          "quantity": 2
+        }
+      }
+    }
+  }
+]

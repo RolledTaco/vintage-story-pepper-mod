@@ -1,0 +1,31 @@
+{
+  "name": "peppermod:cast-bottle",
+  "ingredientPattern": "SF\tGM",
+  "width": 2,
+  "height": 2,
+  "shapeless": true,
+  "ingredients": {
+    "G": {
+      "type": "block",
+      "code": "game:glass-plain"
+    },
+    "S": {
+      "type": "item",
+      "code": "game:stick"
+    },
+    "F": {
+      "type": "item",
+      "code": "game:flaxfibers"
+    },
+    "M": {
+      "type": "block",
+      "code": "peppermod:bottlemold-fired",
+      "consume": false
+    }
+  },
+  "output": {
+    "type": "block",
+    "code": "peppermod:saucebottle",
+    "quantity": 4
+  }
+}

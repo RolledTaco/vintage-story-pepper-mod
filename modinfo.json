@@ -5,8 +5,8 @@
     "authors":  [
                     "RolledTaco"
                 ],
-    "description":  "Adds perennial pepper plants, pepper seeds, and pepper foods to Vintage Story.",
-    "version":  "0.4.1",
+    "description":  "Grow eight varieties of perennial peppers, preserve your harvest, and make custom hot sauces with labels you draw yourself.",
+    "version":  "1.0.0",
     "dependencies":  {
                          "game":  "",
                          "survival": ""

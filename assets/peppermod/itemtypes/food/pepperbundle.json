@@ -15,7 +15,15 @@
       "states": [
         "jalapeno",
         "habanero",
-        "serrano"
+        "serrano",
+        "cayenne",
+        "poblano",
+        "banana-pepper",
+        "ghost-pepper",
+        "bell-pepper",
+        "bell-pepper-red",
+        "bell-pepper-orange",
+        "bell-pepper-yellow"
       ]
     }
   ],
@@ -35,101 +43,365 @@
   "texturesByType": {
     "pepperbundle-raw-jalapeno": {
       "base": {
-        "base": "block/plant/jalapeno/pepper"
+        "base": "item/food/pepper/jalapeno"
       },
       "stem": {
-        "base": "block/plant/jalapeno/stem"
+        "base": "block/plant/pepper-common/stem"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       }
     },
     "pepperbundle-baked-jalapeno": {
       "base": {
-        "base": "item/food/prepared/pepper-skins"
+        "base": "item/food/pepper/jalapeno-baked"
       },
       "stem": {
-        "base": "block/plant/jalapeno/stem"
+        "base": "block/plant/pepper-common/oldwood"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       }
     },
     "pepperbundle-dried-jalapeno": {
       "base": {
-        "base": "item/food/prepared/pepper-skins"
+        "base": "item/food/pepper/jalapeno-dried"
       },
       "stem": {
-        "base": "block/plant/jalapeno/stem"
+        "base": "block/plant/pepper-common/oldwood"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       }
     },
     "pepperbundle-raw-habanero": {
       "base": {
-        "base": "block/plant/habanero/pepper"
+        "base": "item/food/pepper/habanero"
       },
       "stem": {
-        "base": "block/plant/habanero/stem"
+        "base": "block/plant/pepper-common/stem"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       }
     },
     "pepperbundle-baked-habanero": {
       "base": {
-        "base": "block/plant/habanero/pepper"
+        "base": "item/food/pepper/habanero-baked"
       },
       "stem": {
-        "base": "block/plant/habanero/stem"
+        "base": "block/plant/pepper-common/oldwood"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       }
     },
     "pepperbundle-dried-habanero": {
       "base": {
-        "base": "block/plant/habanero/pepper"
+        "base": "item/food/pepper/habanero-dried"
       },
       "stem": {
-        "base": "block/plant/habanero/stem"
+        "base": "block/plant/pepper-common/oldwood"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       }
     },
     "pepperbundle-raw-serrano": {
       "base": {
-        "base": "block/plant/serrano/pepper"
+        "base": "item/food/pepper/serrano"
       },
       "stem": {
-        "base": "block/plant/serrano/stem"
+        "base": "block/plant/pepper-common/stem"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       }
     },
     "pepperbundle-baked-serrano": {
       "base": {
-        "base": "item/food/prepared/pepper-skins"
+        "base": "item/food/pepper/serrano-baked"
       },
       "stem": {
-        "base": "block/plant/serrano/stem"
+        "base": "block/plant/pepper-common/oldwood"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
       }
     },
     "pepperbundle-dried-serrano": {
       "base": {
-        "base": "item/food/prepared/pepper-skins"
+        "base": "item/food/pepper/serrano-dried"
       },
       "stem": {
-        "base": "block/plant/serrano/stem"
+        "base": "block/plant/pepper-common/oldwood"
       },
       "cord": {
-        "base": "game:block/linen"
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-raw-cayenne": {
+      "base": {
+        "base": "item/food/pepper/cayenne"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-raw-poblano": {
+      "base": {
+        "base": "item/food/pepper/poblano"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-raw-banana-pepper": {
+      "base": {
+        "base": "item/food/pepper/banana-pepper"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-raw-ghost-pepper": {
+      "base": {
+        "base": "item/food/pepper/ghost-pepper"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-raw-bell-pepper": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-raw-bell-pepper-red": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-red"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-raw-bell-pepper-orange": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-orange"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-raw-bell-pepper-yellow": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-yellow"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-baked-cayenne": {
+      "base": {
+        "base": "item/food/pepper/cayenne-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-baked-poblano": {
+      "base": {
+        "base": "item/food/pepper/poblano-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-baked-banana-pepper": {
+      "base": {
+        "base": "item/food/pepper/banana-pepper-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-baked-ghost-pepper": {
+      "base": {
+        "base": "item/food/pepper/ghost-pepper-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-baked-bell-pepper": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-baked-bell-pepper-red": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-red-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-baked-bell-pepper-orange": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-orange-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-baked-bell-pepper-yellow": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-yellow-baked"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-dried-cayenne": {
+      "base": {
+        "base": "item/food/pepper/cayenne-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-dried-poblano": {
+      "base": {
+        "base": "item/food/pepper/poblano-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-dried-banana-pepper": {
+      "base": {
+        "base": "item/food/pepper/banana-pepper-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-dried-ghost-pepper": {
+      "base": {
+        "base": "item/food/pepper/ghost-pepper-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-dried-bell-pepper": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-dried-bell-pepper-red": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-red-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-dried-bell-pepper-orange": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-orange-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
+      }
+    },
+    "pepperbundle-dried-bell-pepper-yellow": {
+      "base": {
+        "base": "item/food/pepper/bell-pepper-yellow-dried"
+      },
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "cord": {
+        "base": "item/food/pepper/cord"
       }
     }
   },
@@ -148,9 +420,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.44145,
-          "z": 0
+          "x": 0.0002129971981048584,
+          "y": -0.4363343620300293,
+          "z": -0.009865522384643555
         },
         "rotation": {
           "x": 90,
@@ -162,9 +434,17 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.32
+        "scale": 0.3188477
       },
-      "airDryHours": 168
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
     },
     "pepperbundle-baked-jalapeno": {
       "peppermodBundleCount": 8,
@@ -181,9 +461,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.44145,
-          "z": 0
+          "x": 0.0002129971981048584,
+          "y": -0.4363343620300293,
+          "z": -0.009865522384643555
         },
         "rotation": {
           "x": 90,
@@ -195,9 +475,17 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.32
+        "scale": 0.3188477
       },
-      "airDryHours": 168
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
     },
     "pepperbundle-dried-jalapeno": {
       "peppermodBundleCount": 8,
@@ -213,9 +501,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.44145,
-          "z": 0
+          "x": -0.00012969970703125,
+          "y": -0.4425919556617737,
+          "z": -0.013670206069946289
         },
         "rotation": {
           "x": 90,
@@ -227,9 +515,17 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.32
+        "scale": 0.32680956
       },
-      "airDryHours": 168
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
     },
     "pepperbundle-raw-habanero": {
       "peppermodBundleCount": 8,
@@ -245,9 +541,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.450182982617727,
-          "z": 0
+          "x": 0.0024158060550689697,
+          "y": -0.43022297859191894,
+          "z": -0.027679920196533203
         },
         "rotation": {
           "x": 90,
@@ -259,9 +555,17 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.32
+        "scale": 0.35612696
       },
-      "airDryHours": 168
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
     },
     "pepperbundle-baked-habanero": {
       "peppermodBundleCount": 8,
@@ -278,9 +582,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.450182982617727,
-          "z": 0
+          "x": 0.0024158060550689697,
+          "y": -0.43022297859191894,
+          "z": -0.027679920196533203
         },
         "rotation": {
           "x": 90,
@@ -292,9 +596,17 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.32
+        "scale": 0.35612696
       },
-      "airDryHours": 168
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
     },
     "pepperbundle-dried-habanero": {
       "peppermodBundleCount": 8,
@@ -310,9 +622,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.450182982617727,
-          "z": 0
+          "x": 0.0016276538372039795,
+          "y": -0.4392231011390686,
+          "z": -0.029920578002929688
         },
         "rotation": {
           "x": 90,
@@ -324,9 +636,17 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.32
+        "scale": 0.36081603
       },
-      "airDryHours": 168
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
     },
     "pepperbundle-raw-serrano": {
       "peppermodBundleCount": 8,
@@ -343,9 +663,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.4514872364651349,
-          "z": 0
+          "x": 2.086162567138672E-07,
+          "y": -0.4445542597770691,
+          "z": -0.010323762893676758
         },
         "rotation": {
           "x": 90,
@@ -357,7 +677,15 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.32
+        "scale": 0.31980678
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
       }
     },
     "pepperbundle-baked-serrano": {
@@ -376,9 +704,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.4514872364651349,
-          "z": 0
+          "x": 2.086162567138672E-07,
+          "y": -0.4445542597770691,
+          "z": -0.010323762893676758
         },
         "rotation": {
           "x": 90,
@@ -390,7 +718,15 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.32
+        "scale": 0.31980678
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
       }
     },
     "pepperbundle-dried-serrano": {
@@ -408,9 +744,9 @@
       },
       "onDisplayTransform": {
         "translation": {
-          "x": 0,
-          "y": -0.4514872364651349,
-          "z": 0
+          "x": -0.0005727410316467285,
+          "y": -0.44566630363464355,
+          "z": -0.014173507690429688
         },
         "rotation": {
           "x": 90,
@@ -422,7 +758,983 @@
           "y": 0.5,
           "z": 0.5
         },
-        "scale": 0.32
+        "scale": 0.32786286
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-raw-cayenne": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 40000,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0,
+        "levelTo": 0.4,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "resultCode": "peppermod:pepperbundle-baked-cayenne",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0002759099006652832,
+          "y": -0.4423817002773285,
+          "z": -0.007353782653808594
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.3135916
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-raw-poblano": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 1500,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0,
+        "levelTo": 0.4,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "resultCode": "peppermod:pepperbundle-baked-poblano",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0007160305976867676,
+          "y": -0.425225248336792,
+          "z": -0.009951472282409668
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.3190277
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-raw-banana-pepper": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 500,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0,
+        "levelTo": 0.4,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "resultCode": "peppermod:pepperbundle-baked-banana-pepper",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.00025007128715515137,
+          "y": -0.43688135385513305,
+          "z": -0.01018822193145752
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.3195232
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-raw-ghost-pepper": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 1000000,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0,
+        "levelTo": 0.4,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "resultCode": "peppermod:pepperbundle-baked-ghost-pepper",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0002948641777038574,
+          "y": -0.4365135335922241,
+          "z": -0.013936400413513184
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.32736662
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-raw-bell-pepper": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0,
+        "levelTo": 0.4,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "resultCode": "peppermod:pepperbundle-baked-bell-pepper",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0014525651931762695,
+          "y": -0.415514280796051,
+          "z": -0.024473190307617188
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.34941643
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-raw-bell-pepper-red": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0,
+        "levelTo": 0.4,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "resultCode": "peppermod:pepperbundle-baked-bell-pepper-red",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0014525651931762695,
+          "y": -0.415514280796051,
+          "z": -0.024473190307617188
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.34941643
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-raw-bell-pepper-orange": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0,
+        "levelTo": 0.4,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "resultCode": "peppermod:pepperbundle-baked-bell-pepper-orange",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0014525651931762695,
+          "y": -0.415514280796051,
+          "z": -0.024473190307617188
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.34941643
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-raw-bell-pepper-yellow": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0,
+        "levelTo": 0.4,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "resultCode": "peppermod:pepperbundle-baked-bell-pepper-yellow",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0014525651931762695,
+          "y": -0.415514280796051,
+          "z": -0.024473190307617188
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.34941643
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-baked-cayenne": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 20000,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.4,
+        "levelTo": 0.8,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-raw-cayenne",
+        "resultCode": "peppermod:pepperbundle-dried-cayenne",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0002759099006652832,
+          "y": -0.4423817002773285,
+          "z": -0.007353782653808594
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.3135916
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-baked-poblano": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 750,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.4,
+        "levelTo": 0.8,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-raw-poblano",
+        "resultCode": "peppermod:pepperbundle-dried-poblano",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0007160305976867676,
+          "y": -0.425225248336792,
+          "z": -0.009951472282409668
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.3190277
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-baked-banana-pepper": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 250,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.4,
+        "levelTo": 0.8,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-raw-banana-pepper",
+        "resultCode": "peppermod:pepperbundle-dried-banana-pepper",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.00025007128715515137,
+          "y": -0.43688135385513305,
+          "z": -0.01018822193145752
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.3195232
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-baked-ghost-pepper": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 500000,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.4,
+        "levelTo": 0.8,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-raw-ghost-pepper",
+        "resultCode": "peppermod:pepperbundle-dried-ghost-pepper",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0002948641777038574,
+          "y": -0.4365135335922241,
+          "z": -0.013936400413513184
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.32736662
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-baked-bell-pepper": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.4,
+        "levelTo": 0.8,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-raw-bell-pepper",
+        "resultCode": "peppermod:pepperbundle-dried-bell-pepper",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0014525651931762695,
+          "y": -0.415514280796051,
+          "z": -0.024473190307617188
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.34941643
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-baked-bell-pepper-red": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.4,
+        "levelTo": 0.8,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-raw-bell-pepper-red",
+        "resultCode": "peppermod:pepperbundle-dried-bell-pepper-red",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0014525651931762695,
+          "y": -0.415514280796051,
+          "z": -0.024473190307617188
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.34941643
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-baked-bell-pepper-orange": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.4,
+        "levelTo": 0.8,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-raw-bell-pepper-orange",
+        "resultCode": "peppermod:pepperbundle-dried-bell-pepper-orange",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0014525651931762695,
+          "y": -0.415514280796051,
+          "z": -0.024473190307617188
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.34941643
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-baked-bell-pepper-yellow": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.4,
+        "levelTo": 0.8,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-raw-bell-pepper-yellow",
+        "resultCode": "peppermod:pepperbundle-dried-bell-pepper-yellow",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0014525651931762695,
+          "y": -0.415514280796051,
+          "z": -0.024473190307617188
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.34941643
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-dried-cayenne": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 10000,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-baked-cayenne",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0004603266716003418,
+          "y": -0.4466769003868103,
+          "z": -0.011569201946258545
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.322413
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-dried-poblano": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 375,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-baked-poblano",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0008966922760009766,
+          "y": -0.4338974857330322,
+          "z": -0.012816786766052246
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.3250237
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-dried-banana-pepper": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 125,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-baked-banana-pepper",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0001036524772644043,
+          "y": -0.44285624265670775,
+          "z": -0.01437985897064209
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.3282947
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-dried-ghost-pepper": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 250000,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-baked-ghost-pepper",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0005271434783935547,
+          "y": -0.44301538705825805,
+          "z": -0.017265915870666504
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.3343342
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-dried-bell-pepper": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-baked-bell-pepper",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0009152889251708984,
+          "y": -0.42629151582717895,
+          "z": -0.02735966444015503
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.35545695
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-dried-bell-pepper-red": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-baked-bell-pepper-red",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0009152889251708984,
+          "y": -0.42629151582717895,
+          "z": -0.02735966444015503
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.35545695
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-dried-bell-pepper-orange": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-baked-bell-pepper-orange",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0009152889251708984,
+          "y": -0.42629151582717895,
+          "z": -0.02735966444015503
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.35545695
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
+      }
+    },
+    "pepperbundle-dried-bell-pepper-yellow": {
+      "peppermodBundleCount": 8,
+      "peppermodScoville": 0,
+      "bakingProperties": {
+        "temp": 160,
+        "levelFrom": 0.8,
+        "levelTo": 1,
+        "startScaleY": 1,
+        "endScaleY": 1,
+        "initialCode": "peppermod:pepperbundle-baked-bell-pepper-yellow",
+        "largeItem": false
+      },
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0009152889251708984,
+          "y": -0.42629151582717895,
+          "z": -0.02735966444015503
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.35545695
+      },
+      "airDryHours": 168,
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-bundle"
+          }
+        ]
       }
     }
   },
@@ -573,6 +1885,398 @@
         },
         "transitionRatio": 2
       }
+    ],
+    "pepperbundle-raw-cayenne": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-raw-poblano": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-raw-banana-pepper": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-raw-ghost-pepper": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-raw-bell-pepper": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-raw-bell-pepper-red": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-raw-bell-pepper-orange": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-raw-bell-pepper-yellow": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-baked-cayenne": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168,
+          "var": 24
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-baked-poblano": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168,
+          "var": 24
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-baked-banana-pepper": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168,
+          "var": 24
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-baked-ghost-pepper": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168,
+          "var": 24
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-baked-bell-pepper": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168,
+          "var": 24
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-baked-bell-pepper-red": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168,
+          "var": 24
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-baked-bell-pepper-orange": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168,
+          "var": 24
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-baked-bell-pepper-yellow": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 168,
+          "var": 24
+        },
+        "transitionHours": {
+          "avg": 24
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-dried-cayenne": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 2880
+        },
+        "transitionHours": {
+          "avg": 168
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-dried-poblano": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 2880
+        },
+        "transitionHours": {
+          "avg": 168
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-dried-banana-pepper": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 2880
+        },
+        "transitionHours": {
+          "avg": 168
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-dried-ghost-pepper": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 2880
+        },
+        "transitionHours": {
+          "avg": 168
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-dried-bell-pepper": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 2880
+        },
+        "transitionHours": {
+          "avg": 168
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-dried-bell-pepper-red": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 2880
+        },
+        "transitionHours": {
+          "avg": 168
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-dried-bell-pepper-orange": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 2880
+        },
+        "transitionHours": {
+          "avg": 168
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
+    ],
+    "pepperbundle-dried-bell-pepper-yellow": [
+      {
+        "type": "Perish",
+        "freshHours": {
+          "avg": 2880
+        },
+        "transitionHours": {
+          "avg": 168
+        },
+        "transitionedStack": {
+          "type": "item",
+          "code": "game:rot"
+        },
+        "transitionRatio": 2
+      }
     ]
   },
   "combustiblePropsByType": {
@@ -641,13 +2345,189 @@
         "code": "peppermod:pepperbundle-dried-serrano"
       },
       "requiresContainer": false
+    },
+    "pepperbundle-raw-cayenne": {
+      "meltingPoint": 200,
+      "meltingDuration": 20,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-cayenne"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-raw-poblano": {
+      "meltingPoint": 200,
+      "meltingDuration": 20,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-poblano"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-raw-banana-pepper": {
+      "meltingPoint": 200,
+      "meltingDuration": 20,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-banana-pepper"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-raw-ghost-pepper": {
+      "meltingPoint": 200,
+      "meltingDuration": 20,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-ghost-pepper"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-raw-bell-pepper": {
+      "meltingPoint": 200,
+      "meltingDuration": 20,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-bell-pepper"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-raw-bell-pepper-red": {
+      "meltingPoint": 200,
+      "meltingDuration": 20,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-bell-pepper-red"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-raw-bell-pepper-orange": {
+      "meltingPoint": 200,
+      "meltingDuration": 20,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-bell-pepper-orange"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-raw-bell-pepper-yellow": {
+      "meltingPoint": 200,
+      "meltingDuration": 20,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-bell-pepper-yellow"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-baked-cayenne": {
+      "meltingPoint": 200,
+      "meltingDuration": 40,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-cayenne"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-baked-poblano": {
+      "meltingPoint": 200,
+      "meltingDuration": 40,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-poblano"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-baked-banana-pepper": {
+      "meltingPoint": 200,
+      "meltingDuration": 40,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-banana-pepper"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-baked-ghost-pepper": {
+      "meltingPoint": 200,
+      "meltingDuration": 40,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-ghost-pepper"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-baked-bell-pepper": {
+      "meltingPoint": 200,
+      "meltingDuration": 40,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-bell-pepper"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-baked-bell-pepper-red": {
+      "meltingPoint": 200,
+      "meltingDuration": 40,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-bell-pepper-red"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-baked-bell-pepper-orange": {
+      "meltingPoint": 200,
+      "meltingDuration": 40,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-bell-pepper-orange"
+      },
+      "requiresContainer": false
+    },
+    "pepperbundle-baked-bell-pepper-yellow": {
+      "meltingPoint": 200,
+      "meltingDuration": 40,
+      "smeltedRatio": 1,
+      "smeltingType": "bake",
+      "smeltedStack": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-bell-pepper-yellow"
+      },
+      "requiresContainer": false
     }
   },
   "groundTransformByType": {
     "pepperbundle-raw-jalapeno": {
       "translation": {
         "x": 0,
-        "y": -0.33828,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
@@ -656,16 +2536,16 @@
         "z": 0
       },
       "origin": {
-        "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "x": 0.49933,
+        "y": 0.53094,
+        "z": 0.66831
       },
-      "scale": 1
+      "scale": 3
     },
     "pepperbundle-baked-jalapeno": {
       "translation": {
         "x": 0,
-        "y": -0.33828,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
@@ -674,16 +2554,16 @@
         "z": 0
       },
       "origin": {
-        "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "x": 0.49933,
+        "y": 0.53094,
+        "z": 0.66831
       },
-      "scale": 1
+      "scale": 3
     },
     "pepperbundle-dried-jalapeno": {
       "translation": {
         "x": 0,
-        "y": -0.33828,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
@@ -692,16 +2572,16 @@
         "z": 0
       },
       "origin": {
-        "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "x": 0.5004,
+        "y": 0.54183,
+        "z": 0.64506
       },
-      "scale": 1
+      "scale": 3
     },
     "pepperbundle-raw-habanero": {
       "translation": {
         "x": 0,
-        "y": -0.36557182068039684,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
@@ -710,16 +2590,16 @@
         "z": 0
       },
       "origin": {
-        "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "x": 0.49322,
+        "y": 0.57772,
+        "z": 0.66785
       },
-      "scale": 1
+      "scale": 3
     },
     "pepperbundle-baked-habanero": {
       "translation": {
         "x": 0,
-        "y": -0.36557182068039684,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
@@ -728,16 +2608,16 @@
         "z": 0
       },
       "origin": {
-        "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "x": 0.49322,
+        "y": 0.57772,
+        "z": 0.66785
       },
-      "scale": 1
+      "scale": 3
     },
     "pepperbundle-dried-habanero": {
       "translation": {
         "x": 0,
-        "y": -0.36557182068039684,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
@@ -746,16 +2626,16 @@
         "z": 0
       },
       "origin": {
-        "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "x": 0.49549,
+        "y": 0.58292,
+        "z": 0.64073
       },
-      "scale": 1
+      "scale": 3
     },
     "pepperbundle-raw-serrano": {
       "translation": {
         "x": 0,
-        "y": -0.3696476139535465,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
@@ -765,15 +2645,15 @@
       },
       "origin": {
         "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "y": 0.53228,
+        "z": 0.6421
       },
-      "scale": 1
+      "scale": 3
     },
     "pepperbundle-baked-serrano": {
       "translation": {
         "x": 0,
-        "y": -0.3696476139535465,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
@@ -783,15 +2663,15 @@
       },
       "origin": {
         "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "y": 0.53228,
+        "z": 0.6421
       },
-      "scale": 1
+      "scale": 3
     },
     "pepperbundle-dried-serrano": {
       "translation": {
         "x": 0,
-        "y": -0.3696476139535465,
+        "y": 0.004,
         "z": 0
       },
       "rotation": {
@@ -800,18 +2680,450 @@
         "z": 0
       },
       "origin": {
-        "x": 0.5,
-        "y": 0.5,
-        "z": 0.5
+        "x": 0.50175,
+        "y": 0.54323,
+        "z": 0.63522
       },
-      "scale": 1
+      "scale": 3
+    },
+    "pepperbundle-raw-cayenne": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50088,
+        "y": 0.52345,
+        "z": 0.65185
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-raw-poblano": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50224,
+        "y": 0.53119,
+        "z": 0.70304
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-raw-banana-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49922,
+        "y": 0.53189,
+        "z": 0.66624
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-raw-ghost-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.5009,
+        "y": 0.54257,
+        "z": 0.66338
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-raw-bell-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49584,
+        "y": 0.57004,
+        "z": 0.71317
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-raw-bell-pepper-red": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49584,
+        "y": 0.57004,
+        "z": 0.71317
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-raw-bell-pepper-orange": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49584,
+        "y": 0.57004,
+        "z": 0.71317
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-raw-bell-pepper-yellow": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49584,
+        "y": 0.57004,
+        "z": 0.71317
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-baked-cayenne": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50088,
+        "y": 0.52345,
+        "z": 0.65185
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-baked-poblano": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50224,
+        "y": 0.53119,
+        "z": 0.70304
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-baked-banana-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49922,
+        "y": 0.53189,
+        "z": 0.66624
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-baked-ghost-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.5009,
+        "y": 0.54257,
+        "z": 0.66338
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-baked-bell-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49584,
+        "y": 0.57004,
+        "z": 0.71317
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-baked-bell-pepper-red": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49584,
+        "y": 0.57004,
+        "z": 0.71317
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-baked-bell-pepper-orange": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49584,
+        "y": 0.57004,
+        "z": 0.71317
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-baked-bell-pepper-yellow": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49584,
+        "y": 0.57004,
+        "z": 0.71317
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-dried-cayenne": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50143,
+        "y": 0.53588,
+        "z": 0.63437
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-dried-poblano": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50276,
+        "y": 0.53943,
+        "z": 0.67261
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-dried-banana-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50032,
+        "y": 0.5438,
+        "z": 0.6436
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-dried-ghost-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50158,
+        "y": 0.55164,
+        "z": 0.64053
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-dried-bell-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49742,
+        "y": 0.57697,
+        "z": 0.67923
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-dried-bell-pepper-red": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49742,
+        "y": 0.57697,
+        "z": 0.67923
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-dried-bell-pepper-orange": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49742,
+        "y": 0.57697,
+        "z": 0.67923
+      },
+      "scale": 3.0
+    },
+    "pepperbundle-dried-bell-pepper-yellow": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49742,
+        "y": 0.57697,
+        "z": 0.67923
+      },
+      "scale": 3.0
     }
   },
   "guiTransform": {
     "rotation": {
       "x": -10,
       "y": 20,
-      "z": -12
+      "z": 168
     },
     "origin": {
       "x": 0.5,

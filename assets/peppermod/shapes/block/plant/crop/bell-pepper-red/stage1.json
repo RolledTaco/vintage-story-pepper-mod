@@ -1,0 +1,242 @@
+{
+  "editor": {
+    "allAngles": true,
+    "backdrops": [],
+    "attachments": []
+  },
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "stem": "block/plant/pepper-common/stem",
+    "leaf": "block/plant/pepper-common/seedling",
+    "pepper": "item/food/pepper/bell-pepper-red",
+    "peppergreen": "block/plant/pepper-common/immature"
+  },
+  "textureSizes": {
+    "stem": [
+      16,
+      16
+    ],
+    "leaf": [
+      16,
+      16
+    ],
+    "pepper": [
+      16,
+      16
+    ],
+    "peppergreen": [
+      16,
+      16
+    ]
+  },
+  "elements": [
+    {
+      "name": "Bell-pepper-redRoot",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrigin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Fork-tip",
+      "from": [
+        7.87867,
+        -0.00198,
+        7.90367
+      ],
+      "to": [
+        8.17133,
+        1.58198,
+        8.19633
+      ],
+      "rotationOrigin": [
+        8.025,
+        0.79,
+        8.05
+      ],
+      "rotationX": 3.61968,
+      "rotationY": -0.05716,
+      "rotationZ": -1.80894,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            0,
+            4,
+            3
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            0,
+            7,
+            3
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            0,
+            10,
+            3
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            0,
+            13,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Cotyledon-0",
+      "from": [
+        7.18,
+        1.49,
+        8.1
+      ],
+      "to": [
+        8.92,
+        4,
+        8.1
+      ],
+      "rotationOrigin": [
+        8.05,
+        1.58,
+        8.1
+      ],
+      "rotationX": 37.34172,
+      "rotationY": -7.17695,
+      "rotationZ": 66.44488,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Cotyledon-1",
+      "from": [
+        7.18,
+        1.49,
+        8.1
+      ],
+      "to": [
+        8.92,
+        4,
+        8.1
+      ],
+      "rotationOrigin": [
+        8.05,
+        1.58,
+        8.1
+      ],
+      "rotationX": 153.49783,
+      "rotationY": 10.77016,
+      "rotationZ": -122.67663,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

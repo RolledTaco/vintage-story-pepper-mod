@@ -1,0 +1,1693 @@
+{
+  "code": "pickledpepper",
+  "class": "ItemPepperFood",
+  "variantgroups": [
+    {
+      "code": "type",
+      "states": [
+        "jalapeno",
+        "habanero",
+        "serrano",
+        "cayenne",
+        "poblano",
+        "banana-pepper",
+        "ghost-pepper",
+        "bell-pepper",
+        "bell-pepper-red",
+        "bell-pepper-orange",
+        "bell-pepper-yellow"
+      ]
+    }
+  ],
+  "creativeinventory": {
+    "general": [
+      "*"
+    ],
+    "items": [
+      "*"
+    ]
+  },
+  "maxstacksize": 64,
+  "nutritionPropsByType": {
+    "*-habanero": {
+      "satiety": 12,
+      "health": 0,
+      "foodcategory": "Vegetable"
+    },
+    "*-jalapeno": {
+      "satiety": 18,
+      "health": 0,
+      "foodcategory": "Vegetable"
+    },
+    "*-serrano": {
+      "satiety": 8,
+      "health": 0,
+      "foodcategory": "Vegetable"
+    },
+    "*-cayenne": {
+      "satiety": 8,
+      "health": 0,
+      "foodcategory": "Vegetable"
+    },
+    "*-poblano": {
+      "satiety": 40,
+      "health": 0,
+      "foodcategory": "Vegetable"
+    },
+    "*-banana-pepper": {
+      "satiety": 30,
+      "health": 0,
+      "foodcategory": "Vegetable"
+    },
+    "*-ghost-pepper": {
+      "satiety": 8,
+      "health": 0,
+      "foodcategory": "Vegetable"
+    },
+    "*-bell-pepper": {
+      "satiety": 50,
+      "health": 0,
+      "foodcategory": "Vegetable"
+    },
+    "*-bell-pepper-red": {
+      "satiety": 50,
+      "health": 0,
+      "foodcategory": "Vegetable"
+    },
+    "*-bell-pepper-orange": {
+      "satiety": 50,
+      "health": 0,
+      "foodcategory": "Vegetable"
+    },
+    "*-bell-pepper-yellow": {
+      "satiety": 50,
+      "health": 0,
+      "foodcategory": "Vegetable"
+    }
+  },
+  "attributesByType": {
+    "*-jalapeno": {
+      "peppermodSpice": 18.75,
+      "peppermodScoville": 3750,
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.00017595291137695312,
+          "y": -0.4489540660381317,
+          "z": 0.0031087100505828857
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.42182449
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-pickle-title",
+            "text": "peppermod:handbook-pickle"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-jalapeno"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.00023758411407470703,
+          "y": -0.43455203413963317,
+          "z": 0.004199504852294922
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.56983304
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 18,
+        "foodcategory": "Vegetable"
+      },
+      "crockable": true,
+      "inContainerTexture": {
+        "base": "peppermod:block/food/barrel/pickled-jalapeno"
+      }
+    },
+    "*-habanero": {
+      "peppermodSpice": 37.5,
+      "peppermodScoville": 187500,
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.0019802451133728027,
+          "y": -0.41044106125831603,
+          "z": -0.010552048683166504
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.6478742
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-pickle-title",
+            "text": "peppermod:handbook-pickle"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-habanero"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": 0.0019802451133728027,
+          "y": -0.41044106125831603,
+          "z": -0.010552048683166504
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.6478742
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 12,
+        "foodcategory": "Vegetable"
+      },
+      "crockable": true,
+      "inContainerTexture": {
+        "base": "peppermod:block/food/barrel/pickled-habanero"
+      }
+    },
+    "*-serrano": {
+      "peppermodSpice": 30,
+      "peppermodScoville": 11250,
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.0011096596717834473,
+          "y": -0.46390875220298766,
+          "z": 0.004918158054351807
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.41297424
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-pickle-title",
+            "text": "peppermod:handbook-pickle"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-serrano"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.0014990568161010742,
+          "y": -0.45475398540496825,
+          "z": 0.006643831729888916
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.5578775
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 8,
+        "foodcategory": "Vegetable"
+      },
+      "crockable": true,
+      "inContainerTexture": {
+        "base": "peppermod:block/food/barrel/pickled-serrano"
+      }
+    },
+    "*-cayenne": {
+      "peppermodSpice": 37.5,
+      "peppermodScoville": 30000,
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.009324371814727783,
+          "y": -0.4706573390960693,
+          "z": -0.0019085407257080078
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.3706373
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-pickle-title",
+            "text": "peppermod:handbook-pickle"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-cayenne"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.012596070766448975,
+          "y": -0.4638704562187195,
+          "z": -0.0025781989097595215
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.50068545
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 8,
+        "foodcategory": "Vegetable"
+      },
+      "crockable": true,
+      "inContainerTexture": {
+        "base": "peppermod:block/food/barrel/pickled-cayenne"
+      }
+    },
+    "*-poblano": {
+      "peppermodSpice": 11.25,
+      "peppermodScoville": 1125,
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.006741225719451904,
+          "y": -0.4492893123626709,
+          "z": -0.00047260522842407227
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.4096668
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-pickle-title",
+            "text": "peppermod:handbook-pickle"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-poblano"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": 0.009106546640396118,
+          "y": -0.4350048804283142,
+          "z": -0.0006384849548339844
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.5534096
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 40,
+        "foodcategory": "Vegetable"
+      },
+      "crockable": true,
+      "inContainerTexture": {
+        "base": "peppermod:block/food/barrel/pickled-poblano"
+      }
+    },
+    "*-banana-pepper": {
+      "peppermodSpice": 7.5,
+      "peppermodScoville": 375,
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.004960417747497559,
+          "y": -0.4576510691642761,
+          "z": -0.005233883857727051
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.38916016
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-pickle-title",
+            "text": "peppermod:handbook-pickle"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-banana-pepper"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.006700992584228516,
+          "y": -0.4463004970550537,
+          "z": -0.007070302963256836
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.52570754
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 30,
+        "foodcategory": "Vegetable"
+      },
+      "crockable": true,
+      "inContainerTexture": {
+        "base": "peppermod:block/food/barrel/pickled-banana-pepper"
+      }
+    },
+    "*-ghost-pepper": {
+      "peppermodSpice": 75,
+      "peppermodScoville": 750000,
+      "onDisplayTransform": {
+        "translation": {
+          "x": 0.007333040237426758,
+          "y": -0.4551772379875183,
+          "z": 0.006095260381698608
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.39797464
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-pickle-title",
+            "text": "peppermod:handbook-pickle"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-ghost-pepper"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": 0.009906083345413208,
+          "y": -0.4429586434364319,
+          "z": 0.008233964443206787
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.5376149
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 8,
+        "foodcategory": "Vegetable"
+      },
+      "crockable": true,
+      "inContainerTexture": {
+        "base": "peppermod:block/food/barrel/pickled-ghost-pepper"
+      }
+    },
+    "*-bell-pepper": {
+      "peppermodSpice": 0,
+      "peppermodScoville": 0,
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-pickle-title",
+            "text": "peppermod:handbook-pickle"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-bell-pepper"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 50,
+        "foodcategory": "Vegetable"
+      },
+      "crockable": true,
+      "inContainerTexture": {
+        "base": "peppermod:block/food/barrel/pickled-bell-pepper"
+      }
+    },
+    "*-bell-pepper-red": {
+      "peppermodSpice": 0,
+      "peppermodScoville": 0,
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-pickle-title",
+            "text": "peppermod:handbook-pickle"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-bell-pepper"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 50,
+        "foodcategory": "Vegetable"
+      },
+      "crockable": true,
+      "inContainerTexture": {
+        "base": "peppermod:block/food/barrel/pickled-bell-pepper-red"
+      }
+    },
+    "*-bell-pepper-orange": {
+      "peppermodSpice": 0,
+      "peppermodScoville": 0,
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-pickle-title",
+            "text": "peppermod:handbook-pickle"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-bell-pepper"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 50,
+        "foodcategory": "Vegetable"
+      },
+      "crockable": true,
+      "inContainerTexture": {
+        "base": "peppermod:block/food/barrel/pickled-bell-pepper-orange"
+      }
+    },
+    "*-bell-pepper-yellow": {
+      "peppermodSpice": 0,
+      "peppermodScoville": 0,
+      "onDisplayTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-pickle-title",
+            "text": "peppermod:handbook-pickle"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-bell-pepper"
+          }
+        ]
+      },
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 4,
+            "height": 4,
+            "length": 4
+          }
+        }
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": -0.00089263916015625,
+          "y": -0.40585436463356017,
+          "z": -0.020489871501922607
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "scale": 0.473994
+      },
+      "nutritionPropsWhenInMeal": {
+        "satiety": 50,
+        "foodcategory": "Vegetable"
+      },
+      "crockable": true,
+      "inContainerTexture": {
+        "base": "peppermod:block/food/barrel/pickled-bell-pepper-yellow"
+      }
+    }
+  },
+  "materialDensity": 200,
+  "shape": {
+    "base": "item/food/vegetable/{type}"
+  },
+  "guiTransformByType": {
+    "*-habanero": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 15,
+        "y": -25,
+        "z": 159
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 3.23
+    },
+    "*-jalapeno": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 2.02
+    },
+    "*-serrano": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 144
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 2.21
+    },
+    "*-cayenne": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 1.68
+    },
+    "*-poblano": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 1.85
+    },
+    "*-banana-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 1.76
+    },
+    "*-ghost-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 1.8
+    },
+    "*-bell-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 2.44
+    },
+    "*-bell-pepper-red": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 2.44
+    },
+    "*-bell-pepper-orange": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 2.44
+    },
+    "*-bell-pepper-yellow": {
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 12,
+        "y": 25,
+        "z": 140
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 2.44
+    }
+  },
+  "groundTransformByType": {
+    "*-habanero": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.49694,
+        "y": 0.51629,
+        "z": 0.6228
+      },
+      "scale": 3.45
+    },
+    "*-jalapeno": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50042,
+        "y": 0.49263,
+        "z": 0.59731
+      },
+      "scale": 2.35
+    },
+    "*-serrano": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50269,
+        "y": 0.48809,
+        "z": 0.56318
+      },
+      "scale": 2.35
+    },
+    "*-cayenne": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.52516,
+        "y": 0.50515,
+        "z": 0.55219
+      },
+      "scale": 2.35
+    },
+    "*-poblano": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.48354,
+        "y": 0.50115,
+        "z": 0.59938
+      },
+      "scale": 2.35
+    },
+    "*-banana-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.51275,
+        "y": 0.51345,
+        "z": 0.58312
+      },
+      "scale": 2.35
+    },
+    "*-ghost-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.48157,
+        "y": 0.48468,
+        "z": 0.5875
+      },
+      "scale": 2.35
+    },
+    "*-bell-pepper": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50188,
+        "y": 0.54323,
+        "z": 0.67752
+      },
+      "scale": 2.35
+    },
+    "*-bell-pepper-red": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50188,
+        "y": 0.54323,
+        "z": 0.67752
+      },
+      "scale": 2.35
+    },
+    "*-bell-pepper-orange": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50188,
+        "y": 0.54323,
+        "z": 0.67752
+      },
+      "scale": 2.35
+    },
+    "*-bell-pepper-yellow": {
+      "translation": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "rotation": {
+        "x": 90,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0.50188,
+        "y": 0.54323,
+        "z": 0.67752
+      },
+      "scale": 2.35
+    }
+  },
+  "tpHandTransformByType": {
+    "*-habanero": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-jalapeno": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-serrano": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-cayenne": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-poblano": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-banana-pepper": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-ghost-pepper": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-bell-pepper": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-bell-pepper-red": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-bell-pepper-orange": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    },
+    "*-bell-pepper-yellow": {
+      "translation": {
+        "x": -0.4968,
+        "y": -0.2556,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -76
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 0.5
+      },
+      "scale": 0.69
+    }
+  },
+  "fpHandTransformByType": {
+    "*-habanero": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.65
+    },
+    "*-jalapeno": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-serrano": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.65
+    },
+    "*-cayenne": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-poblano": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-banana-pepper": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-ghost-pepper": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-bell-pepper": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-bell-pepper-red": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-bell-pepper-orange": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    },
+    "*-bell-pepper-yellow": {
+      "translation": {
+        "x": 0.1,
+        "y": -0.1,
+        "z": -0.25
+      },
+      "rotation": {
+        "x": 45,
+        "y": 20,
+        "z": -35
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "scale": 0.55
+    }
+  },
+  "behaviors": [
+    {
+      "name": "GroundStorable",
+      "properties": {
+        "layout": "Quadrants",
+        "collisionBox": {
+          "x1": 0,
+          "y1": 0,
+          "z1": 0,
+          "x2": 1,
+          "y2": 0.125,
+          "z2": 1
+        }
+      }
+    }
+  ],
+  "transitionableProps": [
+    {
+      "type": "Perish",
+      "freshHours": {
+        "avg": 1800
+      },
+      "transitionHours": {
+        "avg": 240
+      },
+      "transitionedStack": {
+        "type": "item",
+        "code": "game:rot"
+      },
+      "transitionRatio": 0.5
+    }
+  ],
+  "textures": {
+    "base": {
+      "base": "item/food/pepper/{type}-pickled"
+    },
+    "stem": {
+      "base": "block/plant/pepper-common/oldwood"
+    }
+  }
+}

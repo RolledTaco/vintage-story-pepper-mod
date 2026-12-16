@@ -1,356 +1,696 @@
-﻿{
-    "editor":  {
-                   "allAngles":  true,
-                   "backdrops":  [
-
-                                 ],
-                   "attachments":  [
-
-                                   ]
-               },
-    "textures":  {
-                     "base":  "item/food/vegetable/poblano"
-                 },
-    "elements":  [
-                     {
-                         "name":  "PoblanoItemRoot",
-                         "from":  [
-                                      0,
-                                      0,
-                                      0
-                                  ],
-                         "to":  [
-                                    0,
-                                    0,
-                                    0
-                                ],
-                         "faces":  {
-
-                                   },
-                         "rotationOrigin":  [
-                                                0,
-                                                0,
-                                                0
-                                            ],
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "children":  [
-
-                                      ],
-                         "uv":  [
-                                    0,
-                                    0
-                                ]
-                     },
-                     {
-                         "name":  "PepperBodyPlaceholder",
-                         "from":  [
-                                      5.25,
-                                      6.25,
-                                      5
-                                  ],
-                         "to":  [
-                                    10.75,
-                                    9.75,
-                                    11
-                                ],
-                         "shade":  true,
-                         "faces":  {
-                                       "north":  {
-                                                     "texture":  "#base",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                16,
-                                                                16
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  true
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                },
-                                       "south":  {
-                                                     "texture":  "#base",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                16,
-                                                                16
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  true
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                },
-                                       "up":  {
-                                                  "texture":  "#base",
-                                                  "uv":  [
-                                                             0,
-                                                             0,
-                                                             16,
-                                                             16
-                                                         ],
-                                                  "enabled":  true,
-                                                  "autoUv":  true
-                                              },
-                                       "down":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                }
-                                   },
-                         "rotationOrigin":  [
-                                                8,
-                                                8,
-                                                8
-                                            ],
-                         "rotationX":  0,
-                         "rotationY":  -25,
-                         "rotationZ":  0,
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "stepParentName":  "PoblanoItemRoot",
-                         "renderInEditor":  true,
-                         "uv":  [
-                                    0,
-                                    0
-                                ]
-                     },
-                     {
-                         "name":  "PepperTipPlaceholder",
-                         "from":  [
-                                      6.5,
-                                      5.25,
-                                      6.25
-                                  ],
-                         "to":  [
-                                    9.5,
-                                    6.75,
-                                    9.75
-                                ],
-                         "shade":  true,
-                         "faces":  {
-                                       "north":  {
-                                                     "texture":  "#base",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                16,
-                                                                16
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  true
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                },
-                                       "south":  {
-                                                     "texture":  "#base",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                16,
-                                                                16
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  true
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                },
-                                       "up":  {
-                                                  "texture":  "#base",
-                                                  "uv":  [
-                                                             0,
-                                                             0,
-                                                             16,
-                                                             16
-                                                         ],
-                                                  "enabled":  true,
-                                                  "autoUv":  true
-                                              },
-                                       "down":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                }
-                                   },
-                         "rotationOrigin":  [
-                                                8,
-                                                8,
-                                                8
-                                            ],
-                         "rotationX":  0,
-                         "rotationY":  -25,
-                         "rotationZ":  0,
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "stepParentName":  "PoblanoItemRoot",
-                         "renderInEditor":  true,
-                         "uv":  [
-                                    0,
-                                    0
-                                ]
-                     },
-                     {
-                         "name":  "StemPlaceholder",
-                         "from":  [
-                                      7.25,
-                                      9.75,
-                                      7.25
-                                  ],
-                         "to":  [
-                                    8.75,
-                                    11.25,
-                                    8.75
-                                ],
-                         "shade":  true,
-                         "faces":  {
-                                       "north":  {
-                                                     "texture":  "#base",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                16,
-                                                                16
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  true
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                },
-                                       "south":  {
-                                                     "texture":  "#base",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                16,
-                                                                16
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  true
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                },
-                                       "up":  {
-                                                  "texture":  "#base",
-                                                  "uv":  [
-                                                             0,
-                                                             0,
-                                                             16,
-                                                             16
-                                                         ],
-                                                  "enabled":  true,
-                                                  "autoUv":  true
-                                              },
-                                       "down":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                }
-                                   },
-                         "rotationOrigin":  [
-                                                8,
-                                                9.75,
-                                                8
-                                            ],
-                         "rotationX":  0,
-                         "rotationY":  -25,
-                         "rotationZ":  0,
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "stepParentName":  "PoblanoItemRoot",
-                         "renderInEditor":  true,
-                         "uv":  [
-                                    0,
-                                    0
-                                ]
-                     }
-                 ],
-    "textureWidth":  16,
-    "textureHeight":  16,
-    "textureSizes":  {
-                         "base":  [
-                                      16,
-                                      16
-                                  ]
-                     }
+{
+  "editor": {
+    "allAngles": true,
+    "backdrops": [],
+    "attachments": []
+  },
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "base": "item/food/pepper/poblano",
+    "stem": "block/plant/pepper-common/stem"
+  },
+  "textureSizes": {
+    "base": [
+      16,
+      16
+    ],
+    "stem": [
+      16,
+      16
+    ]
+  },
+  "elements": [
+    {
+      "name": "PoblanoItemRoot",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrigin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoItemRoot",
+      "name": "Shoulder",
+      "from": [
+        5.525,
+        7.86,
+        6.41
+      ],
+      "to": [
+        9.875,
+        11.41,
+        9.59
+      ],
+      "rotationOrigin": [
+        7.7,
+        9.635,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": 0,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            0,
+            9,
+            7
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            0,
+            14,
+            7
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            8,
+            0,
+            16,
+            7
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            8,
+            0,
+            16,
+            7
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            9,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            12,
+            9,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoItemRoot",
+      "name": "Side",
+      "from": [
+        6.12,
+        5.36215,
+        6.645
+      ],
+      "to": [
+        9.56,
+        8.28785,
+        9.355
+      ],
+      "rotationOrigin": [
+        7.84,
+        6.825,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": 6.41595,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            7,
+            5,
+            13,
+            11
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            5,
+            16,
+            11
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            10,
+            5,
+            16,
+            11
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            2,
+            1,
+            8,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            2,
+            12,
+            8,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoItemRoot",
+      "name": "Crook",
+      "from": [
+        7.185,
+        3.41038,
+        7.07
+      ],
+      "to": [
+        9.565,
+        5.86962,
+        8.93
+      ],
+      "rotationOrigin": [
+        8.375,
+        4.64,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": 22.79277,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            0,
+            10,
+            4,
+            15
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            5,
+            10,
+            9,
+            15
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            9,
+            10,
+            13,
+            15
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            12,
+            10,
+            16,
+            15
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoItemRoot",
+      "name": "Point",
+      "from": [
+        8.42,
+        2.72287,
+        7.455
+      ],
+      "to": [
+        9.71,
+        3.92713,
+        8.545
+      ],
+      "rotationOrigin": [
+        9.065,
+        3.325,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": 38.19095,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            13,
+            3,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            13,
+            8,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            13,
+            12,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            13,
+            15,
+            16
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            3,
+            3
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            14,
+            3,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoItemRoot",
+      "name": "Calyx",
+      "from": [
+        6.7,
+        11.1,
+        7.13
+      ],
+      "to": [
+        8.7,
+        11.68,
+        8.87
+      ],
+      "rotationOrigin": [
+        7.7,
+        11.39,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 13,
+      "rotationZ": 0,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            1,
+            4,
+            3
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            1,
+            7,
+            3
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            1,
+            10,
+            3
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            1,
+            13,
+            3
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            1,
+            6,
+            4
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoItemRoot",
+      "name": "Stalk",
+      "from": [
+        7.49,
+        11.46391,
+        7.705
+      ],
+      "to": [
+        8.08,
+        12.65609,
+        8.295
+      ],
+      "rotationOrigin": [
+        7.785,
+        12.06,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": -8.19807,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            2,
+            2,
+            6
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            2,
+            5,
+            6
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            2,
+            8,
+            6
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            2,
+            11,
+            6
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            2,
+            14,
+            4
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoItemRoot",
+      "name": "Crook of stem",
+      "from": [
+        8.015,
+        12.26877,
+        7.73
+      ],
+      "to": [
+        8.555,
+        13.59123,
+        8.27
+      ],
+      "rotationOrigin": [
+        8.285,
+        12.93,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": -45.9191,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            2,
+            6,
+            6
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            2,
+            9,
+            6
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            2,
+            12,
+            6
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            2,
+            15,
+            6
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            5,
+            2,
+            7,
+            4
+          ],
+          "autoUv": false
+        }
+      }
+    }
+  ]
 }

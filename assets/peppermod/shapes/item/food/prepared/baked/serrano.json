@@ -7,8 +7,8 @@
   "textureWidth": 16,
   "textureHeight": 16,
   "textures": {
-    "base": "item/food/prepared/pepper-skins",
-    "stem": "block/plant/serrano/stem"
+    "base": "item/food/pepper/serrano-baked",
+    "stem": "block/plant/pepper-common/oldwood"
   },
   "textureSizes": {
     "base": [
@@ -39,3848 +39,618 @@
         0
       ],
       "faces": {},
-      "children": [],
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1,
       "uv": [
         0,
         0
-      ]
+      ],
+      "children": []
     },
     {
-      "name": "Pepper-fruit-1-core",
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "SerranoItemRoot",
+      "name": "Slender shoulder",
       "from": [
-        7.41589,
-        10.6705,
-        7.44459
+        7.415,
+        8.05,
+        7.025
       ],
       "to": [
-        8.28411,
-        11.35,
-        8.55541
+        9.225,
+        11.43,
+        8.815
       ],
       "rotationOrigin": [
-        7.85,
-        11.35,
-        8
+        8.32,
+        9.74,
+        7.92
+      ],
+      "rotationX": -2,
+      "rotationY": 8,
+      "rotationZ": -6,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            0,
+            5,
+            6
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            0,
+            10,
+            6
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            0,
+            14,
+            6
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            12,
+            0,
+            16,
+            6
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            5,
+            5
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            12,
+            5,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "SerranoItemRoot",
+      "name": "Long flank",
+      "from": [
+        6.965,
+        5.14,
+        7.105
+      ],
+      "to": [
+        8.595,
+        8.92,
+        8.715
+      ],
+      "rotationOrigin": [
+        7.78,
+        7.03,
+        7.91
+      ],
+      "rotationX": 4,
+      "rotationY": 3,
+      "rotationZ": -14,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            2,
+            5,
+            5,
+            12
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            7,
+            5,
+            10,
+            12
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            11,
+            5,
+            14,
+            12
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            5,
+            16,
+            12
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            2,
+            13,
+            5,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "SerranoItemRoot",
+      "name": "Crooked waist",
+      "from": [
+        6.79,
+        3.67,
+        7.095
+      ],
+      "to": [
+        8.09,
+        5.99,
+        8.485
+      ],
+      "rotationOrigin": [
+        7.44,
+        4.83,
+        7.79
       ],
       "rotationX": 0,
       "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
+      "rotationZ": 5,
       "faces": {
         "north": {
           "texture": "#base",
           "uv": [
-            1.04,
-            0.63036,
-            7.6704,
-            1.25473
+            4,
+            10,
+            7,
+            14
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "east": {
           "texture": "#base",
           "uv": [
-            1.04,
-            0.63036,
-            7.6704,
-            1.25473
+            9,
+            10,
+            12,
+            14
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "south": {
           "texture": "#base",
           "uv": [
-            1.04,
-            0.63036,
-            7.6704,
-            1.25473
+            13,
+            10,
+            16,
+            14
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "west": {
           "texture": "#base",
           "uv": [
-            1.04,
-            0.63036,
-            7.6704,
-            1.25473
+            13,
+            10,
+            16,
+            14
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "down": {
           "texture": "#base",
           "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
+            4,
+            13,
+            7,
+            16
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
+      }
     },
     {
-      "name": "Pepper-fruit-1-left",
-      "from": [
-        7.2116,
-        10.6705,
-        7.62232
-      ],
-      "to": [
-        7.42866,
-        11.35,
-        8.37768
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "SerranoItemRoot",
+      "name": "Point",
+      "from": [
+        7.325,
+        2.415,
+        7.27
+      ],
+      "to": [
+        8.175,
+        4.045,
+        8.29
+      ],
+      "rotationOrigin": [
+        7.75,
+        3.23,
+        7.78
+      ],
+      "rotationX": -3,
+      "rotationY": 3,
+      "rotationZ": 23,
       "faces": {
         "north": {
           "texture": "#base",
           "uv": [
-            1.04,
-            0.63036,
-            7.6704,
-            1.25473
+            2,
+            13,
+            4,
+            16
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "east": {
           "texture": "#base",
           "uv": [
-            1.04,
-            0.63036,
-            7.6704,
-            1.25473
+            7,
+            13,
+            9,
+            16
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "south": {
           "texture": "#base",
           "uv": [
-            1.04,
-            0.63036,
-            7.6704,
-            1.25473
+            11,
+            13,
+            13,
+            16
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "west": {
           "texture": "#base",
           "uv": [
-            1.04,
-            0.63036,
-            7.6704,
-            1.25473
+            14,
+            13,
+            16,
+            16
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "down": {
           "texture": "#base",
           "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
+            2,
+            14,
+            4,
+            16
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
+      }
     },
     {
-      "name": "Pepper-fruit-1-right",
-      "from": [
-        8.27134,
-        10.6705,
-        7.62232
-      ],
-      "to": [
-        8.4884,
-        11.35,
-        8.37768
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            0.63036,
-            7.6704,
-            1.25473
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            0.63036,
-            7.6704,
-            1.25473
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            0.63036,
-            7.6704,
-            1.25473
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            0.63036,
-            7.6704,
-            1.25473
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
       "uv": [
         0,
         0
-      ]
+      ],
+      "children": [],
+      "stepParentName": "SerranoItemRoot",
+      "name": "Calyx",
+      "from": [
+        7.835,
+        11.185,
+        7.235
+      ],
+      "to": [
+        9.205,
+        11.755,
+        8.585
+      ],
+      "rotationOrigin": [
+        8.52,
+        11.47,
+        7.91
+      ],
+      "rotationX": 3,
+      "rotationY": 7,
+      "rotationZ": -7,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            2,
+            7,
+            3
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            2,
+            10,
+            3
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            2,
+            13,
+            3
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            2,
+            6,
+            5
+          ],
+          "autoUv": false
+        }
+      }
     },
     {
-      "name": "Pepper-fruit-2-core",
-      "from": [
-        7.2928,
-        9.6135,
-        7.27246
-      ],
-      "to": [
-        8.4352,
-        10.78375,
-        8.73406
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            1.15067,
-            7.6704,
-            2.22598
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            1.15067,
-            7.6704,
-            2.22598
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            1.15067,
-            7.6704,
-            2.22598
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            1.15067,
-            7.6704,
-            2.22598
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
       "uv": [
         0,
         0
-      ]
+      ],
+      "children": [],
+      "stepParentName": "SerranoItemRoot",
+      "name": "Stalk",
+      "from": [
+        8.37,
+        11.60096,
+        7.715
+      ],
+      "to": [
+        8.84,
+        12.50904,
+        8.185
+      ],
+      "rotationOrigin": [
+        8.605,
+        12.055,
+        7.95
+      ],
+      "rotationX": 3.78859,
+      "rotationY": -0.35793,
+      "rotationZ": -10.79018,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            1,
+            5,
+            3
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            1,
+            8,
+            3
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            1,
+            11,
+            3
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            1,
+            14,
+            2
+          ],
+          "autoUv": false
+        }
+      }
     },
     {
-      "name": "Pepper-fruit-2-left",
-      "from": [
-        7.024,
-        9.6135,
-        7.50632
-      ],
-      "to": [
-        7.3096,
-        10.78375,
-        8.50021
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            1.15067,
-            7.6704,
-            2.22598
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            1.15067,
-            7.6704,
-            2.22598
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            1.15067,
-            7.6704,
-            2.22598
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            1.15067,
-            7.6704,
-            2.22598
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
       "uv": [
         0,
         0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-2-right",
-      "from": [
-        8.4184,
-        9.6135,
-        7.50632
       ],
-      "to": [
-        8.704,
-        10.78375,
-        8.50021
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            1.15067,
-            7.6704,
-            2.22598
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            1.15067,
-            7.6704,
-            2.22598
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            1.15067,
-            7.6704,
-            2.22598
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            1.15067,
-            7.6704,
-            2.22598
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
       "children": [],
       "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-3-core",
+      "name": "Stalk crook",
       "from": [
-        7.34622,
-        8.1035,
-        7.29688
+        8.805,
+        12.1099,
+        7.85
       ],
       "to": [
-        8.46578,
-        9.72675,
-        8.72925
+        9.225,
+        13.3301,
+        8.27
       ],
       "rotationOrigin": [
-        7.85,
-        11.35,
-        8
+        9.015,
+        12.72,
+        8.06
       ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            2.12192,
-            7.6704,
-            3.61348
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            2.12192,
-            7.6704,
-            3.61348
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            2.12192,
-            7.6704,
-            3.61348
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            2.12192,
-            7.6704,
-            3.61348
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-3-left",
-      "from": [
-        7.0828,
-        8.1035,
-        7.52606
-      ],
-      "to": [
-        7.36269,
-        9.72675,
-        8.50007
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            2.12192,
-            7.6704,
-            3.61348
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            2.12192,
-            7.6704,
-            3.61348
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            2.12192,
-            7.6704,
-            3.61348
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            2.12192,
-            7.6704,
-            3.61348
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-3-right",
-      "from": [
-        8.44931,
-        8.1035,
-        7.52606
-      ],
-      "to": [
-        8.7292,
-        9.72675,
-        8.50007
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            2.12192,
-            7.6704,
-            3.61348
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            2.12192,
-            7.6704,
-            3.61348
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            2.12192,
-            7.6704,
-            3.61348
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            2.12192,
-            7.6704,
-            3.61348
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-4-core",
-      "from": [
-        7.46763,
-        6.5935,
-        7.37898
-      ],
-      "to": [
-        8.48437,
-        8.21675,
-        8.67981
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            3.50942,
-            7.6704,
-            5.00098
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            3.50942,
-            7.6704,
-            5.00098
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            3.50942,
-            7.6704,
-            5.00098
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            3.50942,
-            7.6704,
-            5.00098
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-4-left",
-      "from": [
-        7.2284,
-        6.5935,
-        7.58712
-      ],
-      "to": [
-        7.48258,
-        8.21675,
-        8.47168
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            3.50942,
-            7.6704,
-            5.00098
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            3.50942,
-            7.6704,
-            5.00098
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            3.50942,
-            7.6704,
-            5.00098
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            3.50942,
-            7.6704,
-            5.00098
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-4-right",
-      "from": [
-        8.46942,
-        6.5935,
-        7.58712
-      ],
-      "to": [
-        8.7236,
-        8.21675,
-        8.47168
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            3.50942,
-            7.6704,
-            5.00098
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            3.50942,
-            7.6704,
-            5.00098
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            3.50942,
-            7.6704,
-            5.00098
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            3.50942,
-            7.6704,
-            5.00098
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-5-core",
-      "from": [
-        7.65702,
-        5.31,
-        7.51878
-      ],
-      "to": [
-        8.49098,
-        6.70675,
-        8.58575
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            4.89692,
-            7.6704,
-            6.18036
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            4.89692,
-            7.6704,
-            6.18036
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            4.89692,
-            7.6704,
-            6.18036
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            4.89692,
-            7.6704,
-            6.18036
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-5-left",
-      "from": [
-        7.4608,
-        5.31,
-        7.6895
-      ],
-      "to": [
-        7.66929,
-        6.70675,
-        8.41503
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            4.89692,
-            7.6704,
-            6.18036
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            4.89692,
-            7.6704,
-            6.18036
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            4.89692,
-            7.6704,
-            6.18036
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            4.89692,
-            7.6704,
-            6.18036
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-5-right",
-      "from": [
-        8.47871,
-        5.31,
-        7.6895
-      ],
-      "to": [
-        8.6872,
-        6.70675,
-        8.41503
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            4.89692,
-            7.6704,
-            6.18036
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            4.89692,
-            7.6704,
-            6.18036
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            4.89692,
-            7.6704,
-            6.18036
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            4.89692,
-            7.6704,
-            6.18036
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-6-core",
-      "from": [
-        7.92582,
-        4.3285,
-        7.73088
-      ],
-      "to": [
-        8.47418,
-        5.42325,
-        8.43245
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.07629,
-            7.6704,
-            7.08223
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.07629,
-            7.6704,
-            7.08223
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.07629,
-            7.6704,
-            7.08223
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.07629,
-            7.6704,
-            7.08223
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-6-left",
-      "from": [
-        7.7968,
-        4.3285,
-        7.84314
-      ],
-      "to": [
-        7.93389,
-        5.42325,
-        8.3202
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.07629,
-            7.6704,
-            7.08223
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.07629,
-            7.6704,
-            7.08223
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.07629,
-            7.6704,
-            7.08223
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.07629,
-            7.6704,
-            7.08223
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-6-right",
-      "from": [
-        8.46611,
-        4.3285,
-        7.84314
-      ],
-      "to": [
-        8.6032,
-        5.42325,
-        8.3202
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.07629,
-            7.6704,
-            7.08223
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.07629,
-            7.6704,
-            7.08223
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.07629,
-            7.6704,
-            7.08223
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.07629,
-            7.6704,
-            7.08223
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-7-core",
-      "from": [
-        8.22834,
-        3.8,
-        7.95682
-      ],
-      "to": [
-        8.47966,
-        4.44175,
-        8.27838
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.97817,
-            7.6704,
-            7.56786
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.97817,
-            7.6704,
-            7.56786
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.97817,
-            7.6704,
-            7.56786
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.97817,
-            7.6704,
-            7.56786
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-7-left",
-      "from": [
-        8.1692,
-        3.8,
-        8.00827
-      ],
-      "to": [
-        8.23203,
-        4.44175,
-        8.22693
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.97817,
-            7.6704,
-            7.56786
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.97817,
-            7.6704,
-            7.56786
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.97817,
-            7.6704,
-            7.56786
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.97817,
-            7.6704,
-            7.56786
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-fruit-7-right",
-      "from": [
-        8.47597,
-        3.8,
-        8.00827
-      ],
-      "to": [
-        8.5388,
-        4.44175,
-        8.22693
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.97817,
-            7.6704,
-            7.56786
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.97817,
-            7.6704,
-            7.56786
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.97817,
-            7.6704,
-            7.56786
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            1.04,
-            6.97817,
-            7.6704,
-            7.56786
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            3.01333,
-            2.21607,
-            6.2496,
-            4
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            2.85547,
-            5.25536,
-            6.32853,
-            7.2375
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-calyx-collar",
-      "from": [
-        7.4636,
-        11.29,
-        7.664
-      ],
-      "to": [
-        8.2364,
-        11.45,
-        8.336
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
+      "rotationX": 7.54483,
+      "rotationY": -2.97044,
+      "rotationZ": -42.93191,
       "faces": {
         "north": {
           "texture": "#stem",
           "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
+            7,
+            7,
+            8,
+            9
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "east": {
           "texture": "#stem",
           "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
+            10,
+            7,
+            11,
+            9
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "south": {
           "texture": "#stem",
           "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
+            13,
+            7,
+            14,
+            9
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "west": {
           "texture": "#stem",
           "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
+            1,
+            7,
+            2,
+            9
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "up": {
           "texture": "#stem",
           "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
+            4,
+            7,
+            5,
+            8
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         },
         "down": {
           "texture": "#stem",
           "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
+            7,
+            7,
+            8,
+            8
           ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
+          "autoUv": false
         }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-calyx-cross-A",
-      "from": [
-        7.3628,
-        11.27,
-        7.8404
-      ],
-      "to": [
-        8.3372,
-        11.39,
-        8.1596
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#stem",
-          "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#stem",
-          "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#stem",
-          "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#stem",
-          "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#stem",
-          "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#stem",
-          "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pepper-calyx-cross-B",
-      "from": [
-        7.6904,
-        11.27,
-        7.5464
-      ],
-      "to": [
-        8.0096,
-        11.39,
-        8.4536
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": 0,
-      "rotationZ": 0,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#stem",
-          "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#stem",
-          "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#stem",
-          "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#stem",
-          "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#stem",
-          "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#stem",
-          "uv": [
-            5.504,
-            2.816,
-            6.688,
-            3.84
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Stem-base",
-      "from": [
-        7.73,
-        11.325,
-        7.88
-      ],
-      "to": [
-        7.97,
-        12.12846,
-        8.12
-      ],
-      "rotationOrigin": [
-        7.85,
-        11.35,
-        8
-      ],
-      "rotationX": 3.04319,
-      "rotationY": 0.12139,
-      "rotationZ": 4.56747,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Stem-bend",
-      "from": [
-        7.685,
-        12.075,
-        7.935
-      ],
-      "to": [
-        7.895,
-        12.78288,
-        8.145
-      ],
-      "rotationOrigin": [
-        7.79,
-        12.1,
-        8.04
-      ],
-      "rotationX": 5.2345,
-      "rotationY": 1.45899,
-      "rotationZ": 31.13008,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Stem-tip",
-      "from": [
-        7.36,
-        12.635,
-        8.01
-      ],
-      "to": [
-        7.54,
-        13.20269,
-        8.19
-      ],
-      "rotationOrigin": [
-        7.45,
-        12.66,
-        8.1
-      ],
-      "rotationX": 6.68332,
-      "rotationY": 5.21397,
-      "rotationZ": 75.89417,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "north": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "east": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "south": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "west": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "up": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        "down": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false,
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      "children": [],
-      "stepParentName": "SerranoItemRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
+      }
     }
   ]
 }

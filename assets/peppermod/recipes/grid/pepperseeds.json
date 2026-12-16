@@ -1,0 +1,200 @@
+[
+  {
+    "name": "peppermod:save-seed-jalapeno",
+    "ingredientPattern": "P",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-jalapeno"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:seeds-jalapeno",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:save-seed-serrano",
+    "ingredientPattern": "P",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-serrano"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:seeds-serrano",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:save-seed-habanero",
+    "ingredientPattern": "P",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-habanero"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:seeds-habanero",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:save-seed-cayenne",
+    "ingredientPattern": "P",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-cayenne"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:seeds-cayenne",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:save-seed-poblano",
+    "ingredientPattern": "P",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-poblano"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:seeds-poblano",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:save-seed-banana-pepper",
+    "ingredientPattern": "P",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-banana-pepper"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:seeds-banana-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:save-seed-ghost-pepper",
+    "ingredientPattern": "P",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-ghost-pepper"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:seeds-ghost-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:save-seed-bell-pepper",
+    "ingredientPattern": "P",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:seeds-bell-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:save-seed-bell-pepper-red",
+    "ingredientPattern": "P",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper-red"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:seeds-bell-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:save-seed-bell-pepper-orange",
+    "ingredientPattern": "P",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper-orange"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:seeds-bell-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:save-seed-bell-pepper-yellow",
+    "ingredientPattern": "P",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper-yellow"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:seeds-bell-pepper",
+      "quantity": 1
+    }
+  }
+]

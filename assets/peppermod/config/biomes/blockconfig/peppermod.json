@@ -21,6 +21,44 @@
         "atlantic neotropic"
       ],
       "bioriver": "both"
+    },
+    "crop-cayenne-*": {
+      "biorealm": [
+        "pacific neotropic",
+        "atlantic neotropic"
+      ],
+      "bioriver": "both"
+    },
+    "crop-poblano-*": {
+      "biorealm": [
+        "pacific nearctic",
+        "pacific neotropic",
+        "atlantic neotropic"
+      ],
+      "bioriver": "both"
+    },
+    "crop-banana-pepper-*": {
+      "biorealm": [
+        "atlantic palearctic",
+        "central palearctic"
+      ],
+      "bioriver": "both"
+    },
+    "crop-ghost-pepper-*": {
+      "biorealm": [
+        "eastern palearctic",
+        "australasian"
+      ],
+      "bioriver": "both"
+    },
+    "crop-bell-pepper-*": {
+      "biorealm": [
+        "pacific nearctic",
+        "atlantic nearctic",
+        "pacific neotropic",
+        "atlantic neotropic"
+      ],
+      "bioriver": "both"
     }
   }
 }

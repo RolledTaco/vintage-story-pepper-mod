@@ -1,356 +1,696 @@
-﻿{
-    "editor":  {
-                   "allAngles":  true,
-                   "backdrops":  [
-
-                                 ],
-                   "attachments":  [
-
-                                   ]
-               },
-    "textures":  {
-                     "base":  "item/food/vegetable/cayenne"
-                 },
-    "elements":  [
-                     {
-                         "name":  "CayenneItemRoot",
-                         "from":  [
-                                      0,
-                                      0,
-                                      0
-                                  ],
-                         "to":  [
-                                    0,
-                                    0,
-                                    0
-                                ],
-                         "faces":  {
-
-                                   },
-                         "rotationOrigin":  [
-                                                0,
-                                                0,
-                                                0
-                                            ],
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "children":  [
-
-                                      ],
-                         "uv":  [
-                                    0,
-                                    0
-                                ]
-                     },
-                     {
-                         "name":  "PepperBodyPlaceholder",
-                         "from":  [
-                                      5.25,
-                                      6.25,
-                                      5
-                                  ],
-                         "to":  [
-                                    10.75,
-                                    9.75,
-                                    11
-                                ],
-                         "shade":  true,
-                         "faces":  {
-                                       "north":  {
-                                                     "texture":  "#base",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                16,
-                                                                16
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  true
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                },
-                                       "south":  {
-                                                     "texture":  "#base",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                16,
-                                                                16
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  true
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                },
-                                       "up":  {
-                                                  "texture":  "#base",
-                                                  "uv":  [
-                                                             0,
-                                                             0,
-                                                             16,
-                                                             16
-                                                         ],
-                                                  "enabled":  true,
-                                                  "autoUv":  true
-                                              },
-                                       "down":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                }
-                                   },
-                         "rotationOrigin":  [
-                                                8,
-                                                8,
-                                                8
-                                            ],
-                         "rotationX":  0,
-                         "rotationY":  -25,
-                         "rotationZ":  0,
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "stepParentName":  "CayenneItemRoot",
-                         "renderInEditor":  true,
-                         "uv":  [
-                                    0,
-                                    0
-                                ]
-                     },
-                     {
-                         "name":  "PepperTipPlaceholder",
-                         "from":  [
-                                      6.5,
-                                      5.25,
-                                      6.25
-                                  ],
-                         "to":  [
-                                    9.5,
-                                    6.75,
-                                    9.75
-                                ],
-                         "shade":  true,
-                         "faces":  {
-                                       "north":  {
-                                                     "texture":  "#base",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                16,
-                                                                16
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  true
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                },
-                                       "south":  {
-                                                     "texture":  "#base",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                16,
-                                                                16
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  true
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                },
-                                       "up":  {
-                                                  "texture":  "#base",
-                                                  "uv":  [
-                                                             0,
-                                                             0,
-                                                             16,
-                                                             16
-                                                         ],
-                                                  "enabled":  true,
-                                                  "autoUv":  true
-                                              },
-                                       "down":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                }
-                                   },
-                         "rotationOrigin":  [
-                                                8,
-                                                8,
-                                                8
-                                            ],
-                         "rotationX":  0,
-                         "rotationY":  -25,
-                         "rotationZ":  0,
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "stepParentName":  "CayenneItemRoot",
-                         "renderInEditor":  true,
-                         "uv":  [
-                                    0,
-                                    0
-                                ]
-                     },
-                     {
-                         "name":  "StemPlaceholder",
-                         "from":  [
-                                      7.25,
-                                      9.75,
-                                      7.25
-                                  ],
-                         "to":  [
-                                    8.75,
-                                    11.25,
-                                    8.75
-                                ],
-                         "shade":  true,
-                         "faces":  {
-                                       "north":  {
-                                                     "texture":  "#base",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                16,
-                                                                16
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  true
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                },
-                                       "south":  {
-                                                     "texture":  "#base",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                16,
-                                                                16
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  true
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                },
-                                       "up":  {
-                                                  "texture":  "#base",
-                                                  "uv":  [
-                                                             0,
-                                                             0,
-                                                             16,
-                                                             16
-                                                         ],
-                                                  "enabled":  true,
-                                                  "autoUv":  true
-                                              },
-                                       "down":  {
-                                                    "texture":  "#base",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  true
-                                                }
-                                   },
-                         "rotationOrigin":  [
-                                                8,
-                                                9.75,
-                                                8
-                                            ],
-                         "rotationX":  0,
-                         "rotationY":  -25,
-                         "rotationZ":  0,
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "stepParentName":  "CayenneItemRoot",
-                         "renderInEditor":  true,
-                         "uv":  [
-                                    0,
-                                    0
-                                ]
-                     }
-                 ],
-    "textureWidth":  16,
-    "textureHeight":  16,
-    "textureSizes":  {
-                         "base":  [
-                                      16,
-                                      16
-                                  ]
-                     }
+{
+  "editor": {
+    "allAngles": true,
+    "backdrops": [],
+    "attachments": []
+  },
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "base": "item/food/pepper/cayenne",
+    "stem": "block/plant/pepper-common/stem"
+  },
+  "textureSizes": {
+    "base": [
+      16,
+      16
+    ],
+    "stem": [
+      16,
+      16
+    ]
+  },
+  "elements": [
+    {
+      "name": "CayenneItemRoot",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrigin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "CayenneItemRoot",
+      "name": "Shoulder",
+      "from": [
+        6.245,
+        8.14737,
+        7.165
+      ],
+      "to": [
+        8.095,
+        12.07263,
+        8.835
+      ],
+      "rotationOrigin": [
+        7.17,
+        10.11,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": -6.88172,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            0,
+            9,
+            6
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            8,
+            0,
+            16,
+            6
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            8,
+            0,
+            16,
+            6
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            9,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            12,
+            9,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "CayenneItemRoot",
+      "name": "Side",
+      "from": [
+        6.355,
+        5.39953,
+        7.28
+      ],
+      "to": [
+        7.905,
+        8.59047,
+        8.72
+      ],
+      "rotationOrigin": [
+        7.13,
+        6.995,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": 7.04807,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            2,
+            5,
+            9,
+            11
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            7,
+            5,
+            14,
+            11
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            9,
+            5,
+            16,
+            11
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            9,
+            5,
+            16,
+            11
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            2,
+            1,
+            9,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            2,
+            12,
+            9,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "CayenneItemRoot",
+      "name": "Crook",
+      "from": [
+        7.425,
+        2.87992,
+        7.42
+      ],
+      "to": [
+        8.525,
+        6.01008,
+        8.58
+      ],
+      "rotationOrigin": [
+        7.975,
+        4.445,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": 29.87599,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            0,
+            9,
+            5,
+            15
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            5,
+            9,
+            10,
+            15
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            9,
+            9,
+            14,
+            15
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            11,
+            9,
+            16,
+            15
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            0,
+            12,
+            5,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "CayenneItemRoot",
+      "name": "Point",
+      "from": [
+        9.245,
+        1.59938,
+        7.64
+      ],
+      "to": [
+        9.925,
+        3.96062,
+        8.36
+      ],
+      "rotationOrigin": [
+        9.585,
+        2.78,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": 62.34258,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            13,
+            4,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            13,
+            9,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            13,
+            13,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            13,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            4,
+            4
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            13,
+            4,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "CayenneItemRoot",
+      "name": "Calyx",
+      "from": [
+        6.74175,
+        11.75,
+        7.44472
+      ],
+      "to": [
+        8.01825,
+        12.33,
+        8.55528
+      ],
+      "rotationOrigin": [
+        7.38,
+        12.04,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 13,
+      "rotationZ": 0,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            1,
+            4,
+            3
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            1,
+            7,
+            3
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            1,
+            10,
+            3
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            1,
+            13,
+            3
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            1,
+            6,
+            4
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "CayenneItemRoot",
+      "name": "Stalk",
+      "from": [
+        7.17,
+        12.11391,
+        7.705
+      ],
+      "to": [
+        7.76,
+        13.30609,
+        8.295
+      ],
+      "rotationOrigin": [
+        7.465,
+        12.71,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": -8.19807,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            2,
+            2,
+            6
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            2,
+            5,
+            6
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            2,
+            8,
+            6
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            2,
+            11,
+            6
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            2,
+            14,
+            4
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "CayenneItemRoot",
+      "name": "Crook of stem",
+      "from": [
+        7.695,
+        12.91877,
+        7.73
+      ],
+      "to": [
+        8.235,
+        14.24123,
+        8.27
+      ],
+      "rotationOrigin": [
+        7.965,
+        13.58,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": -45.9191,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            2,
+            6,
+            6
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            2,
+            9,
+            6
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            2,
+            12,
+            6
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            2,
+            15,
+            6
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            5,
+            2,
+            7,
+            4
+          ],
+          "autoUv": false
+        }
+      }
+    }
+  ]
 }

@@ -10,8 +10,8 @@ namespace PepperMod
         public const float HotThreshold = 34;
         public const float ExtremeThreshold = 67;
         public const float CoolingDelaySeconds = 5;
-        public const float CoolingPerSecond = .5f;
-        public const float ExtremeHungerDrainPerSecond = .5f;
+        public const float CoolingPerSecond = .375f;
+        public const float ExtremeHungerDrainPerSecond = 2f;
         public const float ExtremeHydrationDrainPerSecond = .5f;
         public float Heat { get; }
         public float CoolingDelay { get; }
@@ -55,6 +55,10 @@ namespace PepperMod
             return Math.Clamp(CoolingDelay + (Heat - threshold) / CoolingPerSecond, 0, seconds);
         }
 
-        public float RedIntensity => Level == SpiceLevel.Extreme ? Math.Clamp((Heat - ExtremeThreshold) / 16, .25f, 1) : 0;
+        public float RedIntensity => Level switch
+        {
+            SpiceLevel.Extreme => .7f + .3f * Math.Min(1, (Heat - ExtremeThreshold) / 18),
+            _ => 0
+        };
     }
 }

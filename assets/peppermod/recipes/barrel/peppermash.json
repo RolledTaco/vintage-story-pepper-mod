@@ -1,0 +1,233 @@
+[
+  {
+    "code": "peppermash",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 2
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-jalapeno",
+        "quantity": 8
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:peppermash-jalapeno",
+      "stackSize": 2
+    }
+  },
+  {
+    "code": "peppermash",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 2
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-habanero",
+        "quantity": 8
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:peppermash-habanero",
+      "stackSize": 2
+    }
+  },
+  {
+    "code": "peppermash",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 2
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-serrano",
+        "quantity": 8
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:peppermash-serrano",
+      "stackSize": 2
+    }
+  },
+  {
+    "code": "peppermash",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 2
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-cayenne",
+        "quantity": 8
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:peppermash-cayenne",
+      "stackSize": 2
+    }
+  },
+  {
+    "code": "peppermash",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 2
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-poblano",
+        "quantity": 8
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:peppermash-poblano",
+      "stackSize": 2
+    }
+  },
+  {
+    "code": "peppermash",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 2
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-banana-pepper",
+        "quantity": 8
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:peppermash-banana-pepper",
+      "stackSize": 2
+    }
+  },
+  {
+    "code": "peppermash",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 2
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-ghost-pepper",
+        "quantity": 8
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:peppermash-ghost-pepper",
+      "stackSize": 2
+    }
+  },
+  {
+    "code": "peppermash",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 2
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper",
+        "quantity": 8
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:peppermash-bell-pepper",
+      "stackSize": 2
+    }
+  },
+  {
+    "code": "peppermash",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 2
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper-red",
+        "quantity": 8
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:peppermash-bell-pepper-red",
+      "stackSize": 2
+    }
+  },
+  {
+    "code": "peppermash",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 2
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper-orange",
+        "quantity": 8
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:peppermash-bell-pepper-orange",
+      "stackSize": 2
+    }
+  },
+  {
+    "code": "peppermash",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:brineportion",
+        "litres": 2
+      },
+      {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper-yellow",
+        "quantity": 8
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "peppermod:peppermash-bell-pepper-yellow",
+      "stackSize": 2
+    }
+  }
+]

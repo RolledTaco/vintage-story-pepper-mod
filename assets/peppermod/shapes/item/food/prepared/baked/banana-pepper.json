@@ -4,342 +4,12 @@
     "backdrops": [],
     "attachments": []
   },
-  "textures": {
-    "base": "item/food/prepared/pepper-skins",
-    "stem": "block/plant/banana-pepper/stem"
-  },
-  "elements": [
-    {
-      "name": "BananaPepperItemRoot",
-      "from": [
-        0,
-        0,
-        0
-      ],
-      "to": [
-        0,
-        0,
-        0
-      ],
-      "faces": {},
-      "rotationOrigin": [
-        0,
-        0,
-        0
-      ],
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "renderPass": -1,
-      "children": [],
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "PepperBodyPlaceholder",
-      "from": [
-        5.25,
-        6.25,
-        5
-      ],
-      "to": [
-        10.75,
-        9.75,
-        11
-      ],
-      "shade": true,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            8.3,
-            0.3,
-            15.7,
-            7.7
-          ],
-          "enabled": true,
-          "autoUv": false
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            8.3,
-            0.3,
-            15.7,
-            7.7
-          ],
-          "enabled": true,
-          "autoUv": false
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            8.3,
-            0.3,
-            15.7,
-            7.7
-          ],
-          "enabled": true,
-          "autoUv": false
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            8.3,
-            0.3,
-            15.7,
-            7.7
-          ],
-          "enabled": true,
-          "autoUv": false
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            8.3,
-            0.3,
-            15.7,
-            7.7
-          ],
-          "enabled": true,
-          "autoUv": false
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            8.3,
-            0.3,
-            15.7,
-            7.7
-          ],
-          "enabled": true,
-          "autoUv": false
-        }
-      },
-      "rotationOrigin": [
-        8,
-        8,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": -25,
-      "rotationZ": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "renderPass": -1,
-      "stepParentName": "BananaPepperItemRoot",
-      "renderInEditor": true,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "PepperTipPlaceholder",
-      "from": [
-        6.5,
-        5.25,
-        6.25
-      ],
-      "to": [
-        9.5,
-        6.75,
-        9.75
-      ],
-      "shade": true,
-      "faces": {
-        "north": {
-          "texture": "#base",
-          "uv": [
-            8.3,
-            0.3,
-            15.7,
-            7.7
-          ],
-          "enabled": true,
-          "autoUv": false
-        },
-        "east": {
-          "texture": "#base",
-          "uv": [
-            8.3,
-            0.3,
-            15.7,
-            7.7
-          ],
-          "enabled": true,
-          "autoUv": false
-        },
-        "south": {
-          "texture": "#base",
-          "uv": [
-            8.3,
-            0.3,
-            15.7,
-            7.7
-          ],
-          "enabled": true,
-          "autoUv": false
-        },
-        "west": {
-          "texture": "#base",
-          "uv": [
-            8.3,
-            0.3,
-            15.7,
-            7.7
-          ],
-          "enabled": true,
-          "autoUv": false
-        },
-        "up": {
-          "texture": "#base",
-          "uv": [
-            8.3,
-            0.3,
-            15.7,
-            7.7
-          ],
-          "enabled": true,
-          "autoUv": false
-        },
-        "down": {
-          "texture": "#base",
-          "uv": [
-            8.3,
-            0.3,
-            15.7,
-            7.7
-          ],
-          "enabled": true,
-          "autoUv": false
-        }
-      },
-      "rotationOrigin": [
-        8,
-        8,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": -25,
-      "rotationZ": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "renderPass": -1,
-      "stepParentName": "BananaPepperItemRoot",
-      "renderInEditor": true,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "StemPlaceholder",
-      "from": [
-        7.25,
-        9.75,
-        7.25
-      ],
-      "to": [
-        8.75,
-        11.25,
-        8.75
-      ],
-      "shade": true,
-      "faces": {
-        "north": {
-          "texture": "#stem",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ],
-          "enabled": true,
-          "autoUv": true
-        },
-        "east": {
-          "texture": "#stem",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ],
-          "enabled": true,
-          "autoUv": true
-        },
-        "south": {
-          "texture": "#stem",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ],
-          "enabled": true,
-          "autoUv": true
-        },
-        "west": {
-          "texture": "#stem",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ],
-          "enabled": true,
-          "autoUv": true
-        },
-        "up": {
-          "texture": "#stem",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ],
-          "enabled": true,
-          "autoUv": true
-        },
-        "down": {
-          "texture": "#stem",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ],
-          "enabled": true,
-          "autoUv": true
-        }
-      },
-      "rotationOrigin": [
-        8,
-        9.75,
-        8
-      ],
-      "rotationX": 0,
-      "rotationY": -25,
-      "rotationZ": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "renderPass": -1,
-      "stepParentName": "BananaPepperItemRoot",
-      "renderInEditor": true,
-      "uv": [
-        0,
-        0
-      ]
-    }
-  ],
   "textureWidth": 16,
   "textureHeight": 16,
+  "textures": {
+    "base": "item/food/pepper/banana-pepper-baked",
+    "stem": "block/plant/pepper-common/oldwood"
+  },
   "textureSizes": {
     "base": [
       16,
@@ -349,5 +19,678 @@
       16,
       16
     ]
-  }
+  },
+  "elements": [
+    {
+      "name": "Banana-pepperItemRoot",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrigin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Banana-pepperItemRoot",
+      "name": "Shoulder",
+      "from": [
+        5.73,
+        8.51746,
+        6.67
+      ],
+      "to": [
+        8.64,
+        11.94254,
+        9.33
+      ],
+      "rotationOrigin": [
+        7.185,
+        10.23,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": -13.6663,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            0,
+            9,
+            6
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            8,
+            0,
+            16,
+            6
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            8,
+            0,
+            16,
+            6
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            9,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            12,
+            9,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Banana-pepperItemRoot",
+      "name": "Side",
+      "from": [
+        5.645,
+        5.59663,
+        6.83
+      ],
+      "to": [
+        8.215,
+        8.98337,
+        9.17
+      ],
+      "rotationOrigin": [
+        6.93,
+        7.29,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": 3.86546,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            2,
+            5,
+            9,
+            11
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            7,
+            5,
+            14,
+            11
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            9,
+            5,
+            16,
+            11
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            9,
+            5,
+            16,
+            11
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            2,
+            1,
+            9,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            2,
+            12,
+            9,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Banana-pepperItemRoot",
+      "name": "Crook",
+      "from": [
+        6.845,
+        3.20595,
+        7.13
+      ],
+      "to": [
+        8.835,
+        6.29405,
+        8.87
+      ],
+      "rotationOrigin": [
+        7.84,
+        4.75,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": 37.38529,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            0,
+            10,
+            5,
+            15
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            5,
+            10,
+            10,
+            15
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            9,
+            10,
+            14,
+            15
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            11,
+            10,
+            16,
+            15
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            0,
+            12,
+            5,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Banana-pepperItemRoot",
+      "name": "Point",
+      "from": [
+        9.125,
+        2.07775,
+        7.38
+      ],
+      "to": [
+        10.255,
+        4.54225,
+        8.62
+      ],
+      "rotationOrigin": [
+        9.69,
+        3.31,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": 69.92847,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            13,
+            4,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            13,
+            9,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            13,
+            13,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            13,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            4,
+            4
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            13,
+            4,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Banana-pepperItemRoot",
+      "name": "Calyx",
+      "from": [
+        6.54,
+        11.59,
+        7.13
+      ],
+      "to": [
+        8.54,
+        12.17,
+        8.87
+      ],
+      "rotationOrigin": [
+        7.54,
+        11.88,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 13,
+      "rotationZ": 0,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            1,
+            4,
+            3
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            1,
+            7,
+            3
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            1,
+            10,
+            3
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            1,
+            13,
+            3
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            1,
+            6,
+            4
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Banana-pepperItemRoot",
+      "name": "Stalk",
+      "from": [
+        7.33,
+        11.95391,
+        7.705
+      ],
+      "to": [
+        7.92,
+        13.14609,
+        8.295
+      ],
+      "rotationOrigin": [
+        7.625,
+        12.55,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": -8.19807,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            2,
+            2,
+            6
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            2,
+            5,
+            6
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            2,
+            8,
+            6
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            2,
+            11,
+            6
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            2,
+            14,
+            4
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Banana-pepperItemRoot",
+      "name": "Crook of stem",
+      "from": [
+        7.855,
+        12.75877,
+        7.73
+      ],
+      "to": [
+        8.395,
+        14.08123,
+        8.27
+      ],
+      "rotationOrigin": [
+        8.125,
+        13.42,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": -45.9191,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            2,
+            6,
+            6
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            2,
+            9,
+            6
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            2,
+            12,
+            6
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            2,
+            15,
+            6
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            5,
+            2,
+            7,
+            4
+          ],
+          "autoUv": false
+        }
+      }
+    }
+  ]
 }

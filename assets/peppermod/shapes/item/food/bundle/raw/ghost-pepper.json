@@ -1,0 +1,3485 @@
+{
+  "editor": {
+    "allAngles": true,
+    "backdrops": [],
+    "attachments": []
+  },
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "base": "item/food/pepper/ghost-pepper",
+    "stem": "block/plant/pepper-common/stem",
+    "cord": "item/food/pepper/cord"
+  },
+  "textureSizes": {
+    "base": [
+      16,
+      16
+    ],
+    "stem": [
+      16,
+      16
+    ],
+    "cord": [
+      16,
+      16
+    ]
+  },
+  "elements": [
+    {
+      "name": "PepperBundleRoot",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrigin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Flax-spine",
+      "from": [
+        7.85,
+        5.5128,
+        7.85
+      ],
+      "to": [
+        8.15,
+        13.7228,
+        8.15
+      ],
+      "rotationOrigin": [
+        8,
+        9.6178,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": 0,
+      "faces": {
+        "north": {
+          "texture": "#cord",
+          "uv": [
+            1,
+            0,
+            3,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#cord",
+          "uv": [
+            4,
+            0,
+            6,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#cord",
+          "uv": [
+            7,
+            0,
+            9,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#cord",
+          "uv": [
+            10,
+            0,
+            12,
+            16
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#cord",
+          "uv": [
+            13,
+            0,
+            15,
+            2
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#cord",
+          "uv": [
+            2,
+            0,
+            4,
+            2
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Flax-eye-west",
+      "from": [
+        7.64,
+        13.43909,
+        7.89
+      ],
+      "to": [
+        7.86,
+        15.27651,
+        8.11
+      ],
+      "rotationOrigin": [
+        7.75,
+        14.3578,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": 17.74467,
+      "faces": {
+        "north": {
+          "texture": "#cord",
+          "uv": [
+            1,
+            0,
+            3,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#cord",
+          "uv": [
+            4,
+            0,
+            6,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#cord",
+          "uv": [
+            7,
+            0,
+            9,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#cord",
+          "uv": [
+            10,
+            0,
+            12,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#cord",
+          "uv": [
+            13,
+            0,
+            15,
+            2
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#cord",
+          "uv": [
+            2,
+            0,
+            4,
+            2
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Flax-eye-east",
+      "from": [
+        8.15,
+        13.5171,
+        7.89
+      ],
+      "to": [
+        8.37,
+        15.27849,
+        8.11
+      ],
+      "rotationOrigin": [
+        8.26,
+        14.3978,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": -18.53781,
+      "faces": {
+        "north": {
+          "texture": "#cord",
+          "uv": [
+            1,
+            0,
+            3,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#cord",
+          "uv": [
+            4,
+            0,
+            6,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#cord",
+          "uv": [
+            7,
+            0,
+            9,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#cord",
+          "uv": [
+            10,
+            0,
+            12,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#cord",
+          "uv": [
+            13,
+            0,
+            15,
+            2
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#cord",
+          "uv": [
+            2,
+            0,
+            4,
+            2
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Flax-west-crown",
+      "from": [
+        7.645,
+        14.96642,
+        7.9
+      ],
+      "to": [
+        7.845,
+        15.72918,
+        8.1
+      ],
+      "rotationOrigin": [
+        7.745,
+        15.3478,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": -55.68491,
+      "faces": {
+        "north": {
+          "texture": "#cord",
+          "uv": [
+            1,
+            0,
+            3,
+            4
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#cord",
+          "uv": [
+            4,
+            0,
+            6,
+            4
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#cord",
+          "uv": [
+            7,
+            0,
+            9,
+            4
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#cord",
+          "uv": [
+            10,
+            0,
+            12,
+            4
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#cord",
+          "uv": [
+            13,
+            0,
+            15,
+            2
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#cord",
+          "uv": [
+            2,
+            0,
+            4,
+            2
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Flax-east-crown",
+      "from": [
+        8.17,
+        14.96228,
+        7.9
+      ],
+      "to": [
+        8.37,
+        15.73332,
+        8.1
+      ],
+      "rotationOrigin": [
+        8.27,
+        15.3478,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": -123.89617,
+      "faces": {
+        "north": {
+          "texture": "#cord",
+          "uv": [
+            1,
+            0,
+            3,
+            4
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#cord",
+          "uv": [
+            4,
+            0,
+            6,
+            4
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#cord",
+          "uv": [
+            7,
+            0,
+            9,
+            4
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#cord",
+          "uv": [
+            10,
+            0,
+            12,
+            4
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#cord",
+          "uv": [
+            13,
+            0,
+            15,
+            2
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#cord",
+          "uv": [
+            2,
+            0,
+            4,
+            2
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Flax-whip",
+      "from": [
+        7.78,
+        13.19786,
+        7.785
+      ],
+      "to": [
+        8.21,
+        14.05774,
+        8.215
+      ],
+      "rotationOrigin": [
+        7.995,
+        13.6278,
+        8
+      ],
+      "rotationX": 0,
+      "rotationY": 0,
+      "rotationZ": -81.3045,
+      "faces": {
+        "north": {
+          "texture": "#cord",
+          "uv": [
+            1,
+            0,
+            3,
+            4
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#cord",
+          "uv": [
+            4,
+            0,
+            6,
+            4
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#cord",
+          "uv": [
+            7,
+            0,
+            9,
+            4
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#cord",
+          "uv": [
+            10,
+            0,
+            12,
+            4
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#cord",
+          "uv": [
+            13,
+            0,
+            15,
+            2
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#cord",
+          "uv": [
+            2,
+            0,
+            4,
+            2
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Flax-tail",
+      "from": [
+        7.38,
+        12.7942,
+        7.935
+      ],
+      "to": [
+        7.56,
+        13.77139,
+        8.115
+      ],
+      "rotationOrigin": [
+        7.47,
+        13.2828,
+        8.025
+      ],
+      "rotationX": 2.9545,
+      "rotationY": 6.92205,
+      "rotationZ": 133.8133,
+      "faces": {
+        "north": {
+          "texture": "#cord",
+          "uv": [
+            1,
+            0,
+            3,
+            4
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#cord",
+          "uv": [
+            4,
+            0,
+            6,
+            4
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#cord",
+          "uv": [
+            7,
+            0,
+            9,
+            4
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#cord",
+          "uv": [
+            10,
+            0,
+            12,
+            4
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#cord",
+          "uv": [
+            13,
+            0,
+            15,
+            2
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#cord",
+          "uv": [
+            2,
+            0,
+            4,
+            2
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-1-stalk",
+      "from": [
+        8.28686,
+        4.63647,
+        7.71336
+      ],
+      "to": [
+        8.61686,
+        5.86039,
+        8.04336
+      ],
+      "rotationOrigin": [
+        8.45186,
+        5.24843,
+        7.87836
+      ],
+      "rotationX": -12.60459,
+      "rotationY": 24.3781,
+      "rotationZ": -125.83999,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            4,
+            7,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            4,
+            10,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            4,
+            13,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            4,
+            1,
+            5
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            5
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-1-pod",
+      "from": [
+        8.30177,
+        3.24321,
+        7.18268
+      ],
+      "to": [
+        9.66454,
+        5.10441,
+        8.27916
+      ],
+      "rotationOrigin": [
+        8.98316,
+        4.17381,
+        7.73092
+      ],
+      "rotationX": 0,
+      "rotationY": 18,
+      "rotationZ": 7,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            0,
+            6,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            0,
+            11,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            0,
+            15,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            11,
+            0,
+            16,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            6,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-1-curve",
+      "from": [
+        8.49974,
+        2.37119,
+        7.29995
+      ],
+      "to": [
+        9.54095,
+        3.58295,
+        8.13771
+      ],
+      "rotationOrigin": [
+        9.02035,
+        2.97707,
+        7.71883
+      ],
+      "rotationX": 0,
+      "rotationY": 18,
+      "rotationZ": -5,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            2,
+            7,
+            6,
+            13
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            7,
+            7,
+            11,
+            13
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            11,
+            7,
+            15,
+            13
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            12,
+            7,
+            16,
+            13
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            2,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-1-tip",
+      "from": [
+        8.78927,
+        1.78855,
+        7.35729
+      ],
+      "to": [
+        9.40254,
+        2.71519,
+        8.03128
+      ],
+      "rotationOrigin": [
+        9.09591,
+        2.25187,
+        7.69428
+      ],
+      "rotationX": 0,
+      "rotationY": 18,
+      "rotationZ": 18,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            4,
+            12,
+            7,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            9,
+            12,
+            12,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            4,
+            13,
+            7,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-2-stalk",
+      "from": [
+        7.29546,
+        5.32744,
+        7.90195
+      ],
+      "to": [
+        7.62546,
+        6.67025,
+        8.23195
+      ],
+      "rotationOrigin": [
+        7.46046,
+        5.99884,
+        8.06695
+      ],
+      "rotationX": 5.83379,
+      "rotationY": 11.18082,
+      "rotationZ": 125.00058,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            4,
+            7,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            4,
+            10,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            4,
+            13,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            4,
+            1,
+            5
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            5
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-2-pod",
+      "from": [
+        6.00458,
+        3.71491,
+        7.52075
+      ],
+      "to": [
+        7.58415,
+        5.87221,
+        8.79167
+      ],
+      "rotationOrigin": [
+        6.79437,
+        4.79356,
+        8.15621
+      ],
+      "rotationX": -180,
+      "rotationY": -10,
+      "rotationZ": -171,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            0,
+            6,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            0,
+            11,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            0,
+            15,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            11,
+            0,
+            16,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            6,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-2-curve",
+      "from": [
+        6.15982,
+        2.71311,
+        7.67618
+      ],
+      "to": [
+        7.36669,
+        4.11765,
+        8.64722
+      ],
+      "rotationOrigin": [
+        6.76325,
+        3.41538,
+        8.1617
+      ],
+      "rotationX": -180,
+      "rotationY": -10,
+      "rotationZ": 171,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            2,
+            7,
+            6,
+            13
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            7,
+            7,
+            11,
+            13
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            11,
+            7,
+            15,
+            13
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            12,
+            7,
+            16,
+            13
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            2,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-2-tip",
+      "from": [
+        6.37511,
+        2.0334,
+        7.77686
+      ],
+      "to": [
+        7.08595,
+        3.10746,
+        8.55808
+      ],
+      "rotationOrigin": [
+        6.73053,
+        2.57043,
+        8.16747
+      ],
+      "rotationX": -180,
+      "rotationY": -10,
+      "rotationZ": -166,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            4,
+            12,
+            7,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            9,
+            12,
+            12,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            4,
+            13,
+            7,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-3-stalk",
+      "from": [
+        7.91238,
+        6.1303,
+        8.37572
+      ],
+      "to": [
+        8.24238,
+        7.47362,
+        8.70572
+      ],
+      "rotationOrigin": [
+        8.07738,
+        6.80196,
+        8.54072
+      ],
+      "rotationX": 124.34771,
+      "rotationY": -12.81712,
+      "rotationZ": -6.78559,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            4,
+            7,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            4,
+            10,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            4,
+            13,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            4,
+            1,
+            5
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            5
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-3-pod",
+      "from": [
+        7.42775,
+        4.59087,
+        8.70172
+      ],
+      "to": [
+        8.97635,
+        6.70587,
+        9.94772
+      ],
+      "rotationOrigin": [
+        8.20205,
+        5.64837,
+        9.32472
+      ],
+      "rotationX": 0,
+      "rotationY": -79,
+      "rotationZ": 18,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            0,
+            6,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            0,
+            11,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            0,
+            15,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            11,
+            0,
+            16,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            6,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-3-curve",
+      "from": [
+        7.64495,
+        3.6334,
+        9.02621
+      ],
+      "to": [
+        8.82815,
+        5.0104,
+        9.97821
+      ],
+      "rotationOrigin": [
+        8.23655,
+        4.3219,
+        9.50221
+      ],
+      "rotationX": 0,
+      "rotationY": -79,
+      "rotationZ": -6,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            2,
+            7,
+            6,
+            13
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            7,
+            7,
+            11,
+            13
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            11,
+            7,
+            15,
+            13
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            12,
+            7,
+            16,
+            13
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            2,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-3-tip",
+      "from": [
+        7.90258,
+        2.96985,
+        9.19376
+      ],
+      "to": [
+        8.59948,
+        4.02285,
+        9.95966
+      ],
+      "rotationOrigin": [
+        8.25103,
+        3.49635,
+        9.57671
+      ],
+      "rotationX": 0,
+      "rotationY": -79,
+      "rotationZ": 17,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            4,
+            12,
+            7,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            9,
+            12,
+            12,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            4,
+            13,
+            7,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-4-stalk",
+      "from": [
+        7.76478,
+        7.29374,
+        7.27376
+      ],
+      "to": [
+        8.09478,
+        8.66928,
+        7.60376
+      ],
+      "rotationOrigin": [
+        7.92978,
+        7.98151,
+        7.43876
+      ],
+      "rotationX": -123.72481,
+      "rotationY": -11.14405,
+      "rotationZ": 5.97321,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            4,
+            7,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            4,
+            10,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            4,
+            13,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            4,
+            1,
+            5
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            5
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-4-pod",
+      "from": [
+        7.01159,
+        5.68629,
+        5.98748
+      ],
+      "to": [
+        8.62214,
+        7.88589,
+        7.28332
+      ],
+      "rotationOrigin": [
+        7.81686,
+        6.78609,
+        6.6354
+      ],
+      "rotationX": -180,
+      "rotationY": 80,
+      "rotationZ": -163,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            0,
+            6,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            0,
+            11,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            0,
+            15,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            11,
+            0,
+            16,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            6,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-4-curve",
+      "from": [
+        7.16026,
+        4.68291,
+        5.90589
+      ],
+      "to": [
+        8.39079,
+        6.11499,
+        6.89597
+      ],
+      "rotationOrigin": [
+        7.77552,
+        5.39895,
+        6.40093
+      ],
+      "rotationX": -180,
+      "rotationY": 80,
+      "rotationZ": -180,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            2,
+            7,
+            6,
+            13
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            7,
+            7,
+            11,
+            13
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            11,
+            7,
+            15,
+            13
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            12,
+            7,
+            16,
+            13
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            2,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-4-tip",
+      "from": [
+        7.38392,
+        4.00578,
+        5.83699
+      ],
+      "to": [
+        8.1087,
+        5.1009,
+        6.63352
+      ],
+      "rotationOrigin": [
+        7.74631,
+        4.55334,
+        6.23526
+      ],
+      "rotationX": -180,
+      "rotationY": 80,
+      "rotationZ": -157,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            4,
+            12,
+            7,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            9,
+            12,
+            12,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            4,
+            13,
+            7,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-5-stalk",
+      "from": [
+        7.39222,
+        8.69498,
+        8.17065
+      ],
+      "to": [
+        7.72222,
+        10.05191,
+        8.50065
+      ],
+      "rotationOrigin": [
+        7.55722,
+        9.37344,
+        8.33565
+      ],
+      "rotationX": 49.29366,
+      "rotationY": 49.26063,
+      "rotationZ": 89.95642,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            4,
+            7,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            4,
+            10,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            4,
+            13,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            4,
+            1,
+            5
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            5
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-5-pod",
+      "from": [
+        6.10956,
+        7.15821,
+        8.22906
+      ],
+      "to": [
+        7.67365,
+        9.29436,
+        9.48752
+      ],
+      "rotationOrigin": [
+        6.89161,
+        8.22628,
+        8.85829
+      ],
+      "rotationX": 180,
+      "rotationY": -40,
+      "rotationZ": -159,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            0,
+            6,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            0,
+            11,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            0,
+            15,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            11,
+            0,
+            16,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            6,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-5-curve",
+      "from": [
+        6.06119,
+        6.2021,
+        8.57296
+      ],
+      "to": [
+        7.25622,
+        7.59287,
+        9.53448
+      ],
+      "rotationOrigin": [
+        6.65871,
+        6.89749,
+        9.05372
+      ],
+      "rotationX": 180,
+      "rotationY": -40,
+      "rotationZ": -178,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            2,
+            7,
+            6,
+            13
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            7,
+            7,
+            11,
+            13
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            11,
+            7,
+            15,
+            13
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            12,
+            7,
+            16,
+            13
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            2,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-5-tip",
+      "from": [
+        6.15974,
+        5.55071,
+        8.79031
+      ],
+      "to": [
+        6.86361,
+        6.61424,
+        9.56387
+      ],
+      "rotationOrigin": [
+        6.51167,
+        6.08247,
+        9.17709
+      ],
+      "rotationX": 180,
+      "rotationY": -40,
+      "rotationZ": -155,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            4,
+            12,
+            7,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            9,
+            12,
+            12,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            4,
+            13,
+            7,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-6-stalk",
+      "from": [
+        8.38656,
+        9.41602,
+        7.93124
+      ],
+      "to": [
+        8.71656,
+        10.78393,
+        8.26124
+      ],
+      "rotationOrigin": [
+        8.55156,
+        10.09998,
+        8.09624
+      ],
+      "rotationX": 8.39481,
+      "rotationY": -15.46098,
+      "rotationZ": -123.20549,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            4,
+            7,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            4,
+            10,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            4,
+            13,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            4,
+            1,
+            5
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            5
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-6-pod",
+      "from": [
+        8.4856,
+        7.78803,
+        7.56761
+      ],
+      "to": [
+        10.09614,
+        9.98763,
+        8.86345
+      ],
+      "rotationOrigin": [
+        9.29087,
+        8.88783,
+        8.21553
+      ],
+      "rotationX": 0,
+      "rotationY": -7,
+      "rotationZ": 13,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            0,
+            6,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            0,
+            11,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            0,
+            15,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            11,
+            0,
+            16,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            6,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-6-curve",
+      "from": [
+        8.88903,
+        6.77077,
+        7.7467
+      ],
+      "to": [
+        10.11956,
+        8.20285,
+        8.73678
+      ],
+      "rotationOrigin": [
+        9.50429,
+        7.48681,
+        8.24174
+      ],
+      "rotationX": 0,
+      "rotationY": -7,
+      "rotationZ": 3,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            2,
+            7,
+            6,
+            13
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            7,
+            7,
+            11,
+            13
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            11,
+            7,
+            15,
+            13
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            12,
+            7,
+            16,
+            13
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            2,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-6-tip",
+      "from": [
+        9.35258,
+        6.1036,
+        7.86934
+      ],
+      "to": [
+        10.07736,
+        7.19872,
+        8.66587
+      ],
+      "rotationOrigin": [
+        9.71497,
+        6.65116,
+        8.2676
+      ],
+      "rotationX": 0,
+      "rotationY": -7,
+      "rotationZ": 26,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            4,
+            12,
+            7,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            9,
+            12,
+            12,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            4,
+            13,
+            7,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-7-stalk",
+      "from": [
+        7.56206,
+        10.79888,
+        7.40107
+      ],
+      "to": [
+        7.89206,
+        12.08697,
+        7.73107
+      ],
+      "rotationOrigin": [
+        7.72706,
+        11.44292,
+        7.56607
+      ],
+      "rotationX": -102.57198,
+      "rotationY": -46.34553,
+      "rotationZ": 37.87367,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            4,
+            7,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            4,
+            10,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            4,
+            13,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            4,
+            1,
+            5
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            5
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-7-pod",
+      "from": [
+        6.59003,
+        9.37988,
+        6.34712
+      ],
+      "to": [
+        8.03023,
+        11.34683,
+        7.5059
+      ],
+      "rotationOrigin": [
+        7.31013,
+        10.36335,
+        6.92651
+      ],
+      "rotationX": 180,
+      "rotationY": 55,
+      "rotationZ": -160,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            0,
+            6,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            0,
+            11,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            0,
+            15,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            11,
+            0,
+            16,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            6,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-7-curve",
+      "from": [
+        6.62253,
+        8.49481,
+        6.28759
+      ],
+      "to": [
+        7.72291,
+        9.77542,
+        7.17295
+      ],
+      "rotationOrigin": [
+        7.17272,
+        9.13511,
+        6.73027
+      ],
+      "rotationX": 180,
+      "rotationY": 55,
+      "rotationZ": 179,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            2,
+            7,
+            6,
+            13
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            7,
+            7,
+            11,
+            13
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            11,
+            7,
+            15,
+            13
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            12,
+            7,
+            16,
+            13
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            2,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-7-tip",
+      "from": [
+        6.76996,
+        7.88678,
+        6.26172
+      ],
+      "to": [
+        7.41807,
+        8.86607,
+        6.97401
+      ],
+      "rotationOrigin": [
+        7.09402,
+        8.37643,
+        6.61787
+      ],
+      "rotationX": -180,
+      "rotationY": 55,
+      "rotationZ": -158,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            4,
+            12,
+            7,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            9,
+            12,
+            12,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            4,
+            13,
+            7,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-8-stalk",
+      "from": [
+        7.78514,
+        11.62605,
+        8.42071
+      ],
+      "to": [
+        8.11514,
+        13.03786,
+        8.75071
+      ],
+      "rotationOrigin": [
+        7.95014,
+        12.33196,
+        8.58571
+      ],
+      "rotationX": 123.17727,
+      "rotationY": 7.54568,
+      "rotationZ": 4.08604,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            4,
+            7,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            4,
+            10,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            4,
+            13,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            4,
+            1,
+            5
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            4,
+            4,
+            5
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-8-pod",
+      "from": [
+        7.05454,
+        9.96232,
+        8.77028
+      ],
+      "to": [
+        8.72703,
+        12.24652,
+        10.11596
+      ],
+      "rotationOrigin": [
+        7.89079,
+        11.10442,
+        9.44312
+      ],
+      "rotationX": 180,
+      "rotationY": -88,
+      "rotationZ": -162,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            0,
+            6,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            0,
+            11,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            0,
+            15,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            11,
+            0,
+            16,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            6,
+            6
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            1,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-8-curve",
+      "from": [
+        7.24504,
+        8.92825,
+        9.1242
+      ],
+      "to": [
+        8.5229,
+        10.41541,
+        10.15236
+      ],
+      "rotationOrigin": [
+        7.88397,
+        9.67183,
+        9.63828
+      ],
+      "rotationX": 180,
+      "rotationY": -88,
+      "rotationZ": 174,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            2,
+            7,
+            6,
+            13
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            7,
+            7,
+            11,
+            13
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            11,
+            7,
+            15,
+            13
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            12,
+            7,
+            16,
+            13
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            2,
+            12,
+            6,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PepperBundleRoot",
+      "name": "Tie-8-tip",
+      "from": [
+        7.50478,
+        8.21162,
+        9.3066
+      ],
+      "to": [
+        8.25744,
+        9.34886,
+        10.13377
+      ],
+      "rotationOrigin": [
+        7.88111,
+        8.78024,
+        9.72019
+      ],
+      "rotationX": 180,
+      "rotationY": -88,
+      "rotationZ": -163,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            4,
+            12,
+            7,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            9,
+            12,
+            12,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            12,
+            16,
+            16
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            4,
+            13,
+            7,
+            16
+          ],
+          "autoUv": false
+        }
+      }
+    }
+  ]
+}

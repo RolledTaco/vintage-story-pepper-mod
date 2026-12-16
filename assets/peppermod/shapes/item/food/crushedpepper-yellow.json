@@ -1,0 +1,458 @@
+{
+  "editor": {
+    "allAngles": true,
+    "backdrops": [],
+    "attachments": []
+  },
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "base": "item/food/pepper/flakes-yellow"
+  },
+  "textureSizes": {
+    "base": [
+      16,
+      16
+    ]
+  },
+  "elements": [
+    {
+      "name": "Flakes-0",
+      "from": [
+        6.99,
+        0,
+        6.86
+      ],
+      "to": [
+        9.75,
+        0.32,
+        8.9
+      ],
+      "rotationOrigin": [
+        8.37,
+        0.16,
+        7.88
+      ],
+      "rotationX": 0,
+      "rotationY": -23,
+      "rotationZ": 0,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            8,
+            3
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            6,
+            1,
+            13,
+            3
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            9,
+            1,
+            16,
+            3
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            9,
+            1,
+            16,
+            3
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            1,
+            1,
+            8,
+            8
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "name": "Flakes-1",
+      "from": [
+        6.31,
+        0.275,
+        7.345
+      ],
+      "to": [
+        8.53,
+        0.765,
+        8.955
+      ],
+      "rotationOrigin": [
+        7.42,
+        0.52,
+        8.15
+      ],
+      "rotationX": 0,
+      "rotationY": 32,
+      "rotationZ": 0,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            0,
+            4,
+            8,
+            6
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            5,
+            4,
+            13,
+            6
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            8,
+            4,
+            16,
+            6
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            8,
+            4,
+            16,
+            6
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "name": "Flakes-2",
+      "from": [
+        8.76,
+        0,
+        8.895
+      ],
+      "to": [
+        10.18,
+        0.42,
+        9.865
+      ],
+      "rotationOrigin": [
+        9.47,
+        0.21,
+        9.38
+      ],
+      "rotationX": 0,
+      "rotationY": -42,
+      "rotationZ": 0,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            6,
+            1,
+            12,
+            3
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            10,
+            1,
+            16,
+            3
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            1,
+            16,
+            3
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            10,
+            1,
+            16,
+            3
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            6,
+            1,
+            12,
+            7
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "name": "Flakes-3",
+      "from": [
+        5.345,
+        0,
+        6.99
+      ],
+      "to": [
+        7.095,
+        0.3,
+        8.31
+      ],
+      "rotationOrigin": [
+        6.22,
+        0.15,
+        7.65
+      ],
+      "rotationX": 0,
+      "rotationY": 14,
+      "rotationZ": 0,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            4,
+            3,
+            10,
+            5
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            9,
+            3,
+            15,
+            5
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            10,
+            3,
+            16,
+            5
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            10,
+            3,
+            16,
+            5
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            4,
+            3,
+            10,
+            9
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "name": "Flakes-4",
+      "from": [
+        7.255,
+        0.75,
+        7.815
+      ],
+      "to": [
+        7.785,
+        0.93,
+        8.645
+      ],
+      "rotationOrigin": [
+        7.52,
+        0.84,
+        8.23
+      ],
+      "rotationX": 0,
+      "rotationY": -9,
+      "rotationZ": 0,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            12,
+            10,
+            15,
+            12
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            13,
+            10,
+            16,
+            12
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            13,
+            10,
+            16,
+            12
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            13,
+            10,
+            16,
+            12
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            12,
+            10,
+            15,
+            13
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "name": "Flakes-5",
+      "from": [
+        8.22,
+        0.37,
+        7.47
+      ],
+      "to": [
+        9.68,
+        0.83,
+        8.21
+      ],
+      "rotationOrigin": [
+        8.95,
+        0.6,
+        7.84
+      ],
+      "rotationX": 0,
+      "rotationY": 41,
+      "rotationZ": 0,
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            10,
+            1,
+            14,
+            3
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            12,
+            1,
+            16,
+            3
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            12,
+            1,
+            16,
+            3
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            12,
+            1,
+            16,
+            3
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            10,
+            1,
+            14,
+            5
+          ],
+          "autoUv": false
+        }
+      }
+    }
+  ]
+}

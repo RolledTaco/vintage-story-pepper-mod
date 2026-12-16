@@ -16,6 +16,7 @@ namespace PepperMod
         private long serverTick;
         private long clientTick;
         private SpiceHud hud;
+        private SpiceBlur blur;
 
         public override void StartServerSide(ICoreServerAPI api)
         {
@@ -35,13 +36,20 @@ namespace PepperMod
         {
             OnLeaveWorld();
             hud = new SpiceHud(client);
+            blur = new SpiceBlur(client, client.ModLoader.IsModEnabled("vspt"));
+            if (blur.PathTracing) client.Event.RegisterRenderer(blur, EnumRenderStage.AfterFinalComposition, "peppermod-heat-lens");
+            client.Event.RegisterRenderer(blur, EnumRenderStage.AfterBlit, "peppermod-heat-blur");
             clientTick = client.Event.RegisterGameTickListener(OnClientTick, 100);
         }
 
         private void OnClientTick(float dt)
         {
             EntityPlayer player = client.World.Player?.Entity;
-            hud?.Update(player?.Alive == true ? ReadState(player) : default);
+            if (player?.Alive != true || client.World.Player.WorldData.CurrentGameMode == EnumGameMode.Spectator)
+                player = null;
+            var state = ReadState(player);
+            hud?.Update(state, player);
+            blur?.SetLevel(state.Level);
         }
 
         private void OnServerTick(float dt)
@@ -67,12 +75,15 @@ namespace PepperMod
         {
             if (player?.World?.Side != EnumAppSide.Server) return;
             SpiceState state = ReadState(player);
-            if (!player.Alive) { ClearState(player); return; }
-            if (state.Heat <= 0 || !float.IsFinite(dt) || dt <= 0) return;
+            if (!player.Alive) { ClearEffects(player); return; }
+            if (!float.IsFinite(dt) || dt <= 0) return;
+            InternalWarmth.Tick(player, dt);
+            SeasoningDelay.Check(player);
+            if (state.Heat <= 0) return;
             SpiceState after = state.Cool(dt);
             // Only the part of this tick spent at Hot or Extreme supplies warmth.
             float warmSeconds = state.WarmSeconds(dt);
-            var temperature = player.GetBehavior<EntityBehaviorBodyTemperature>();
+            var temperature = warmSeconds > 0 ? player.GetBehavior<EntityBehaviorBodyTemperature>() : null;
             if (temperature != null && state.Level >= SpiceLevel.Hot)
             {
                 float current = temperature.CurBodyTemperature;
@@ -91,17 +102,22 @@ namespace PepperMod
                 }
             }
             HydrateOrDiedrateCompatibility.Drain(player, state.HydrationDrain(dt));
-            if (after.Heat != state.Heat || after.CoolingDelay != state.CoolingDelay) WriteState(player, after);
+            if (after.Heat != state.Heat || after.CoolingDelay != state.CoolingDelay)
+            {
+                // Pepper satiety returns as soon as heat falls below the cap, before the next visible needle step.
+                bool changed = (state.Heat == SpiceState.MaximumHeat && after.Heat < state.Heat)
+                    || after.Level != state.Level || MathF.Round(after.Heat * 2) != MathF.Round(state.Heat * 2);
+                WriteState(player, after, changed);
+            }
         }
 
-        private static void WriteState(Entity player, SpiceState state)
+        private static void WriteState(Entity player, SpiceState state, bool sync = true)
         {
             if (state.Heat <= 0) { ClearState(player); return; }
-            var tree = new TreeAttribute();
+            var tree = player.WatchedAttributes.GetOrAddTreeAttribute(AttributeKey);
             tree.SetFloat("heat", state.Heat);
             tree.SetFloat("coolingDelay", state.CoolingDelay);
-            player.WatchedAttributes.SetAttribute(AttributeKey, tree);
-            player.WatchedAttributes.MarkPathDirty(AttributeKey);
+            if (sync) player.WatchedAttributes.MarkPathDirty(AttributeKey);
         }
 
         public static void ClearState(Entity player)
@@ -111,12 +127,26 @@ namespace PepperMod
             player.WatchedAttributes.MarkPathDirty(AttributeKey);
         }
 
-        private void OnPlayerDeath(IServerPlayer player, DamageSource source) => ClearState(player.Entity);
+        private static void ClearEffects(EntityPlayer player)
+        {
+            ClearState(player);
+            InternalWarmth.Clear(player);
+            SeasoningDelay.Clear(player);
+        }
+
+        private void OnPlayerDeath(IServerPlayer player, DamageSource source) => ClearEffects(player.Entity);
 
         private void OnLeaveWorld()
         {
             if (clientTick != 0) client.Event.UnregisterGameTickListener(clientTick);
             clientTick = 0;
+            if (blur != null)
+            {
+                if (blur.PathTracing) client.Event.UnregisterRenderer(blur, EnumRenderStage.AfterFinalComposition);
+                client.Event.UnregisterRenderer(blur, EnumRenderStage.AfterBlit);
+                blur.Dispose();
+                blur = null;
+            }
             hud?.Dispose();
             hud = null;
         }

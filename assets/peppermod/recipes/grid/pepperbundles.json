@@ -349,5 +349,941 @@
       "code": "peppermod:preparedpepper-dried-serrano",
       "quantity": 8
     }
+  },
+  {
+    "name": "peppermod:bundle-tie-raw-cayenne",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-cayenne"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-raw-cayenne",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-raw-cayenne",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-raw-cayenne"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:vegetable-cayenne",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-baked-cayenne",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-baked-cayenne"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-baked-cayenne",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-baked-cayenne",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-cayenne"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-baked-cayenne",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-dried-cayenne",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-dried-cayenne"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-dried-cayenne",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-dried-cayenne",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-cayenne"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-dried-cayenne",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-raw-poblano",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-poblano"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-raw-poblano",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-raw-poblano",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-raw-poblano"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:vegetable-poblano",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-baked-poblano",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-baked-poblano"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-baked-poblano",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-baked-poblano",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-poblano"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-baked-poblano",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-dried-poblano",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-dried-poblano"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-dried-poblano",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-dried-poblano",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-poblano"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-dried-poblano",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-raw-banana-pepper",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-banana-pepper"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-raw-banana-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-raw-banana-pepper",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-raw-banana-pepper"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:vegetable-banana-pepper",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-baked-banana-pepper",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-baked-banana-pepper"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-baked-banana-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-baked-banana-pepper",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-banana-pepper"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-baked-banana-pepper",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-dried-banana-pepper",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-dried-banana-pepper"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-dried-banana-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-dried-banana-pepper",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-banana-pepper"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-dried-banana-pepper",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-raw-ghost-pepper",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-ghost-pepper"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-raw-ghost-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-raw-ghost-pepper",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-raw-ghost-pepper"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:vegetable-ghost-pepper",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-baked-ghost-pepper",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-baked-ghost-pepper"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-baked-ghost-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-baked-ghost-pepper",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-ghost-pepper"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-baked-ghost-pepper",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-dried-ghost-pepper",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-dried-ghost-pepper"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-dried-ghost-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-dried-ghost-pepper",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-ghost-pepper"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-dried-ghost-pepper",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-raw-bell-pepper",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-raw-bell-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-raw-bell-pepper",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-raw-bell-pepper"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:vegetable-bell-pepper",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-baked-bell-pepper",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-baked-bell-pepper"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-baked-bell-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-baked-bell-pepper",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-bell-pepper"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-baked-bell-pepper",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-dried-bell-pepper",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-dried-bell-pepper"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-dried-bell-pepper",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-dried-bell-pepper",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-bell-pepper"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-dried-bell-pepper",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-raw-bell-pepper-red",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper-red"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-raw-bell-pepper-red",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-raw-bell-pepper-red",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-raw-bell-pepper-red"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:vegetable-bell-pepper-red",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-baked-bell-pepper-red",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-baked-bell-pepper-red"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-baked-bell-pepper-red",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-baked-bell-pepper-red",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-bell-pepper-red"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-baked-bell-pepper-red",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-dried-bell-pepper-red",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-dried-bell-pepper-red"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-dried-bell-pepper-red",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-dried-bell-pepper-red",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-bell-pepper-red"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-dried-bell-pepper-red",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-raw-bell-pepper-orange",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper-orange"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-raw-bell-pepper-orange",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-raw-bell-pepper-orange",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-raw-bell-pepper-orange"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:vegetable-bell-pepper-orange",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-baked-bell-pepper-orange",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-baked-bell-pepper-orange"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-baked-bell-pepper-orange",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-baked-bell-pepper-orange",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-bell-pepper-orange"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-baked-bell-pepper-orange",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-dried-bell-pepper-orange",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-dried-bell-pepper-orange"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-dried-bell-pepper-orange",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-dried-bell-pepper-orange",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-bell-pepper-orange"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-dried-bell-pepper-orange",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-raw-bell-pepper-yellow",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:vegetable-bell-pepper-yellow"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-raw-bell-pepper-yellow",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-raw-bell-pepper-yellow",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-raw-bell-pepper-yellow"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:vegetable-bell-pepper-yellow",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-baked-bell-pepper-yellow",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-baked-bell-pepper-yellow"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-baked-bell-pepper-yellow",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-baked-bell-pepper-yellow",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-baked-bell-pepper-yellow"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-baked-bell-pepper-yellow",
+      "quantity": 8
+    }
+  },
+  {
+    "name": "peppermod:bundle-tie-dried-bell-pepper-yellow",
+    "ingredientPattern": "PPP\tPFP\tPPP",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "peppermod:preparedpepper-dried-bell-pepper-yellow"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:flaxfibers"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:pepperbundle-dried-bell-pepper-yellow",
+      "quantity": 1
+    }
+  },
+  {
+    "name": "peppermod:bundle-untie-dried-bell-pepper-yellow",
+    "ingredientPattern": "B",
+    "width": 1,
+    "height": 1,
+    "shapeless": true,
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "peppermod:pepperbundle-dried-bell-pepper-yellow"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "peppermod:preparedpepper-dried-bell-pepper-yellow",
+      "quantity": 8
+    }
   }
 ]

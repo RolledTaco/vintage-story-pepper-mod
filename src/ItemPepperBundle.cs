@@ -1,5 +1,6 @@
 using System;
 using System.Linq;
+using Vintagestory.API.Client;
 using Vintagestory.API.Common;
 using Vintagestory.API.MathTools;
 
@@ -9,6 +10,9 @@ namespace PepperMod
     {
         public const string ProgressKey = "peppermodAirDryHours";
         public double DryingHours => Attributes?["airDryHours"].AsDouble(168) ?? 168;
+
+        public override WorldInteraction[] GetHeldInteractionHelp(ItemSlot inSlot) =>
+            new[] { new WorldInteraction { ActionLangCode = "peppermod:help-hang", MouseButton = EnumMouseButton.Right } };
 
         public override void OnHeldInteractStart(ItemSlot slot, EntityAgent byEntity, BlockSelection blockSel,
             EntitySelection entitySel, bool firstEvent, ref EnumHandHandling handling)
@@ -53,7 +57,7 @@ namespace PepperMod
             if (!double.IsFinite(progress)) progress = 0;
             progress = Math.Clamp(progress, 0, required);
 
-            if (item.Variant["state"] != "dried" && state?.TransitionLevel == 0)
+            if (item.Variant["state"] != "dried" && state?.TransitionLevel == 0 && state.TransitionedHours < state.FreshHours)
             {
                 double step = Math.Min(hours, required - progress);
                 state = AdvancePerish(api, slot, step);
@@ -62,7 +66,7 @@ namespace PepperMod
                 progress += step;
                 stack.Attributes.SetDouble(ProgressKey, progress);
 
-                if (progress >= required && state?.TransitionLevel == 0)
+                if (progress >= required && state?.TransitionLevel == 0 && state.TransitionedHours < state.FreshHours)
                 {
                     var dried = api.World.GetItem(new AssetLocation(item.Code.Domain, "pepperbundle-dried-" + item.Variant["type"]));
                     var perish = dried?.TransitionableProps?.FirstOrDefault(p => p.Type == EnumTransitionType.Perish);
@@ -72,6 +76,7 @@ namespace PepperMod
                         result.Attributes.RemoveAttribute("transitionstate");
                         result.Attributes.RemoveAttribute(ProgressKey);
                         CollectibleObject.CarryOverFreshness(api, slot, result, perish);
+                        PepperFreshness.Transfer(state, result);
                         dried.SetTemperature(api.World, result, item.GetTemperature(api.World, stack), false);
                         slot.Itemstack = result;
                     }

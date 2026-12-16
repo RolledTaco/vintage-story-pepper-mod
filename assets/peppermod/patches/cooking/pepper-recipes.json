@@ -1,0 +1,562 @@
+[
+  {
+    "op": "add",
+    "file": "game:recipes/cooking/meatystew.json",
+    "path": "/ingredients/-",
+    "value": {
+      "code": "peppermod-seasoning",
+      "minQuantity": 0,
+      "maxQuantity": 1,
+      "typeName": "peppermod-seasoning",
+      "validStacks": [
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-jalapeno",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-habanero",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-serrano",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-cayenne",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-poblano",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-banana-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-yellow/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-yellow"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-ghost-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-red",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-orange",
+          "shapeElement": "bowl/peppermod-seasoning-orange/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-orange"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-yellow",
+          "shapeElement": "bowl/peppermod-seasoning-yellow/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-yellow"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:recipes/cooking/vegetablestew.json",
+    "path": "/ingredients/-",
+    "value": {
+      "code": "peppermod-seasoning",
+      "minQuantity": 0,
+      "maxQuantity": 1,
+      "typeName": "peppermod-seasoning",
+      "validStacks": [
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-jalapeno",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-habanero",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-serrano",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-cayenne",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-poblano",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-banana-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-yellow/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-yellow"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-ghost-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-red",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-orange",
+          "shapeElement": "bowl/peppermod-seasoning-orange/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-orange"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-yellow",
+          "shapeElement": "bowl/peppermod-seasoning-yellow/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-yellow"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:recipes/cooking/porridge.json",
+    "path": "/ingredients/-",
+    "value": {
+      "code": "peppermod-seasoning",
+      "minQuantity": 0,
+      "maxQuantity": 1,
+      "typeName": "peppermod-seasoning",
+      "validStacks": [
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-jalapeno",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-habanero",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-serrano",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-cayenne",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-poblano",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-banana-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-yellow/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-yellow"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-ghost-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-red",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-orange",
+          "shapeElement": "bowl/peppermod-seasoning-orange/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-orange"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-yellow",
+          "shapeElement": "bowl/peppermod-seasoning-yellow/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-yellow"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:recipes/cooking/soup.json",
+    "path": "/ingredients/-",
+    "value": {
+      "code": "peppermod-seasoning",
+      "minQuantity": 0,
+      "maxQuantity": 1,
+      "typeName": "peppermod-seasoning",
+      "validStacks": [
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-jalapeno",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-habanero",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-serrano",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-cayenne",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-poblano",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-banana-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-yellow/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-yellow"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-ghost-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-red",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-orange",
+          "shapeElement": "bowl/peppermod-seasoning-orange/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-orange"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-yellow",
+          "shapeElement": "bowl/peppermod-seasoning-yellow/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-yellow"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:recipes/cooking/scrambledeggs.json",
+    "path": "/ingredients/-",
+    "value": {
+      "code": "peppermod-seasoning",
+      "minQuantity": 0,
+      "maxQuantity": 1,
+      "typeName": "peppermod-seasoning",
+      "validStacks": [
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-jalapeno",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-habanero",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-serrano",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-cayenne",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-poblano",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-banana-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-yellow/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-yellow"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-ghost-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper",
+          "shapeElement": "bowl/peppermod-seasoning-green/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-green"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-red",
+          "shapeElement": "bowl/peppermod-seasoning-red/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-red"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-orange",
+          "shapeElement": "bowl/peppermod-seasoning-orange/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-orange"
+          ]
+        },
+        {
+          "type": "item",
+          "code": "peppermod:crushedpepper-bell-pepper-yellow",
+          "shapeElement": "bowl/peppermod-seasoning-yellow/*",
+          "textureMapping": [
+            "peppermod-seasoning",
+            "peppermod-flakes-yellow"
+          ]
+        }
+      ]
+    }
+  }
+]

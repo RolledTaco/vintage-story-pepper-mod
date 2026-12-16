@@ -1,0 +1,383 @@
+{
+  "editor": {
+    "allAngles": true,
+    "backdrops": [],
+    "attachments": []
+  },
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "stem": "block/plant/pepper-common/stem",
+    "leaf": "block/plant/pepper-common/sprigs",
+    "pepper": "item/food/pepper/bell-pepper-orange",
+    "peppergreen": "block/plant/pepper-common/immature"
+  },
+  "textureSizes": {
+    "stem": [
+      16,
+      16
+    ],
+    "leaf": [
+      64,
+      64
+    ],
+    "pepper": [
+      16,
+      16
+    ],
+    "peppergreen": [
+      16,
+      16
+    ]
+  },
+  "elements": [
+    {
+      "name": "Bell-pepper-orangeRoot",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrigin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-orangeRoot",
+      "name": "Fork-fork",
+      "from": [
+        7.79044,
+        -0.00165,
+        7.73094
+      ],
+      "to": [
+        8.26207,
+        1.08665,
+        8.20257
+      ],
+      "rotationOrigin": [
+        8.02625,
+        0.5425,
+        7.96675
+      ],
+      "rotationX": -3.5032,
+      "rotationY": 0.08457,
+      "rotationZ": -2.76504,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            0,
+            4,
+            2
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            0,
+            7,
+            2
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            0,
+            10,
+            2
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            0,
+            13,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-orangeRoot",
+      "name": "Fork-tip",
+      "from": [
+        7.95326,
+        0.98312,
+        7.78727
+      ],
+      "to": [
+        8.25176,
+        2.52216,
+        8.08577
+      ],
+      "rotationOrigin": [
+        8.10251,
+        1.75264,
+        7.93652
+      ],
+      "rotationX": 0.2588,
+      "rotationY": -0.00968,
+      "rotationZ": -4.28415,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            0,
+            5,
+            3
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            0,
+            8,
+            3
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            0,
+            11,
+            3
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            0,
+            14,
+            1
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-orangeRoot",
+      "name": "Sprig-tip-2",
+      "from": [
+        5.86,
+        2.44,
+        7.94
+      ],
+      "to": [
+        10.46,
+        5.94,
+        7.94
+      ],
+      "rotationOrigin": [
+        8.16,
+        2.52,
+        7.94
+      ],
+      "rotationX": 15.91127,
+      "rotationY": 28.06083,
+      "rotationZ": 7.36223,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            4,
+            28,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-orangeRoot",
+      "name": "Sprig-tip-3",
+      "from": [
+        6.21,
+        2.44,
+        7.94
+      ],
+      "to": [
+        10.11,
+        5.64,
+        7.94
+      ],
+      "rotationOrigin": [
+        8.16,
+        2.52,
+        7.94
+      ],
+      "rotationX": 142.06825,
+      "rotationY": 50.53386,
+      "rotationZ": -164.96581,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-orangeRoot",
+      "name": "Sprig-fork-4",
+      "from": [
+        5.7025,
+        1.005,
+        7.9335
+      ],
+      "to": [
+        10.4025,
+        4.305,
+        7.9335
+      ],
+      "rotationOrigin": [
+        8.0525,
+        1.085,
+        7.9335
+      ],
+      "rotationX": 123.23447,
+      "rotationY": -19.59159,
+      "rotationZ": 160.89935,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

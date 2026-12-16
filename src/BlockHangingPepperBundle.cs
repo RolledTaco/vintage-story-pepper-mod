@@ -1,4 +1,5 @@
 using System;
+using Vintagestory.API.Client;
 using Vintagestory.API.Common;
 using Vintagestory.API.MathTools;
 
@@ -36,6 +37,9 @@ namespace PepperMod
             if (world.Side == EnumAppSide.Server && world.BlockAccessor.GetBlock(pos).Id == Id && !CanStayAt(world, pos))
                 world.BlockAccessor.BreakBlock(pos, null);
         }
+
+        public override WorldInteraction[] GetPlacedBlockInteractionHelp(IWorldAccessor world, BlockSelection selection, IPlayer player) =>
+            new[] { new WorldInteraction { ActionLangCode = "peppermod:help-take-bundle", MouseButton = EnumMouseButton.Right } };
 
         public override bool OnBlockInteractStart(IWorldAccessor world, IPlayer byPlayer, BlockSelection blockSel)
         {

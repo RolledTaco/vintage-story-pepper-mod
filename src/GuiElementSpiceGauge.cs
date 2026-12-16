@@ -7,8 +7,8 @@ namespace PepperMod
 {
     public sealed class GuiElementSpiceGauge : GuiElement
     {
-        public const int Width = 200;
-        public const int Height = 154;
+        public const int Width = 140;
+        public const int Height = 108;
         public const int PixelSize = 2;
         private const double CenterX = 100, CenterY = 96;
         private static readonly double[][] Colors = {
@@ -16,6 +16,7 @@ namespace PepperMod
         };
         private LoadedTexture texture;
         private SpiceState state;
+        private float startHeat, targetHeat, elapsed, duration;
         private bool composed;
         public override bool Focusable => false;
 
@@ -26,7 +27,17 @@ namespace PepperMod
 
         public void SetState(SpiceState value)
         {
-            bool changed = state.Heat != value.Heat;
+            if (value.Heat == targetHeat) return;
+            startHeat = state.Heat;
+            targetHeat = value.Heat;
+            elapsed = 0;
+            duration = Math.Min(.42f, .16f + .0035f * (targetHeat - startHeat));
+            if (targetHeat <= startHeat) Display(value);
+        }
+
+        private void Display(SpiceState value)
+        {
+            bool changed = state.Level != value.Level || MathF.Round(state.Heat * 2) != MathF.Round(value.Heat * 2);
             state = value;
             if (composed && changed && state.Level != SpiceLevel.None) Redraw();
         }
@@ -40,15 +51,23 @@ namespace PepperMod
 
         private void Redraw()
         {
-            string level = Lang.Get("peppermod:spice-" + state.Level.ToString().ToLowerInvariant());
+            var labelLevel = state.Level == SpiceLevel.None ? SpiceLevel.Mild : state.Level;
+            string level = Lang.Get("peppermod:spice-" + labelLevel.ToString().ToLowerInvariant());
             using var surface = CreateDial(state, Lang.Get("peppermod:spice-gauge", level), GuiStyle.StandardFontName);
             generateTexture(surface, ref texture, linearMag: false);
         }
 
         public override void RenderInteractiveElements(float deltaTime)
         {
-            if (state.Level != SpiceLevel.None && texture.TextureId != 0)
-                api.Render.Render2DTexture(texture.TextureId, Bounds);
+            if (targetHeat <= 0) return;
+            if (state.Heat < targetHeat && float.IsFinite(deltaTime) && deltaTime > 0 && !api.IsGamePaused)
+            {
+                elapsed += Math.Min(deltaTime, .1f);
+                float t = Math.Min(1, elapsed / duration);
+                float eased = t * t * (3 - 2 * t);
+                Display(new SpiceState(t >= 1 ? targetHeat : startHeat + (targetHeat - startHeat) * eased));
+            }
+            if (texture.TextureId != 0) api.Render.Render2DTexture(texture.TextureId, Bounds);
         }
 
         public override void Dispose()
@@ -80,7 +99,9 @@ namespace PepperMod
             try
             {
                 using var ctx = new Context(surface);
-                ctx.Scale(1d / PixelSize, 1d / PixelSize);
+                // Keep the dial geometry in its original 200-unit grid and
+                // rasterize directly at the new native pixel size.
+                ctx.Scale(Width / (200d * PixelSize), Width / (200d * PixelSize));
                 DrawPixelDial(ctx, value, label, fontName);
                 surface.Flush();
                 return surface;
@@ -169,7 +190,37 @@ namespace PepperMod
             ctx.FontOptions = fontOptions;
             ctx.SelectFontFace(fontName, FontSlant.Normal, FontWeight.Bold);
             double[] color = Colors[Math.Clamp((int)value.Level - 1, 0, 2)];
-            Text(ctx, label.ToUpperInvariant(), CenterX, 142, 18, 122, color[0], color[1], color[2]);
+            string upper = label.ToUpperInvariant();
+            if (upper is "MILD" or "HOT" or "EXTREME")
+                PixelLabel(ctx, upper, color);
+            else
+                Text(ctx, upper, CenterX, 142, 23, 122, color[0], color[1], color[2]);
+            ctx.Restore();
+        }
+
+        // Six-pixel capitals stay legible when font hinting would drop strokes.
+        private static void PixelLabel(Context ctx, string label, double[] color)
+        {
+            ctx.Save();
+            ctx.IdentityMatrix();
+            ctx.SetSourceRGB(color[0], color[1], color[2]);
+            int x = (Width / PixelSize - (label.Length * 6 - 1)) / 2;
+            foreach (char c in label)
+            {
+                ReadOnlySpan<byte> rows = c switch {
+                    'M' => [17, 27, 21, 17, 17, 17], 'I' => [14, 4, 4, 4, 4, 14],
+                    'L' => [16, 16, 16, 16, 16, 31], 'D' => [30, 17, 17, 17, 17, 30],
+                    'H' => [17, 17, 31, 17, 17, 17], 'O' => [14, 17, 17, 17, 17, 14],
+                    'T' => [31, 4, 4, 4, 4, 4], 'E' => [31, 16, 30, 16, 16, 31],
+                    'X' => [17, 10, 4, 4, 10, 17], 'R' => [30, 17, 30, 20, 18, 17],
+                    _ => []
+                };
+                for (int y = 0; y < rows.Length; y++)
+                for (int col = 0; col < 5; col++)
+                    if ((rows[y] & (16 >> col)) != 0) ctx.Rectangle(x + col, 44 + y, 1, 1);
+                x += 6;
+            }
+            ctx.Fill();
             ctx.Restore();
         }
 

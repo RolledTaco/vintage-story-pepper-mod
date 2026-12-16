@@ -1,0 +1,413 @@
+{
+  "code": "crushedpepper",
+  "class": "ItemPepperFood",
+  "variantgroups": [
+    {
+      "code": "type",
+      "states": [
+        "jalapeno",
+        "habanero",
+        "serrano",
+        "cayenne",
+        "poblano",
+        "banana-pepper",
+        "ghost-pepper",
+        "bell-pepper",
+        "bell-pepper-red",
+        "bell-pepper-orange",
+        "bell-pepper-yellow"
+      ]
+    }
+  ],
+  "creativeinventory": {
+    "general": [
+      "crushedpepper-jalapeno",
+      "crushedpepper-serrano",
+      "crushedpepper-habanero",
+      "crushedpepper-cayenne",
+      "crushedpepper-poblano",
+      "crushedpepper-banana-pepper",
+      "crushedpepper-ghost-pepper",
+      "crushedpepper-bell-pepper",
+      "crushedpepper-bell-pepper-red",
+      "crushedpepper-bell-pepper-orange",
+      "crushedpepper-bell-pepper-yellow"
+    ],
+    "items": [
+      "crushedpepper-jalapeno",
+      "crushedpepper-serrano",
+      "crushedpepper-habanero",
+      "crushedpepper-cayenne",
+      "crushedpepper-poblano",
+      "crushedpepper-banana-pepper",
+      "crushedpepper-ghost-pepper",
+      "crushedpepper-bell-pepper",
+      "crushedpepper-bell-pepper-red",
+      "crushedpepper-bell-pepper-orange",
+      "crushedpepper-bell-pepper-yellow"
+    ]
+  },
+  "maxstacksize": 64,
+  "materialDensity": 200,
+  "shapeByType": {
+    "*-habanero": {
+      "base": "item/food/crushedpepper-red"
+    },
+    "*-cayenne": {
+      "base": "item/food/crushedpepper-red"
+    },
+    "*-banana-pepper": {
+      "base": "item/food/crushedpepper-yellow"
+    },
+    "*-ghost-pepper": {
+      "base": "item/food/crushedpepper-red"
+    },
+    "*-bell-pepper-red": {
+      "base": "item/food/crushedpepper-red"
+    },
+    "*-bell-pepper-orange": {
+      "base": "item/food/crushedpepper-orange"
+    },
+    "*-bell-pepper-yellow": {
+      "base": "item/food/crushedpepper-yellow"
+    },
+    "*": {
+      "base": "item/food/crushedpepper-green"
+    }
+  },
+  "texturesByType": {
+    "*-habanero": {
+      "base": {
+        "base": "item/food/pepper/flakes-red"
+      }
+    },
+    "*-cayenne": {
+      "base": {
+        "base": "item/food/pepper/flakes-red"
+      }
+    },
+    "*-banana-pepper": {
+      "base": {
+        "base": "item/food/pepper/flakes-yellow"
+      }
+    },
+    "*-ghost-pepper": {
+      "base": {
+        "base": "item/food/pepper/flakes-red"
+      }
+    },
+    "*-bell-pepper-red": {
+      "base": {
+        "base": "item/food/pepper/flakes-red"
+      }
+    },
+    "*-bell-pepper-orange": {
+      "base": {
+        "base": "item/food/pepper/flakes-orange"
+      }
+    },
+    "*-bell-pepper-yellow": {
+      "base": {
+        "base": "item/food/pepper/flakes-yellow"
+      }
+    },
+    "*": {
+      "base": {
+        "base": "item/food/pepper/flakes-green"
+      }
+    }
+  },
+  "attributesByType": {
+    "*-jalapeno": {
+      "peppermodSpice": 3.125,
+      "peppermodMealSpice": 3.125,
+      "peppermodScoville": 1250,
+      "nutritionPropsWhenInMeal": {
+        "satiety": 5,
+        "foodcategory": "Vegetable"
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-flakes"
+          }
+        ]
+      }
+    },
+    "*-habanero": {
+      "peppermodSpice": 6.25,
+      "peppermodMealSpice": 6.25,
+      "peppermodScoville": 62500,
+      "nutritionPropsWhenInMeal": {
+        "satiety": 4,
+        "foodcategory": "Vegetable"
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-flakes"
+          }
+        ]
+      }
+    },
+    "*-serrano": {
+      "peppermodSpice": 5,
+      "peppermodMealSpice": 5,
+      "peppermodScoville": 3750,
+      "nutritionPropsWhenInMeal": {
+        "satiety": 2.5,
+        "foodcategory": "Vegetable"
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-flakes"
+          }
+        ]
+      }
+    },
+    "*-cayenne": {
+      "peppermodSpice": 4.16666667,
+      "peppermodMealSpice": 4.16666667,
+      "peppermodScoville": 10000,
+      "nutritionPropsWhenInMeal": {
+        "satiety": 1.66666667,
+        "foodcategory": "Vegetable"
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-flakes"
+          }
+        ]
+      }
+    },
+    "*-poblano": {
+      "peppermodSpice": 1.875,
+      "peppermodMealSpice": 1.875,
+      "peppermodScoville": 375,
+      "nutritionPropsWhenInMeal": {
+        "satiety": 12.5,
+        "foodcategory": "Vegetable"
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-flakes"
+          }
+        ]
+      }
+    },
+    "*-banana-pepper": {
+      "peppermodSpice": 1.25,
+      "peppermodMealSpice": 1.25,
+      "peppermodScoville": 125,
+      "nutritionPropsWhenInMeal": {
+        "satiety": 7.5,
+        "foodcategory": "Vegetable"
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-flakes"
+          }
+        ]
+      }
+    },
+    "*-ghost-pepper": {
+      "peppermodSpice": 12.5,
+      "peppermodMealSpice": 12.5,
+      "peppermodScoville": 250000,
+      "nutritionPropsWhenInMeal": {
+        "satiety": 2.5,
+        "foodcategory": "Vegetable"
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-flakes"
+          }
+        ]
+      }
+    },
+    "*-bell-pepper": {
+      "peppermodSpice": 0,
+      "peppermodMealSpice": 0,
+      "peppermodScoville": 0,
+      "nutritionPropsWhenInMeal": {
+        "satiety": 15,
+        "foodcategory": "Vegetable"
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-flakes"
+          }
+        ]
+      }
+    },
+    "*-bell-pepper-red": {
+      "peppermodSpice": 0,
+      "peppermodMealSpice": 0,
+      "peppermodScoville": 0,
+      "nutritionPropsWhenInMeal": {
+        "satiety": 15,
+        "foodcategory": "Vegetable"
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-flakes"
+          }
+        ]
+      }
+    },
+    "*-bell-pepper-orange": {
+      "peppermodSpice": 0,
+      "peppermodMealSpice": 0,
+      "peppermodScoville": 0,
+      "nutritionPropsWhenInMeal": {
+        "satiety": 15,
+        "foodcategory": "Vegetable"
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-flakes"
+          }
+        ]
+      }
+    },
+    "*-bell-pepper-yellow": {
+      "peppermodSpice": 0,
+      "peppermodMealSpice": 0,
+      "peppermodScoville": 0,
+      "nutritionPropsWhenInMeal": {
+        "satiety": 15,
+        "foodcategory": "Vegetable"
+      },
+      "handbook": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-flakes"
+          }
+        ]
+      }
+    }
+  },
+  "transitionableProps": [
+    {
+      "type": "Perish",
+      "freshHours": {
+        "avg": 5760
+      },
+      "transitionHours": {
+        "avg": 168
+      },
+      "transitionedStack": {
+        "type": "item",
+        "code": "game:rot"
+      },
+      "transitionRatio": 0.25
+    }
+  ],
+  "guiTransform": {
+    "rotation": {
+      "x": -30,
+      "y": 25,
+      "z": -10
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 1.8
+  },
+  "fpHandTransform": {
+    "translation": {
+      "x": 0.05,
+      "y": -0.1,
+      "z": -0.2
+    },
+    "rotation": {
+      "x": 65,
+      "y": 0,
+      "z": 0
+    },
+    "scale": 1
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.45,
+      "y": -0.6,
+      "z": -0.7
+    },
+    "rotation": {
+      "x": 15,
+      "y": 0,
+      "z": 0
+    },
+    "scale": 0.65
+  },
+  "groundTransform": {
+    "scale": 1.2
+  },
+  "nutritionPropsByType": {
+    "*-jalapeno": {
+      "satiety": 5,
+      "foodcategory": "Vegetable"
+    },
+    "*-habanero": {
+      "satiety": 4,
+      "foodcategory": "Vegetable"
+    },
+    "*-serrano": {
+      "satiety": 2.5,
+      "foodcategory": "Vegetable"
+    },
+    "*-cayenne": {
+      "satiety": 1.66666667,
+      "foodcategory": "Vegetable"
+    },
+    "*-poblano": {
+      "satiety": 12.5,
+      "foodcategory": "Vegetable"
+    },
+    "*-banana-pepper": {
+      "satiety": 7.5,
+      "foodcategory": "Vegetable"
+    },
+    "*-ghost-pepper": {
+      "satiety": 2.5,
+      "foodcategory": "Vegetable"
+    },
+    "*-bell-pepper": {
+      "satiety": 15,
+      "foodcategory": "Vegetable"
+    },
+    "*-bell-pepper-red": {
+      "satiety": 15,
+      "foodcategory": "Vegetable"
+    },
+    "*-bell-pepper-orange": {
+      "satiety": 15,
+      "foodcategory": "Vegetable"
+    },
+    "*-bell-pepper-yellow": {
+      "satiety": 15,
+      "foodcategory": "Vegetable"
+    }
+  }
+}

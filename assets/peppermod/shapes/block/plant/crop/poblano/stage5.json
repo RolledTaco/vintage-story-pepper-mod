@@ -1,491 +1,2425 @@
-﻿{
-    "editor":  {
-                   "allAngles":  true,
-                   "backdrops":  [
-
-                                 ],
-                   "attachments":  [
-
-                                   ]
-               },
-    "textures":  {
-                     "stem":  "block/plant/poblano/stem",
-                     "leaf":  "block/plant/poblano/leaf",
-                     "flower":  "block/plant/poblano/flower",
-                     "pepper":  "block/plant/poblano/pepper"
-                 },
-    "elements":  [
-                     {
-                         "name":  "PoblanoRoot",
-                         "from":  [
-                                      0,
-                                      0,
-                                      0
-                                  ],
-                         "to":  [
-                                    0,
-                                    0,
-                                    0
-                                ],
-                         "faces":  {
-
-                                   },
-                         "rotationOrigin":  [
-                                                0,
-                                                0,
-                                                0
-                                            ],
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "children":  [
-
-                                      ],
-                         "renderInEditor":  true,
-                         "uv":  [
-                                    0,
-                                    0
-                                ]
-                     },
-                     {
-                         "name":  "Placeholder-Stem",
-                         "from":  [
-                                      7.75,
-                                      0,
-                                      7.75
-                                  ],
-                         "to":  [
-                                    8.25,
-                                    7.5,
-                                    8.25
-                                ],
-                         "shade":  true,
-                         "faces":  {
-                                       "north":  {
-                                                     "texture":  "#stem",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                4,
-                                                                4
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  false,
-                                                     "snapUV":  false,
-                                                     "windMode":  [
-                                                                      0,
-                                                                      0,
-                                                                      0,
-                                                                      0
-                                                                  ]
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#stem",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               4,
-                                                               4
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  false,
-                                                    "snapUV":  false,
-                                                    "windMode":  [
-                                                                     0,
-                                                                     0,
-                                                                     0,
-                                                                     0
-                                                                 ]
-                                                },
-                                       "south":  {
-                                                     "texture":  "#stem",
-                                                     "uv":  [
-                                                                0,
-                                                                0,
-                                                                4,
-                                                                4
-                                                            ],
-                                                     "enabled":  true,
-                                                     "autoUv":  false,
-                                                     "snapUV":  false,
-                                                     "windMode":  [
-                                                                      0,
-                                                                      0,
-                                                                      0,
-                                                                      0
-                                                                  ]
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#stem",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               4,
-                                                               4
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  false,
-                                                    "snapUV":  false,
-                                                    "windMode":  [
-                                                                     0,
-                                                                     0,
-                                                                     0,
-                                                                     0
-                                                                 ]
-                                                },
-                                       "up":  {
-                                                  "texture":  "#stem",
-                                                  "uv":  [
-                                                             0,
-                                                             0,
-                                                             4,
-                                                             4
-                                                         ],
-                                                  "enabled":  true,
-                                                  "autoUv":  false,
-                                                  "snapUV":  false,
-                                                  "windMode":  [
-                                                                   0,
-                                                                   0,
-                                                                   0,
-                                                                   0
-                                                               ]
-                                              },
-                                       "down":  {
-                                                    "texture":  "#stem",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               4,
-                                                               4
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  false,
-                                                    "snapUV":  false,
-                                                    "windMode":  [
-                                                                     0,
-                                                                     0,
-                                                                     0,
-                                                                     0
-                                                                 ]
-                                                }
-                                   },
-                         "rotationOrigin":  [
-                                                8,
-                                                0,
-                                                8
-                                            ],
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "stepParentName":  "PoblanoRoot",
-                         "renderInEditor":  true,
-                         "uv":  [
-                                    0,
-                                    0
-                                ]
-                     },
-                     {
-                         "name":  "Placeholder-Leaf-Left",
-                         "from":  [
-                                      8,
-                                      3.375,
-                                      8
-                                  ],
-                         "to":  [
-                                    10.95,
-                                    3.405,
-                                    10.95
-                                ],
-                         "shade":  true,
-                         "faces":  {
-                                       "up":  {
-                                                  "texture":  "#leaf",
-                                                  "uv":  [
-                                                             1,
-                                                             1,
-                                                             7,
-                                                             10
-                                                         ],
-                                                  "enabled":  true,
-                                                  "autoUv":  false,
-                                                  "snapUV":  false,
-                                                  "windMode":  [
-                                                                   0,
-                                                                   7,
-                                                                   7,
-                                                                   0
-                                                               ]
-                                              },
-                                       "down":  {
-                                                    "texture":  "#leaf",
-                                                    "uv":  [
-                                                               1,
-                                                               1,
-                                                               7,
-                                                               10
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  false,
-                                                    "snapUV":  false,
-                                                    "windMode":  [
-                                                                     7,
-                                                                     7,
-                                                                     0,
-                                                                     0
-                                                                 ]
-                                                }
-                                   },
-                         "rotationOrigin":  [
-                                                8,
-                                                3.375,
-                                                8
-                                            ],
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "stepParentName":  "PoblanoRoot",
-                         "renderInEditor":  true,
-                         "uv":  [
-                                    0,
-                                    0
-                                ],
-                         "rotationX":  15,
-                         "rotationY":  -35,
-                         "rotationZ":  0
-                     },
-                     {
-                         "name":  "Placeholder-Leaf-Right",
-                         "from":  [
-                                      5.05,
-                                      3.475,
-                                      5.05
-                                  ],
-                         "to":  [
-                                    8,
-                                    3.505,
-                                    8
-                                ],
-                         "shade":  true,
-                         "faces":  {
-                                       "up":  {
-                                                  "texture":  "#leaf",
-                                                  "uv":  [
-                                                             8,
-                                                             1,
-                                                             14,
-                                                             10
-                                                         ],
-                                                  "enabled":  true,
-                                                  "autoUv":  false,
-                                                  "snapUV":  false,
-                                                  "windMode":  [
-                                                                   7,
-                                                                   7,
-                                                                   0,
-                                                                   0
-                                                               ]
-                                              },
-                                       "down":  {
-                                                    "texture":  "#leaf",
-                                                    "uv":  [
-                                                               8,
-                                                               1,
-                                                               14,
-                                                               10
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  false,
-                                                    "snapUV":  false,
-                                                    "windMode":  [
-                                                                     7,
-                                                                     0,
-                                                                     0,
-                                                                     7
-                                                                 ]
-                                                }
-                                   },
-                         "rotationOrigin":  [
-                                                8,
-                                                3.375,
-                                                8
-                                            ],
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "stepParentName":  "PoblanoRoot",
-                         "renderInEditor":  true,
-                         "uv":  [
-                                    0,
-                                    0
-                                ],
-                         "rotationX":  -15,
-                         "rotationY":  35,
-                         "rotationZ":  0
-                     },
-                     {
-                         "name":  "Placeholder-Leaf-Back",
-                         "from":  [
-                                      7,
-                                      3.975,
-                                      8
-                                  ],
-                         "to":  [
-                                    9,
-                                    4.005,
-                                    10.95
-                                ],
-                         "shade":  true,
-                         "faces":  {
-                                       "up":  {
-                                                  "texture":  "#leaf",
-                                                  "uv":  [
-                                                             2,
-                                                             7,
-                                                             8,
-                                                             15
-                                                         ],
-                                                  "enabled":  true,
-                                                  "autoUv":  false,
-                                                  "snapUV":  false,
-                                                  "windMode":  [
-                                                                   0,
-                                                                   0,
-                                                                   7,
-                                                                   7
-                                                               ]
-                                              },
-                                       "down":  {
-                                                    "texture":  "#leaf",
-                                                    "uv":  [
-                                                               2,
-                                                               7,
-                                                               8,
-                                                               15
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  false,
-                                                    "snapUV":  false,
-                                                    "windMode":  [
-                                                                     7,
-                                                                     7,
-                                                                     0,
-                                                                     0
-                                                                 ]
-                                                }
-                                   },
-                         "rotationOrigin":  [
-                                                8,
-                                                3.975,
-                                                8
-                                            ],
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "stepParentName":  "PoblanoRoot",
-                         "renderInEditor":  true,
-                         "uv":  [
-                                    0,
-                                    0
-                                ],
-                         "rotationX":  12,
-                         "rotationY":  180,
-                         "rotationZ":  0
-                     },
-                     {
-                         "name":  "Placeholder-Flower",
-                         "from":  [
-                                      7.35,
-                                      7,
-                                      8.2
-                                  ],
-                         "to":  [
-                                    8.65,
-                                    7.03,
-                                    9.5
-                                ],
-                         "shade":  true,
-                         "faces":  {
-                                       "up":  {
-                                                  "texture":  "#flower",
-                                                  "uv":  [
-                                                             0,
-                                                             0,
-                                                             16,
-                                                             16
-                                                         ],
-                                                  "enabled":  true,
-                                                  "autoUv":  false,
-                                                  "snapUV":  false,
-                                                  "windMode":  [
-                                                                   0,
-                                                                   0,
-                                                                   7,
-                                                                   7
-                                                               ]
-                                              },
-                                       "down":  {
-                                                    "texture":  "#flower",
-                                                    "uv":  [
-                                                               0,
-                                                               0,
-                                                               16,
-                                                               16
-                                                           ],
-                                                    "enabled":  true,
-                                                    "autoUv":  false,
-                                                    "snapUV":  false,
-                                                    "windMode":  [
-                                                                     7,
-                                                                     7,
-                                                                     0,
-                                                                     0
-                                                                 ]
-                                                }
-                                   },
-                         "rotationOrigin":  [
-                                                8,
-                                                7,
-                                                8.2
-                                            ],
-                         "scaleX":  1,
-                         "scaleY":  1,
-                         "scaleZ":  1,
-                         "renderPass":  -1,
-                         "stepParentName":  "PoblanoRoot",
-                         "renderInEditor":  true,
-                         "uv":  [
-                                    0,
-                                    0
-                                ],
-                         "rotationX":  25,
-                         "rotationY":  0,
-                         "rotationZ":  0
-                     }
-                 ],
-    "textureWidth":  16,
-    "textureHeight":  16,
-    "textureSizes":  {
-                         "stem":  [
-                                      16,
-                                      16
-                                  ],
-                         "leaf":  [
-                                      16,
-                                      16
-                                  ],
-                         "flower":  [
-                                        16,
-                                        16
-                                    ],
-                         "pepper":  [
-                                        16,
-                                        16
-                                    ]
-                     }
+{
+  "editor": {
+    "allAngles": true,
+    "backdrops": [],
+    "attachments": []
+  },
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "stem": "block/plant/pepper-common/stem",
+    "leaf": "block/plant/pepper-common/flowers",
+    "pepper": "item/food/pepper/poblano",
+    "peppergreen": "block/plant/pepper-common/immature"
+  },
+  "textureSizes": {
+    "stem": [
+      16,
+      16
+    ],
+    "leaf": [
+      64,
+      64
+    ],
+    "pepper": [
+      16,
+      16
+    ],
+    "peppergreen": [
+      16,
+      16
+    ]
+  },
+  "elements": [
+    {
+      "name": "PoblanoRoot",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrigin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Fork-fork",
+      "from": [
+        7.665,
+        -0.00209,
+        7.665
+      ],
+      "to": [
+        8.455,
+        3.44209,
+        8.455
+      ],
+      "rotationOrigin": [
+        8.06,
+        1.72,
+        8.06
+      ],
+      "rotationX": 1.99667,
+      "rotationY": -0.0348,
+      "rotationZ": -1.99667,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            2,
+            7
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            0,
+            5,
+            7
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            0,
+            8,
+            7
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            0,
+            11,
+            7
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            0,
+            14,
+            2
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Fork-west",
+      "from": [
+        6.37863,
+        2.8526,
+        8.17837
+      ],
+      "to": [
+        6.93863,
+        8.1565,
+        8.73837
+      ],
+      "rotationOrigin": [
+        6.65863,
+        5.50455,
+        8.45837
+      ],
+      "rotationX": 7.62621,
+      "rotationY": 2.40556,
+      "rotationZ": 34.97034,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            0,
+            2,
+            10
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            0,
+            5,
+            10
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            0,
+            8,
+            10
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            0,
+            11,
+            10
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            0,
+            14,
+            1
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Fork-east",
+      "from": [
+        9.50248,
+        2.71553,
+        7.67305
+      ],
+      "to": [
+        10.08248,
+        8.05875,
+        8.25305
+      ],
+      "rotationOrigin": [
+        9.79248,
+        5.38714,
+        7.96305
+      ],
+      "rotationX": -3.4999,
+      "rotationY": 1.29436,
+      "rotationZ": -40.58151,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            2,
+            0,
+            3,
+            10
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            5,
+            0,
+            6,
+            10
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            8,
+            0,
+            9,
+            10
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            11,
+            0,
+            12,
+            10
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            14,
+            0,
+            15,
+            1
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Fork-high",
+      "from": [
+        8.206,
+        3.27413,
+        7.19272
+      ],
+      "to": [
+        8.726,
+        12.11739,
+        7.71272
+      ],
+      "rotationOrigin": [
+        8.466,
+        7.69576,
+        7.45272
+      ],
+      "rotationX": -8.88244,
+      "rotationY": 0.35686,
+      "rotationZ": -4.5922,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            0,
+            4,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            0,
+            7,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            0,
+            10,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            0,
+            13,
+            16
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            0,
+            4,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Fork-front",
+      "from": [
+        8.25729,
+        2.77478,
+        9.40935
+      ],
+      "to": [
+        8.75729,
+        7.99773,
+        9.90935
+      ],
+      "rotationOrigin": [
+        8.50729,
+        5.38625,
+        9.65935
+      ],
+      "rotationX": 37.86472,
+      "rotationY": -3.05253,
+      "rotationZ": -8.88358,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            0,
+            5,
+            10
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            0,
+            8,
+            10
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            0,
+            11,
+            10
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            0,
+            14,
+            10
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            0,
+            5,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Fork-a",
+      "from": [
+        4.31099,
+        6.79993,
+        10.05451
+      ],
+      "to": [
+        4.68099,
+        11.02732,
+        10.42451
+      ],
+      "rotationOrigin": [
+        4.49599,
+        8.91362,
+        10.23951
+      ],
+      "rotationX": 45.79914,
+      "rotationY": 8.01873,
+      "rotationZ": 18.84276,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            5,
+            0,
+            6,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            8,
+            0,
+            9,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            11,
+            0,
+            12,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            14,
+            0,
+            15,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Fork-b",
+      "from": [
+        3.95356,
+        6.93348,
+        7.23084
+      ],
+      "to": [
+        4.32356,
+        12.52937,
+        7.60084
+      ],
+      "rotationOrigin": [
+        4.13856,
+        9.73143,
+        7.41584
+      ],
+      "rotationX": -31.31923,
+      "rotationY": -6.21598,
+      "rotationZ": 21.92433,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            0,
+            7,
+            11
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            0,
+            10,
+            11
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            0,
+            13,
+            11
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            1,
+            11
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            0,
+            4,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Fork-c",
+      "from": [
+        12.2447,
+        6.70575,
+        8.82783
+      ],
+      "to": [
+        12.6647,
+        11.46079,
+        9.24783
+      ],
+      "rotationOrigin": [
+        12.4547,
+        9.08327,
+        9.03783
+      ],
+      "rotationX": 33.22638,
+      "rotationY": -7.30828,
+      "rotationZ": -24.16319,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            0,
+            8,
+            9
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            0,
+            11,
+            9
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            0,
+            14,
+            9
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            0,
+            2,
+            9
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            0,
+            5,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Fork-d",
+      "from": [
+        11.83936,
+        6.53618,
+        5.88494
+      ],
+      "to": [
+        12.25936,
+        11.61554,
+        6.30494
+      ],
+      "rotationOrigin": [
+        12.04936,
+        9.07586,
+        6.09494
+      ],
+      "rotationX": -44.55815,
+      "rotationY": 5.07214,
+      "rotationZ": -12.34019,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            8,
+            0,
+            9,
+            10
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            11,
+            0,
+            12,
+            10
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            14,
+            0,
+            15,
+            10
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            2,
+            0,
+            3,
+            10
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            5,
+            0,
+            6,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Fork-e",
+      "from": [
+        7.68114,
+        10.60808,
+        5.10533
+      ],
+      "to": [
+        8.02114,
+        14.51433,
+        5.44533
+      ],
+      "rotationOrigin": [
+        7.85114,
+        12.56121,
+        5.27533
+      ],
+      "rotationX": -58.71532,
+      "rotationY": -19.30017,
+      "rotationZ": 33.63894,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            1,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            0,
+            4,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            0,
+            7,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            0,
+            10,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            0,
+            13,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Fork-f",
+      "from": [
+        8.82204,
+        6.94506,
+        12.17061
+      ],
+      "to": [
+        9.22204,
+        10.92426,
+        12.57061
+      ],
+      "rotationOrigin": [
+        9.02204,
+        8.93466,
+        12.37061
+      ],
+      "rotationX": 36.00524,
+      "rotationY": -1.1051,
+      "rotationZ": -3.39973,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            0,
+            2,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            0,
+            5,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            0,
+            8,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            0,
+            11,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            0,
+            14,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-fork-11",
+      "from": [
+        3.5835,
+        3.36,
+        8.12
+      ],
+      "to": [
+        12.6565,
+        10.06,
+        8.12
+      ],
+      "rotationOrigin": [
+        8.12,
+        3.44,
+        8.12
+      ],
+      "rotationX": 47.70531,
+      "rotationY": 25.22983,
+      "rotationZ": 12.89549,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-fork-12",
+      "from": [
+        3.5835,
+        3.36,
+        8.12
+      ],
+      "to": [
+        12.6565,
+        9.96,
+        8.12
+      ],
+      "rotationOrigin": [
+        8.12,
+        3.44,
+        8.12
+      ],
+      "rotationX": 126.97333,
+      "rotationY": 19.14922,
+      "rotationZ": -148.45571,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-fork-13",
+      "from": [
+        3.95275,
+        3.36,
+        8.12
+      ],
+      "to": [
+        12.28725,
+        9.36,
+        8.12
+      ],
+      "rotationOrigin": [
+        8.12,
+        3.44,
+        8.12
+      ],
+      "rotationX": 90,
+      "rotationY": -40,
+      "rotationZ": 88,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            4,
+            28,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-fork-14",
+      "from": [
+        3.53075,
+        3.36,
+        8.12
+      ],
+      "to": [
+        12.70925,
+        10.06,
+        8.12
+      ],
+      "rotationOrigin": [
+        8.12,
+        3.44,
+        8.12
+      ],
+      "rotationX": 28.80463,
+      "rotationY": 28.70303,
+      "rotationZ": -56.79303,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-west-15",
+      "from": [
+        1.2365,
+        7.57,
+        8.81
+      ],
+      "to": [
+        9.0435,
+        13.17,
+        8.81
+      ],
+      "rotationOrigin": [
+        5.14,
+        7.65,
+        8.81
+      ],
+      "rotationX": 86.40603,
+      "rotationY": -41.87445,
+      "rotationZ": 122.62453,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-east-16",
+      "from": [
+        7.943,
+        7.33,
+        7.8
+      ],
+      "to": [
+        15.117,
+        12.53,
+        7.8
+      ],
+      "rotationOrigin": [
+        11.53,
+        7.41,
+        7.8
+      ],
+      "rotationX": 84.41701,
+      "rotationY": 31.56026,
+      "rotationZ": -58.42111,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-west-17",
+      "from": [
+        1.2365,
+        7.57,
+        8.81
+      ],
+      "to": [
+        9.0435,
+        13.77,
+        8.81
+      ],
+      "rotationOrigin": [
+        5.14,
+        7.65,
+        8.81
+      ],
+      "rotationX": 25.98291,
+      "rotationY": -21.81262,
+      "rotationZ": 22.2645,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-west-18",
+      "from": [
+        1.0255,
+        7.57,
+        8.81
+      ],
+      "to": [
+        9.2545,
+        14.17,
+        8.81
+      ],
+      "rotationOrigin": [
+        5.14,
+        7.65,
+        8.81
+      ],
+      "rotationX": 106.11925,
+      "rotationY": -57.58045,
+      "rotationZ": 101.89901,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-west-19",
+      "from": [
+        0.65625,
+        7.57,
+        8.81
+      ],
+      "to": [
+        9.62375,
+        15.27,
+        8.81
+      ],
+      "rotationOrigin": [
+        5.14,
+        7.65,
+        8.81
+      ],
+      "rotationX": -28.91785,
+      "rotationY": 39.22282,
+      "rotationZ": 20.25565,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-east-20",
+      "from": [
+        7.57375,
+        7.33,
+        7.8
+      ],
+      "to": [
+        15.48625,
+        13.43,
+        7.8
+      ],
+      "rotationOrigin": [
+        11.53,
+        7.41,
+        7.8
+      ],
+      "rotationX": 43.92997,
+      "rotationY": 69.59206,
+      "rotationZ": -61.07777,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-east-21",
+      "from": [
+        7.57375,
+        7.33,
+        7.8
+      ],
+      "to": [
+        15.48625,
+        13.53,
+        7.8
+      ],
+      "rotationOrigin": [
+        11.53,
+        7.41,
+        7.8
+      ],
+      "rotationX": 149.75678,
+      "rotationY": 6.92254,
+      "rotationZ": -166.98041,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-east-22",
+      "from": [
+        7.6265,
+        7.33,
+        7.8
+      ],
+      "to": [
+        15.4335,
+        14.83,
+        7.8
+      ],
+      "rotationOrigin": [
+        11.53,
+        7.41,
+        7.8
+      ],
+      "rotationX": 12.06417,
+      "rotationY": 5.86842,
+      "rotationZ": 19.74815,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-high-23",
+      "from": [
+        4.6,
+        11.97,
+        6.77
+      ],
+      "to": [
+        13.04,
+        19.67,
+        6.77
+      ],
+      "rotationOrigin": [
+        8.82,
+        12.05,
+        6.77
+      ],
+      "rotationX": 3.4291,
+      "rotationY": -28.95648,
+      "rotationZ": 12.6617,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-high-24",
+      "from": [
+        4.23075,
+        11.97,
+        6.77
+      ],
+      "to": [
+        13.40925,
+        18.67,
+        6.77
+      ],
+      "rotationOrigin": [
+        8.82,
+        12.05,
+        6.77
+      ],
+      "rotationX": 45.56434,
+      "rotationY": 30.43254,
+      "rotationZ": -21.32094,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-high-25",
+      "from": [
+        4.33625,
+        11.97,
+        6.77
+      ],
+      "to": [
+        13.30375,
+        18.67,
+        6.77
+      ],
+      "rotationOrigin": [
+        8.82,
+        12.05,
+        6.77
+      ],
+      "rotationX": 148.94452,
+      "rotationY": 19.98299,
+      "rotationZ": -163.37147,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-front-26",
+      "from": [
+        4.95375,
+        7.33,
+        11.26
+      ],
+      "to": [
+        12.86625,
+        14.43,
+        11.26
+      ],
+      "rotationOrigin": [
+        8.91,
+        7.41,
+        11.26
+      ],
+      "rotationX": -20.80874,
+      "rotationY": 47.07884,
+      "rotationZ": 17.55185,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-front-27",
+      "from": [
+        4.74275,
+        7.33,
+        11.26
+      ],
+      "to": [
+        13.07725,
+        13.73,
+        11.26
+      ],
+      "rotationOrigin": [
+        8.91,
+        7.41,
+        11.26
+      ],
+      "rotationX": 15.15549,
+      "rotationY": -22.27948,
+      "rotationZ": -8.13686,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            4,
+            28,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-a-28",
+      "from": [
+        -0.5055,
+        10.16,
+        11.74
+      ],
+      "to": [
+        8.1455,
+        15.26,
+        11.74
+      ],
+      "rotationOrigin": [
+        3.82,
+        10.24,
+        11.74
+      ],
+      "rotationX": 37.9591,
+      "rotationY": 11.92916,
+      "rotationZ": 1.83958,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-a-29",
+      "from": [
+        0.655,
+        10.16,
+        11.74
+      ],
+      "to": [
+        6.985,
+        15.36,
+        11.74
+      ],
+      "rotationOrigin": [
+        3.82,
+        10.24,
+        11.74
+      ],
+      "rotationX": 56.38901,
+      "rotationY": -65.75247,
+      "rotationZ": 41.90846,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-b-30",
+      "from": [
+        -0.909,
+        11.81,
+        5.97
+      ],
+      "to": [
+        7.109,
+        18.61,
+        5.97
+      ],
+      "rotationOrigin": [
+        3.1,
+        11.89,
+        5.97
+      ],
+      "rotationX": 144.0811,
+      "rotationY": -52.34664,
+      "rotationZ": 143.16536,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-b-31",
+      "from": [
+        -0.64525,
+        11.81,
+        5.97
+      ],
+      "to": [
+        6.84525,
+        18.31,
+        5.97
+      ],
+      "rotationOrigin": [
+        3.1,
+        11.89,
+        5.97
+      ],
+      "rotationX": 29.46659,
+      "rotationY": -34.22434,
+      "rotationZ": 19.62909,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-c-32",
+      "from": [
+        9.78025,
+        10.75,
+        10.33
+      ],
+      "to": [
+        17.05975,
+        16.85,
+        10.33
+      ],
+      "rotationOrigin": [
+        13.42,
+        10.83,
+        10.33
+      ],
+      "rotationX": 33.16981,
+      "rotationY": 27.61175,
+      "rotationZ": -30.8538,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-c-33",
+      "from": [
+        9.411,
+        10.75,
+        10.33
+      ],
+      "to": [
+        17.429,
+        16.15,
+        10.33
+      ],
+      "rotationOrigin": [
+        13.42,
+        10.83,
+        10.33
+      ],
+      "rotationX": 144.04114,
+      "rotationY": 43.96924,
+      "rotationZ": -140.26758,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-d-34",
+      "from": [
+        9.214,
+        10.73,
+        4.32
+      ],
+      "to": [
+        15.966,
+        15.93,
+        4.32
+      ],
+      "rotationOrigin": [
+        12.59,
+        10.81,
+        4.32
+      ],
+      "rotationX": 155.73517,
+      "rotationY": -8.21627,
+      "rotationZ": -169.68594,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-d-35",
+      "from": [
+        8.0535,
+        10.73,
+        4.32
+      ],
+      "to": [
+        17.1265,
+        16.23,
+        4.32
+      ],
+      "rotationOrigin": [
+        12.59,
+        10.81,
+        4.32
+      ],
+      "rotationX": 97.94029,
+      "rotationY": 57.65276,
+      "rotationZ": -111.37486,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-e-36",
+      "from": [
+        3.29575,
+        13.02,
+        3.7
+      ],
+      "to": [
+        10.36425,
+        18.52,
+        3.7
+      ],
+      "rotationOrigin": [
+        6.83,
+        13.1,
+        3.7
+      ],
+      "rotationX": 156.45453,
+      "rotationY": 20.32404,
+      "rotationZ": 172.60645,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-e-37",
+      "from": [
+        2.61,
+        13.02,
+        3.7
+      ],
+      "to": [
+        11.05,
+        18.22,
+        3.7
+      ],
+      "rotationOrigin": [
+        6.83,
+        13.1,
+        3.7
+      ],
+      "rotationX": 143.70396,
+      "rotationY": -35.01579,
+      "rotationZ": 149.14757,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-f-38",
+      "from": [
+        5.0255,
+        10.46,
+        13.54
+      ],
+      "to": [
+        13.2545,
+        16.56,
+        13.54
+      ],
+      "rotationOrigin": [
+        9.14,
+        10.54,
+        13.54
+      ],
+      "rotationX": 23.12674,
+      "rotationY": 24.15803,
+      "rotationZ": 13.08556,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "PoblanoRoot",
+      "name": "Sprig-f-39",
+      "from": [
+        5.60575,
+        10.46,
+        13.54
+      ],
+      "to": [
+        12.67425,
+        15.96,
+        13.54
+      ],
+      "rotationOrigin": [
+        9.14,
+        10.54,
+        13.54
+      ],
+      "rotationX": 15.05129,
+      "rotationY": -21.31402,
+      "rotationZ": 5.58252,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    }
+  ]
 }

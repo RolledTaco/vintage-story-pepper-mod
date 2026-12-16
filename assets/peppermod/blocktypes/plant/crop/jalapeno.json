@@ -1,248 +1,1208 @@
-﻿{
-    "code":  "crop",
-    "class":  "BlockPerennialPepperPlant",
-    "variantgroups":  [
-                          {
-                              "code":  "type",
-                              "states":  [
-                                             "jalapeno",
-                                             "habanero",
-                                             "serrano",
-                                             "cayenne",
-                                             "poblano",
-                                             "bell-pepper",
-                                             "banana-pepper",
-                                             "ghost-pepper"
-                                         ]
-                          },
-                          {
-                              "code":  "stage",
-                              "states":  [
-                                             "1",
-                                             "2",
-                                             "3",
-                                             "4",
-                                             "5",
-                                             "6",
-                                             "7",
-                                             "8",
-                                             "9",
-                                             "10",
-                                             "11"
-                                         ]
-                          }
-                      ],
-    "creativeinventory":  {
-                              "general":  [
-                                              "*-8"
-                                          ],
-                              "flora":  [
-                                            "*-8"
-                                        ]
-                          },
-    "renderpass":  "OpaqueNoCull",
-    "shape":  {
-                  "base":  "block/plant/crop/{type}/stage{stage}",
-                  "alternates":  [
-                                     {
-                                         "base":  "block/plant/crop/{type}/stage{stage}",
-                                         "rotateY":  90
-                                     },
-                                     {
-                                         "base":  "block/plant/crop/{type}/stage{stage}",
-                                         "rotateY":  180
-                                     },
-                                     {
-                                         "base":  "block/plant/crop/{type}/stage{stage}",
-                                         "rotateY":  270
-                                     }
-                                 ]
-              },
-    "textures":  {
-                     "stem":  {
-                                  "base":  "block/plant/{type}/stem"
-                              },
-                     "leaf":  {
-                                  "base":  "block/plant/{type}/leaf"
-                              },
-                     "flower":  {
-                                    "base":  "block/plant/{type}/flower"
-                                },
-                     "pepper":  {
-                                    "base":  "block/plant/{type}/pepper"
-                                },
-                     "peppergreen": {
-                                    "base": "block/plant/jalapeno/pepper"
-                                }
-                 },
-    "texturesByType": {
-        "crop-habanero-*": {
-            "stem": { "base": "block/plant/habanero/stem" },
-            "leaf": { "base": "block/plant/habanero/leaf" },
-            "flower": { "base": "block/plant/habanero/flower" },
-            "pepper": { "base": "block/plant/habanero/pepper" },
-            "peppergreen": { "base": "block/plant/habanero/pepper" }
-        },
-        "*": {
-            "stem": { "base": "block/plant/{type}/stem" },
-            "leaf": { "base": "block/plant/{type}/leaf" },
-            "flower": { "base": "block/plant/{type}/flower" },
-            "pepper": { "base": "block/plant/{type}/pepper" },
-            "peppergreen": { "base": "block/plant/jalapeno/pepper" }
-        }
+{
+  "code": "crop",
+  "class": "BlockPerennialPepperPlant",
+  "variantgroups": [
+    {
+      "code": "type",
+      "states": [
+        "jalapeno",
+        "habanero",
+        "serrano",
+        "cayenne",
+        "poblano",
+        "banana-pepper",
+        "ghost-pepper",
+        "bell-pepper",
+        "bell-pepper-red",
+        "bell-pepper-orange",
+        "bell-pepper-yellow"
+      ]
     },
-    "blockmaterial":  "Plant",
-    "faceCullMode":  "NeverCull",
-    "attributes":  {
-                       "foodTagsByType":  {
-                                              "*-1":  [
-                                                          "nibbleCrop"
-                                                      ],
-                                              "*-2":  [
-                                                          "nibbleCrop"
-                                                      ],
-                                              "*-3":  [
-                                                          "nibbleCrop"
-                                                      ]
-                                          },
-                       "butterflyFeedByType":  {
-                                                   "*-5":  true,
-                                                   "*-6":  true,
-                                                   "*-7":  true,
-                                                   "*-8":  true,
-                                                   "*":  false
-                                               },
-                       "beeFeedByType":  {
-                                             "*-5":  true,
-                                             "*-6":  true,
-                                             "*-7":  true,
-                                             "*-8":  true,
-                                             "*":  false
-                                         },
-                       "handbook":  {
-                                        "include":  true
-                                    },
-                       "perennialPepperPlant":  {
-                                                    "growTemperature":  8,
-                                                    "heatStopTemperature":  38,
-                                                    "initialHoursPerStage":  31,
-                                                    "fruitingHoursPerStage":  24,
-                                                    "matureLeafyStage":  6,
-                                                    "floweringStage":  5,
-                                                    "postHarvestStage":  10,
-                                                    "harvestStage":  8,
-                                                    "dormantStage":  9,
-                                                    "harvestPepperMin":  6,
-                                                    "harvestPepperMax":  8,
-                                                    "seedChanceOnHarvest":  0.15,
-                                                    "matureRegrowthStage":  11,
-                                                    "harvestDropStackSize":  4,
-                                                    "harvestHoldSeconds":  1.5
-                                                }
-                   },
-    "sideopaque":  {
-                       "all":  false
-                   },
-    "sidesolid":  {
-                      "all":  false
-                  },
-    "replaceable":  3000,
-    "lightAbsorption":  0,
-    "resistance":  0.5,
-    "sounds":  {
-                   "place":  "block/plant",
-                   "break":  "block/plant",
-                   "hit":  "block/plant"
-               },
-    "rainPermeable":  false,
-    "dropsByType":  {
-                        "*jalapeno-*":  [
-                                            {
-                                                "type":  "item",
-                                                "code":  "seeds-jalapeno",
-                                                "quantity":  {
-                                                                 "avg":  1
-                                                             }
-                                            }
-                                        ],
-                        "*habanero-*":  [
-                                            {
-                                                "type":  "item",
-                                                "code":  "seeds-habanero",
-                                                "quantity":  {
-                                                                 "avg":  1
-                                                             }
-                                            }
-                                        ],
-                        "*serrano-*":  [
-                                           {
-                                               "type":  "item",
-                                               "code":  "seeds-serrano",
-                                               "quantity":  {
-                                                                "avg":  1
-                                                            }
-                                           }
-                                       ],
-                        "*cayenne-*":  [
-                                           {
-                                               "type":  "item",
-                                               "code":  "seeds-cayenne",
-                                               "quantity":  {
-                                                                "avg":  1
-                                                            }
-                                           }
-                                       ],
-                        "*poblano-*":  [
-                                           {
-                                               "type":  "item",
-                                               "code":  "seeds-poblano",
-                                               "quantity":  {
-                                                                "avg":  1
-                                                            }
-                                           }
-                                       ],
-                        "*bell-pepper-*":  [
-                                               {
-                                                   "type":  "item",
-                                                   "code":  "seeds-bell-pepper",
-                                                   "quantity":  {
-                                                                    "avg":  1
-                                                                }
-                                               }
-                                           ],
-                        "*banana-pepper-*":  [
-                                                 {
-                                                     "type":  "item",
-                                                     "code":  "seeds-banana-pepper",
-                                                     "quantity":  {
-                                                                      "avg":  1
-                                                                  }
-                                                 }
-                                             ],
-                        "*ghost-pepper-*":  [
-                                                {
-                                                    "type":  "item",
-                                                    "code":  "seeds-ghost-pepper",
-                                                    "quantity":  {
-                                                                     "avg":  1
-                                                                 }
-                                                }
-                                            ]
-                    },
-    "collisionbox":  null,
-    "selectionbox":  {
-                         "x1":  0.0625,
-                         "y1":  0,
-                         "z1":  0.0625,
-                         "x2":  0.9375,
-                         "y2":  1,
-                         "z2":  0.9375
-                     },
-    "materialDensity":  200,
-    "combustibleProps":  {
-                             "burnTemperature":  600,
-                             "burnDuration":  10
-                         },
-    "frostable":  true,
-    "entityClass":  "PerennialPepperPlant"
+    {
+      "code": "stage",
+      "states": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ]
+    }
+  ],
+  "creativeinventory": {
+    "general": [
+      "crop-jalapeno-8",
+      "crop-serrano-8",
+      "crop-habanero-8",
+      "crop-cayenne-8",
+      "crop-poblano-8",
+      "crop-banana-pepper-8",
+      "crop-ghost-pepper-8",
+      "crop-bell-pepper-8",
+      "crop-bell-pepper-red-8",
+      "crop-bell-pepper-orange-8",
+      "crop-bell-pepper-yellow-8"
+    ],
+    "flora": [
+      "crop-jalapeno-8",
+      "crop-serrano-8",
+      "crop-habanero-8",
+      "crop-cayenne-8",
+      "crop-poblano-8",
+      "crop-banana-pepper-8",
+      "crop-ghost-pepper-8",
+      "crop-bell-pepper-8",
+      "crop-bell-pepper-red-8",
+      "crop-bell-pepper-orange-8",
+      "crop-bell-pepper-yellow-8"
+    ]
+  },
+  "renderpass": "OpaqueNoCull",
+  "shape": {
+    "base": "block/plant/crop/{type}/stage{stage}",
+    "alternates": [
+      {
+        "base": "block/plant/crop/{type}/stage{stage}",
+        "rotateY": 90
+      },
+      {
+        "base": "block/plant/crop/{type}/stage{stage}",
+        "rotateY": 180
+      },
+      {
+        "base": "block/plant/crop/{type}/stage{stage}",
+        "rotateY": 270
+      }
+    ]
+  },
+  "texturesByType": {
+    "crop-jalapeno-1": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/seedling"
+      },
+      "pepper": {
+        "base": "item/food/pepper/jalapeno"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-jalapeno-5": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/flowers"
+      },
+      "pepper": {
+        "base": "item/food/pepper/jalapeno"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-jalapeno-9": {
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/jalapeno"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-jalapeno-*": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/jalapeno"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-serrano-1": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/seedling"
+      },
+      "pepper": {
+        "base": "item/food/pepper/serrano"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-serrano-5": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/flowers"
+      },
+      "pepper": {
+        "base": "item/food/pepper/serrano"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-serrano-9": {
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/serrano"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-serrano-*": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/serrano"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-habanero-1": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/seedling"
+      },
+      "pepper": {
+        "base": "item/food/pepper/habanero"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-habanero-5": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/flowers"
+      },
+      "pepper": {
+        "base": "item/food/pepper/habanero"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-habanero-9": {
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/habanero"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-habanero-*": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/habanero"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-cayenne-1": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/seedling"
+      },
+      "pepper": {
+        "base": "item/food/pepper/cayenne"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-cayenne-5": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/flowers"
+      },
+      "pepper": {
+        "base": "item/food/pepper/cayenne"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-cayenne-9": {
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/cayenne"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-cayenne-*": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/cayenne"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-poblano-1": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/seedling"
+      },
+      "pepper": {
+        "base": "item/food/pepper/poblano"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-poblano-5": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/flowers"
+      },
+      "pepper": {
+        "base": "item/food/pepper/poblano"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-poblano-9": {
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/poblano"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-poblano-*": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/poblano"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-banana-pepper-1": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/seedling"
+      },
+      "pepper": {
+        "base": "item/food/pepper/banana-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-banana-pepper-5": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/flowers"
+      },
+      "pepper": {
+        "base": "item/food/pepper/banana-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-banana-pepper-9": {
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/banana-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-banana-pepper-*": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/banana-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-ghost-pepper-1": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/seedling"
+      },
+      "pepper": {
+        "base": "item/food/pepper/ghost-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-ghost-pepper-5": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/flowers"
+      },
+      "pepper": {
+        "base": "item/food/pepper/ghost-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-ghost-pepper-9": {
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/ghost-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-ghost-pepper-*": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/ghost-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-1": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/seedling"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-2": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-3": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-4": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-5": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/flowers"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-6": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-7": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-8": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-9": {
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-10": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-11": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-red-1": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/seedling"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper-red"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-red-5": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/flowers"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper-red"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-red-9": {
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper-red"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-red-*": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper-red"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-orange-1": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/seedling"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper-orange"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-orange-5": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/flowers"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper-orange"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-orange-9": {
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper-orange"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-orange-*": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper-orange"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-yellow-1": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/seedling"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper-yellow"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-yellow-5": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/flowers"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper-yellow"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-yellow-9": {
+      "stem": {
+        "base": "block/plant/pepper-common/oldwood"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper-yellow"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    },
+    "crop-bell-pepper-yellow-*": {
+      "stem": {
+        "base": "block/plant/pepper-common/stem"
+      },
+      "leaf": {
+        "base": "block/plant/pepper-common/sprigs"
+      },
+      "pepper": {
+        "base": "item/food/pepper/bell-pepper-yellow"
+      },
+      "peppergreen": {
+        "base": "block/plant/pepper-common/immature"
+      }
+    }
+  },
+  "blockmaterial": "Plant",
+  "faceCullMode": "NeverCull",
+  "attributes": {
+    "foodTagsByType": {
+      "*-1": [
+        "nibbleCrop"
+      ],
+      "*-2": [
+        "nibbleCrop"
+      ],
+      "*-3": [
+        "nibbleCrop"
+      ]
+    },
+    "butterflyFeedByType": {
+      "*-5": true,
+      "*-6": true,
+      "*-7": true,
+      "*-8": true,
+      "*": false
+    },
+    "beeFeedByType": {
+      "*-5": true,
+      "*-6": true,
+      "*-7": true,
+      "*-8": true,
+      "*": false
+    },
+    "perennialPepperPlant": {
+      "growTemperature": 8,
+      "heatStopTemperature": 38,
+      "wakeTemperature": 10,
+      "coldHoursBeforeDormancy": 24,
+      "winterDeathChance": 0.3,
+      "regrowthHours": 48,
+      "initialHoursPerStage": 31,
+      "fruitingHoursPerStage": 24,
+      "matureLeafyStage": 6,
+      "floweringStage": 5,
+      "postHarvestStage": 10,
+      "harvestStage": 8,
+      "dormantStage": 9,
+      "harvestPepperMin": 6,
+      "harvestPepperMax": 8,
+      "seedChanceOnHarvest": 0.15,
+      "matureRegrowthStage": 11,
+      "harvestDropStackSize": 4,
+      "harvestHoldSeconds": 1.5,
+      "varieties": {
+        "bell-pepper": {
+          "maturityMonths": 1,
+          "regrowthHours": 120,
+          "harvestPepperMin": 4,
+          "harvestPepperMax": 6,
+          "growTemperature": 6,
+          "heatStopTemperature": 32,
+          "wakeTemperature": 8,
+          "winterDeathChance": 0.2
+        },
+        "banana-pepper": {
+          "maturityMonths": 0.8,
+          "regrowthHours": 72,
+          "harvestPepperMin": 6,
+          "harvestPepperMax": 8,
+          "growTemperature": 6,
+          "heatStopTemperature": 35,
+          "wakeTemperature": 8,
+          "winterDeathChance": 0.15
+        },
+        "poblano": {
+          "maturityMonths": 1,
+          "regrowthHours": 96,
+          "harvestPepperMin": 4,
+          "harvestPepperMax": 6,
+          "growTemperature": 8,
+          "heatStopTemperature": 35,
+          "wakeTemperature": 10,
+          "winterDeathChance": 0.25
+        },
+        "jalapeno": {
+          "maturityMonths": 1,
+          "regrowthHours": 72,
+          "harvestPepperMin": 6,
+          "harvestPepperMax": 8,
+          "growTemperature": 8,
+          "heatStopTemperature": 38,
+          "wakeTemperature": 10,
+          "winterDeathChance": 0.3
+        },
+        "serrano": {
+          "maturityMonths": 0.9,
+          "regrowthHours": 72,
+          "harvestPepperMin": 8,
+          "harvestPepperMax": 12,
+          "growTemperature": 9,
+          "heatStopTemperature": 38,
+          "wakeTemperature": 11,
+          "winterDeathChance": 0.3
+        },
+        "cayenne": {
+          "maturityMonths": 1,
+          "regrowthHours": 72,
+          "harvestPepperMin": 8,
+          "harvestPepperMax": 12,
+          "growTemperature": 10,
+          "heatStopTemperature": 42,
+          "wakeTemperature": 12,
+          "winterDeathChance": 0.35
+        },
+        "habanero": {
+          "maturityMonths": 1.2,
+          "regrowthHours": 96,
+          "harvestPepperMin": 4,
+          "harvestPepperMax": 6,
+          "growTemperature": 12,
+          "heatStopTemperature": 40,
+          "wakeTemperature": 14,
+          "winterDeathChance": 0.45
+        },
+        "ghost-pepper": {
+          "maturityMonths": 1.5,
+          "regrowthHours": 120,
+          "harvestPepperMin": 3,
+          "harvestPepperMax": 5,
+          "growTemperature": 14,
+          "heatStopTemperature": 42,
+          "wakeTemperature": 16,
+          "winterDeathChance": 0.5
+        }
+      }
+    },
+    "handbookByType": {
+      "crop-jalapeno-8": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-harvest"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-jalapeno"
+          }
+        ]
+      },
+      "crop-serrano-8": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-harvest"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-serrano"
+          }
+        ]
+      },
+      "crop-habanero-8": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-harvest"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-habanero"
+          }
+        ]
+      },
+      "crop-cayenne-8": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-harvest"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-cayenne"
+          }
+        ]
+      },
+      "crop-poblano-8": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-harvest"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-poblano"
+          }
+        ]
+      },
+      "crop-banana-pepper-8": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-harvest"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-banana-pepper"
+          }
+        ]
+      },
+      "crop-ghost-pepper-8": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-harvest"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-ghost-pepper"
+          }
+        ]
+      },
+      "crop-bell-pepper-8": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-harvest"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-bell-pepper"
+          }
+        ]
+      },
+      "crop-bell-pepper-red-8": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-harvest"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-bell-pepper"
+          }
+        ]
+      },
+      "crop-bell-pepper-orange-8": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-harvest"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-bell-pepper"
+          }
+        ]
+      },
+      "crop-bell-pepper-yellow-8": {
+        "extraSections": [
+          {
+            "title": "peppermod:handbook-title",
+            "text": "peppermod:handbook-harvest"
+          },
+          {
+            "title": "peppermod:handbook-variety-title",
+            "text": "peppermod:handbook-profile-bell-pepper"
+          }
+        ]
+      },
+      "*": {
+        "exclude": true
+      }
+    }
+  },
+  "sideopaque": {
+    "all": false
+  },
+  "sidesolid": {
+    "all": false
+  },
+  "replaceable": 3000,
+  "lightAbsorption": 0,
+  "resistance": 0.5,
+  "sounds": {
+    "place": "game:block/plant",
+    "break": "game:block/plant",
+    "hit": "game:block/plant"
+  },
+  "rainPermeable": false,
+  "dropsByType": {
+    "*jalapeno-*": [
+      {
+        "type": "item",
+        "code": "seeds-jalapeno",
+        "quantity": {
+          "avg": 1
+        }
+      }
+    ],
+    "*habanero-*": [
+      {
+        "type": "item",
+        "code": "seeds-habanero",
+        "quantity": {
+          "avg": 1
+        }
+      }
+    ],
+    "*serrano-*": [
+      {
+        "type": "item",
+        "code": "seeds-serrano",
+        "quantity": {
+          "avg": 1
+        }
+      }
+    ],
+    "*cayenne-*": [
+      {
+        "type": "item",
+        "code": "seeds-cayenne",
+        "quantity": {
+          "avg": 1
+        }
+      }
+    ],
+    "*poblano-*": [
+      {
+        "type": "item",
+        "code": "seeds-poblano",
+        "quantity": {
+          "avg": 1
+        }
+      }
+    ],
+    "*bell-pepper-*": [
+      {
+        "type": "item",
+        "code": "seeds-bell-pepper",
+        "quantity": {
+          "avg": 1
+        }
+      }
+    ],
+    "*banana-pepper-*": [
+      {
+        "type": "item",
+        "code": "seeds-banana-pepper",
+        "quantity": {
+          "avg": 1
+        }
+      }
+    ],
+    "*ghost-pepper-*": [
+      {
+        "type": "item",
+        "code": "seeds-ghost-pepper",
+        "quantity": {
+          "avg": 1
+        }
+      }
+    ]
+  },
+  "collisionbox": null,
+  "materialDensity": 200,
+  "combustibleProps": {
+    "burnTemperature": 600,
+    "burnDuration": 10
+  },
+  "frostable": true,
+  "entityClass": "PerennialPepperPlant",
+  "selectionboxByType": {
+    "*-1": {
+      "x1": 0.33499999999999996,
+      "y1": 0,
+      "z1": 0.33499999999999996,
+      "x2": 0.665,
+      "y2": 0.225,
+      "z2": 0.665
+    },
+    "*-2": {
+      "x1": 0.3,
+      "y1": 0,
+      "z1": 0.3,
+      "x2": 0.7,
+      "y2": 0.37,
+      "z2": 0.7
+    },
+    "*-3": {
+      "x1": 0.2,
+      "y1": 0,
+      "z1": 0.2,
+      "x2": 0.8,
+      "y2": 0.59,
+      "z2": 0.8
+    },
+    "*-4": {
+      "x1": 0.125,
+      "y1": 0,
+      "z1": 0.125,
+      "x2": 0.875,
+      "y2": 0.78,
+      "z2": 0.875
+    },
+    "*": {
+      "x1": 0.0625,
+      "y1": 0,
+      "z1": 0.0625,
+      "x2": 0.9375,
+      "y2": 1,
+      "z2": 0.9375
+    }
+  }
 }

@@ -2,6 +2,31 @@
 
 ## Releases
 
+### 1.0.0 - From Seed to Sauce
+
+**Garden**
+
+- Rebuilt the plants, fruit, seed art and bundles. Bell, banana, poblano, cayenne and ghost peppers join jalapeno, serrano and habanero. Each bell plant keeps one randomly chosen color: green, red, orange or yellow.
+- Each variety now has its own growing range, harvest size, regrowth time and outdoor winter risk. Greenhouses prevent winter loss but not dormancy. Ripe peppers can still be picked during a cold snap before the bush goes dormant.
+- Turn a fresh pepper into a seed. Improved planting feedback, harvest handling, item visibility and growth updates after time skips. Wild patches appear in newly generated terrain, with optional Biomes regions.
+
+**Kitchen**
+
+- Use whole peppers as vegetables in stews, soups, porridge, scrambled eggs and savory pies. Heat follows ingredients through cooking, storage, serving and slicing, in proportion to the amount eaten.
+- Pickle matching peppers in brine for 14 days. Pickled peppers retain 75% of their heat and have 75 days of base freshness.
+- Tie eight matching peppers around flax fiber and hang for seven days or use the oven. Grind only loose dried peppers in a quern for two portions of crushed pepper, or three from cayenne. Dried peppers have 120 days of base freshness and crushed pepper has 240. Grinding preserves the fraction of freshness remaining.
+- Ferment eight matching fresh peppers with 2 L of brine for 14 days. Simmer the mash in a cooking pot, alone or with edible ingredients. The blend changes color, heat and nutrition. Harmful ingredients still matter.
+- Craft reusable glass sauce bottles with a fired clay mold. Bottling pauses the 120-day freshness timer; pouring the sauce out resumes it. Hold one bottle and press L by default to name it, draw a label, add text or reuse a saved design.
+- Add crushed pepper to a free pot slot, or season a placed bowl or cooked pot with crushed pepper or sauce. Choose one seasoning per meal. Flakes give +10% satiety and +15% hunger delay; sauce gives +15% and +20% respectively.
+
+**Heat and feedback**
+
+- Spicy meals and savory pies grant Internal Warmth, reducing heat loss to cold by up to 40% for up to six minutes. New indicators show warmth and seasoning effects separately from the spice gauge.
+- Reworked the gauge, heat buildup and cooling. Hot brings warmth and a red tint. Extreme adds perspiration, pulsing blur and faster hunger loss, plus optional thirst loss with Hydrate or Diedrate. At maximum heat, loose peppers no longer restore satiety. Meals and pies still do.
+- Shortened tooltips and moved growing, preparation and seasoning details into the in-game Handbook.
+
+**Updating:** Back up your world, replace the previous Pepper Mod ZIP and use the same version on clients and server. Explore new terrain for new wild patches.
+
 ### 0.4.1 - Habanero Visual Update
 
 - Reduced harvest yield from 16-24 to 6-8 peppers for every variety. Seed chances, harvesting time, regrowth, and bundle recipes are unchanged.

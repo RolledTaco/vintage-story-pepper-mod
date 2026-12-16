@@ -11,11 +11,12 @@ namespace PepperMod
     {
         private ItemStack contents;
         private double lastCheckHour;
+        private bool checkSupport = true;
 
         public override void Initialize(ICoreAPI api)
         {
             base.Initialize(api);
-            if (api.Side == EnumAppSide.Server) RegisterGameTickListener(OnTick, 2000);
+            if (api.Side == EnumAppSide.Server) RegisterGameTickListener(OnTick, 10000, api.World.Rand.Next(10000));
         }
 
         public override void OnBlockPlaced(ItemStack byItemStack = null)
@@ -47,28 +48,44 @@ namespace PepperMod
         {
             if (Api?.Side != EnumAppSide.Server || contents == null) return;
             double now = Api.World.Calendar.TotalHours;
-            double hours = Math.Max(0, now - lastCheckHour);
+            if (!double.IsFinite(now)) return;
+            if (!double.IsFinite(lastCheckHour) || now < lastCheckHour) lastCheckHour = now;
+            double hours = now - lastCheckHour;
+            if (hours <= 0) return;
+            var previous = contents.Item;
             contents = ItemPepperBundle.AdvanceHanging(Api, contents, hours);
             lastCheckHour = now;
-            bool redraw = false;
-            if (contents?.Item is ItemPepperBundle item)
+            // The client derives the countdown from the last authoritative timestamp.
+            // The saved timestamp also replays elapsed time on reload, including unloaded hours.
+            if (contents?.Item is ItemPepperBundle item && previous != item)
             {
                 var block = Api.World.GetBlock(new AssetLocation(item.Code.Domain, "hanging" + item.Code.Path));
                 if (block?.Id > 0 && block.Id != Block.Id)
                 {
                     Api.World.BlockAccessor.ExchangeBlock(block.Id, Pos);
-                    redraw = true;
                 }
             }
-            MarkDirty(redraw);
         }
 
         private void OnTick(float dt)
         {
-            if (Block is BlockHangingPepperBundle hanging && !hanging.CanStayAt(Api.World, Pos))
+            if (Api?.Side != EnumAppSide.Server) return;
+            // Neighbour changes handle a removed beam immediately. Also verify once on chunk load.
+            if (checkSupport)
             {
-                Api.World.BlockAccessor.BreakBlock(Pos, null);
-                return;
+                checkSupport = false;
+                if (Block is BlockHangingPepperBundle hanging && !hanging.CanStayAt(Api.World, Pos))
+                {
+                    Api.World.BlockAccessor.BreakBlock(Pos, null);
+                    return;
+                }
+            }
+            if (contents?.Item is ItemPepperBundle item)
+            {
+                double elapsed = Api.World.Calendar.TotalHours - lastCheckHour;
+                double interval = item.Variant["state"] == "dried" ? 6 : 1;
+                if (elapsed >= 0 && elapsed < interval && (item.Variant["state"] == "dried"
+                    || elapsed + contents.Attributes.GetDouble(ItemPepperBundle.ProgressKey) < item.DryingHours)) return;
             }
             UpdateContents();
             if (contents?.Item is not ItemPepperBundle) DropAndRemove();
@@ -106,20 +123,21 @@ namespace PepperMod
         public override void GetBlockInfo(IPlayer forPlayer, StringBuilder dsc)
         {
             base.GetBlockInfo(forPlayer, dsc);
-            if (contents?.Item is not ItemPepperBundle item) return;
-            dsc.AppendLine(contents.GetName());
-            if (item.Variant["state"] == "dried") dsc.AppendLine(Lang.Get("peppermod:bundle-dry-ready"));
-            else
+            if (contents?.Item is not ItemPepperBundle item || item.Variant["state"] == "dried") return;
+            double elapsed = Math.Max(0, Api.World.Calendar.TotalHours - lastCheckHour);
+            var sample = new DummySlot(contents.Clone());
+            sample.Itemstack.Attributes.GetTreeAttribute("transitionstate")?.SetDouble("lastUpdatedTotalHours", Api.World.Calendar.TotalHours);
+            var state = item.UpdateAndGetTransitionState(Api.World, sample, EnumTransitionType.Perish);
+            double rate = Math.Max(0, item.GetTransitionRateMul(Api.World, sample, EnumTransitionType.Perish)) * .5;
+            if (sample.Itemstack?.Item != item || state != null && state.TransitionedHours + elapsed * rate >= state.FreshHours)
             {
-                var state = item.UpdateAndGetTransitionState(Api.World, new DummySlot(contents.Clone()), EnumTransitionType.Perish);
-                if (state?.TransitionLevel > 0)
-                {
-                    dsc.AppendLine(Lang.Get("peppermod:bundle-spoiling"));
-                    return;
-                }
-                double remaining = Math.Max(0, item.DryingHours - contents.Attributes.GetDouble(ItemPepperBundle.ProgressKey));
-                dsc.AppendLine(Lang.Get("peppermod:bundle-drying-hours", Math.Ceiling(remaining)));
+                dsc.AppendLine(Lang.Get("peppermod:bundle-spoiling"));
+                return;
             }
+            double remaining = Math.Max(0, item.DryingHours - contents.Attributes.GetDouble(ItemPepperBundle.ProgressKey) - elapsed);
+            if (state != null && state.TransitionedHours + (elapsed + remaining) * rate >= state.FreshHours)
+                dsc.AppendLine(Lang.Get("peppermod:bundle-risk"));
+            dsc.AppendLine(Lang.Get("peppermod:bundle-drying-hours", Math.Ceiling(remaining)));
         }
     }
 }

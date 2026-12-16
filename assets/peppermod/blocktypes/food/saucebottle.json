@@ -1,0 +1,178 @@
+{
+  "code": "saucebottle",
+  "class": "BlockSauceBottle",
+  "creativeinventory": {
+    "general": [
+      "*"
+    ],
+    "items": [
+      "*"
+    ]
+  },
+  "shape": {
+    "base": "block/food/saucebottle"
+  },
+  "textures": {
+    "glass": {
+      "base": "block/food/sauce/glass"
+    },
+    "ring": {
+      "base": "block/food/sauce/ring"
+    },
+    "stopper": {
+      "base": "block/food/sauce/stopper"
+    },
+    "twine": {
+      "base": "block/food/sauce/twine"
+    },
+    "paper": {
+      "base": "block/food/sauce/paper"
+    },
+    "ink": {
+      "base": "block/food/sauce/ink"
+    }
+  },
+  "behaviors": [
+    {
+      "name": "GroundStorable",
+      "properties": {
+        "layout": "Quadrants",
+        "collisionBox": {
+          "x1": 0.34375,
+          "y1": 0,
+          "z1": 0.34375,
+          "x2": 0.65625,
+          "y2": 0.72,
+          "z2": 0.65625
+        }
+      }
+    },
+    {
+      "name": "Unplaceable"
+    },
+    {
+      "name": "RightClickPickup"
+    }
+  ],
+  "attributes": {
+    "handbook": {
+      "extraSections": [
+        {
+          "title": "peppermod:sauce-title",
+          "text": "peppermod:sauce-method"
+        },
+        {
+          "title": "peppermod:bottles-title",
+          "text": "peppermod:bottles-method"
+        }
+      ]
+    },
+    "groundStorageTransform": {
+      "origin": {
+        "x": 0.5,
+        "y": 0,
+        "z": 0.5
+      },
+      "scale": 1
+    },
+    "onDisplayTransform": {
+      "origin": {
+        "x": 0.5,
+        "y": 0,
+        "z": 0.5
+      },
+      "scale": 1
+    },
+    "shelvable": true,
+    "displayable": {
+      "shelf": {
+        "size": {
+          "width": 5,
+          "height": 12,
+          "length": 5
+        },
+        "randYRotAngle": 4
+      }
+    },
+    "liquidContainerProps": {
+      "capacityLitres": 0.3,
+      "transferSizeLitres": 0.05,
+      "drinkPortionSize": 0.05,
+      "emptyShapeLoc": "peppermod:shapes/block/food/saucebottle",
+      "liquidContentShapeLoc": "game:shapes/block/basic/nothing",
+      "opaqueContentShapeLoc": "game:shapes/block/basic/nothing",
+      "liquidMaxYTranslate": 0
+    }
+  },
+  "doNotRenderAtLod2": true,
+  "blockmaterial": "Glass",
+  "replaceable": 900,
+  "resistance": 1,
+  "liquidSelectable": 1,
+  "lightAbsorption": 0,
+  "maxStackSize": 4,
+  "sidesolid": {
+    "all": false
+  },
+  "sideopaque": {
+    "all": false
+  },
+  "emitsideao": {
+    "all": false
+  },
+  "collisionbox": {
+    "x1": 0.34375,
+    "y1": 0,
+    "z1": 0.34375,
+    "x2": 0.65625,
+    "y2": 0.72,
+    "z2": 0.65625
+  },
+  "selectionbox": {
+    "x1": 0.34375,
+    "y1": 0,
+    "z1": 0.34375,
+    "x2": 0.65625,
+    "y2": 0.72,
+    "z2": 0.65625
+  },
+  "guiTransform": {
+    "rotation": {
+      "x": -7,
+      "y": 16,
+      "z": -8
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.36,
+      "z": 0.5
+    },
+    "scale": 1.16,
+    "translation": {
+      "x": 0,
+      "y": 0.13,
+      "z": 0
+    }
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -1.02,
+      "y": -0.85,
+      "z": -0.9
+    },
+    "rotation": {
+      "x": 0,
+      "y": 12,
+      "z": 0
+    },
+    "scale": 0.68
+  },
+  "groundTransform": {
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 2.25
+  }
+}

@@ -7,11 +7,10 @@
   "textureWidth": 16,
   "textureHeight": 16,
   "textures": {
-    "stem": "block/plant/habanero/stem",
-    "leaf": "block/plant/habanero/leaf",
-    "flower": "block/plant/habanero/flower",
-    "pepper": "block/plant/habanero/pepper",
-    "peppergreen": "block/plant/jalapeno/pepper"
+    "stem": "block/plant/pepper-common/stem",
+    "leaf": "block/plant/pepper-common/seedling",
+    "pepper": "item/food/pepper/habanero",
+    "peppergreen": "block/plant/pepper-common/immature"
   },
   "textureSizes": {
     "stem": [
@@ -19,10 +18,6 @@
       16
     ],
     "leaf": [
-      16,
-      16
-    ],
-    "flower": [
       16,
       16
     ],
@@ -54,545 +49,194 @@
         0
       ],
       "faces": {},
-      "children": [],
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1,
       "uv": [
         0,
         0
-      ]
+      ],
+      "children": []
     },
     {
-      "name": "Branch-sprout",
-      "from": [
-        7.93294,
-        -0.01631,
-        7.93266
-      ],
-      "to": [
-        8.06814,
-        1.84757,
-        8.06786
-      ],
-      "rotationOrigin": [
-        8.00054,
-        0.00869,
-        8.00026
-      ],
-      "rotationX": 3.27814,
-      "rotationY": 23.89877,
-      "rotationZ": -3.86957,
-      "shade": true,
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "HabaneroRoot",
+      "name": "Fork-tip",
+      "from": [
+        7.87867,
+        -0.00198,
+        7.90367
+      ],
+      "to": [
+        8.17133,
+        1.58198,
+        8.19633
+      ],
+      "rotationOrigin": [
+        8.025,
+        0.79,
+        8.05
+      ],
+      "rotationX": 3.61968,
+      "rotationY": -0.05716,
+      "rotationZ": -1.80894,
       "faces": {
         "north": {
           "texture": "#stem",
           "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
+            0,
+            0,
+            1,
+            3
           ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
+          "autoUv": false
         },
         "east": {
           "texture": "#stem",
           "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
+            3,
+            0,
+            4,
+            3
           ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
+          "autoUv": false
         },
         "south": {
           "texture": "#stem",
           "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
+            6,
+            0,
+            7,
+            3
           ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
+          "autoUv": false
         },
         "west": {
           "texture": "#stem",
           "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
+            9,
+            0,
+            10,
+            3
           ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
+          "autoUv": false
         },
         "up": {
           "texture": "#stem",
           "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
+            12,
+            0,
+            13,
+            1
           ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        },
-        "down": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
+          "autoUv": false
         }
-      },
-      "children": [],
-      "stepParentName": "HabaneroRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
+      }
     },
     {
-      "name": "Petiole-cotyledon-left",
-      "from": [
-        8.0746,
-        1.80454,
-        8.0215
-      ],
-      "to": [
-        8.1318,
-        2.09071,
-        8.0787
-      ],
-      "rotationOrigin": [
-        8.1032,
-        1.82954,
-        8.0501
-      ],
-      "rotationX": -46.93686,
-      "rotationY": -6.6945,
-      "rotationZ": 63.31865,
-      "shade": true,
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "HabaneroRoot",
+      "name": "Cotyledon-0",
+      "from": [
+        7.18,
+        1.49,
+        8.1
+      ],
+      "to": [
+        8.92,
+        4,
+        8.1
+      ],
+      "rotationOrigin": [
+        8.05,
+        1.58,
+        8.1
+      ],
+      "rotationX": 42.96716,
+      "rotationY": -27.99705,
+      "rotationZ": 84.61708,
+      "shade": false,
       "faces": {
-        "north": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        },
-        "east": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        },
         "south": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        },
-        "west": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        },
-        "up": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        },
-        "down": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        }
-      },
-      "children": [],
-      "stepParentName": "HabaneroRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Leaf-cotyledon-left",
-      "from": [
-        7.33054,
-        1.88652,
-        6.27742
-      ],
-      "to": [
-        8.22334,
-        1.88652,
-        7.95142
-      ],
-      "rotationOrigin": [
-        7.88383,
-        1.88652,
-        7.95142
-      ],
-      "rotationX": 35.88274,
-      "rotationY": 60.07813,
-      "rotationZ": -50.08742,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "up": {
           "texture": "#leaf",
           "uv": [
-            1.6,
-            0.864,
-            3.872,
-            6.912
+            4,
+            2,
+            12,
+            14
           ],
+          "autoUv": false,
           "windMode": [
             0,
             7,
             7,
             0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
+          ]
         }
-      },
-      "children": [],
-      "stepParentName": "HabaneroRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
+      }
     },
     {
-      "name": "Petiole-cotyledon-right",
-      "from": [
-        8.09389,
-        1.74436,
-        8.03017
-      ],
-      "to": [
-        8.15109,
-        2.02293,
-        8.08737
-      ],
-      "rotationOrigin": [
-        8.12249,
-        1.76936,
-        8.05877
-      ],
-      "rotationX": 45.51219,
-      "rotationY": -4.02535,
-      "rotationZ": -60.75256,
-      "shade": true,
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "HabaneroRoot",
+      "name": "Cotyledon-1",
+      "from": [
+        7.18,
+        1.49,
+        8.1
+      ],
+      "to": [
+        8.92,
+        4,
+        8.1
+      ],
+      "rotationOrigin": [
+        8.05,
+        1.58,
+        8.1
+      ],
+      "rotationX": 147.88784,
+      "rotationY": 34.44601,
+      "rotationZ": -108.45585,
+      "shade": false,
       "faces": {
-        "north": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        },
-        "east": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        },
         "south": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        },
-        "west": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        },
-        "up": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        },
-        "down": {
-          "texture": "#stem",
-          "uv": [
-            5.12,
-            1.12,
-            7.232,
-            7.232
-          ],
-          "windMode": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
-        }
-      },
-      "children": [],
-      "stepParentName": "HabaneroRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Leaf-cotyledon-right",
-      "from": [
-        7.89514,
-        1.84089,
-        6.61802
-      ],
-      "to": [
-        8.71354,
-        1.84089,
-        8.15252
-      ],
-      "rotationOrigin": [
-        8.33091,
-        1.84089,
-        8.15252
-      ],
-      "rotationX": 136.28843,
-      "rotationY": -57.17329,
-      "rotationZ": 158.22347,
-      "shade": true,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1,
-      "faces": {
-        "up": {
           "texture": "#leaf",
           "uv": [
-            6.688,
-            1.056,
-            9.152,
-            7.008
+            4,
+            2,
+            12,
+            14
           ],
+          "autoUv": false,
           "windMode": [
             0,
             7,
             7,
             0
-          ],
-          "enabled": true,
-          "autoUv": false,
-          "snapUV": false
+          ]
         }
-      },
-      "children": [],
-      "stepParentName": "HabaneroRoot",
-      "renderPass": -1,
-      "uv": [
-        0,
-        0
-      ]
+      }
     }
-  ],
-  "animations": []
+  ]
 }

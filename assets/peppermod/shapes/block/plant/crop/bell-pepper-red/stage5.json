@@ -1,0 +1,2425 @@
+{
+  "editor": {
+    "allAngles": true,
+    "backdrops": [],
+    "attachments": []
+  },
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "stem": "block/plant/pepper-common/stem",
+    "leaf": "block/plant/pepper-common/flowers",
+    "pepper": "item/food/pepper/bell-pepper-red",
+    "peppergreen": "block/plant/pepper-common/immature"
+  },
+  "textureSizes": {
+    "stem": [
+      16,
+      16
+    ],
+    "leaf": [
+      64,
+      64
+    ],
+    "pepper": [
+      16,
+      16
+    ],
+    "peppergreen": [
+      16,
+      16
+    ]
+  },
+  "elements": [
+    {
+      "name": "Bell-pepper-redRoot",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrigin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {},
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Fork-fork",
+      "from": [
+        7.68,
+        -0.00472,
+        7.51
+      ],
+      "to": [
+        8.47,
+        3.10472,
+        8.3
+      ],
+      "rotationOrigin": [
+        8.075,
+        1.55,
+        7.905
+      ],
+      "rotationX": -3.5032,
+      "rotationY": 0.08457,
+      "rotationZ": -2.76504,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            2,
+            6
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            0,
+            5,
+            6
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            0,
+            8,
+            6
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            0,
+            11,
+            6
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            0,
+            14,
+            2
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Fork-west",
+      "from": [
+        6.27615,
+        2.43273,
+        7.73107
+      ],
+      "to": [
+        6.83615,
+        7.74945,
+        8.29107
+      ],
+      "rotationOrigin": [
+        6.55615,
+        5.09109,
+        8.01107
+      ],
+      "rotationX": 4.50943,
+      "rotationY": 1.5778,
+      "rotationZ": 38.55259,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            0,
+            2,
+            10
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            0,
+            5,
+            10
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            0,
+            8,
+            10
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            0,
+            11,
+            10
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            0,
+            14,
+            1
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Fork-east",
+      "from": [
+        9.02152,
+        2.69808,
+        7.28966
+      ],
+      "to": [
+        9.60152,
+        7.84413,
+        7.86966
+      ],
+      "rotationOrigin": [
+        9.31152,
+        5.2711,
+        7.57966
+      ],
+      "rotationX": -5.34585,
+      "rotationY": 1.33484,
+      "rotationZ": -28.02138,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            2,
+            0,
+            3,
+            10
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            5,
+            0,
+            6,
+            10
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            8,
+            0,
+            9,
+            10
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            11,
+            0,
+            12,
+            10
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            14,
+            0,
+            15,
+            1
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Fork-high",
+      "from": [
+        7.86531,
+        2.97251,
+        7.08589
+      ],
+      "to": [
+        8.38531,
+        11.05819,
+        7.60589
+      ],
+      "rotationOrigin": [
+        8.12531,
+        7.01535,
+        7.34589
+      ],
+      "rotationX": -6.76,
+      "rotationY": -0.02119,
+      "rotationZ": 0.35874,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            0,
+            4,
+            16
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            0,
+            7,
+            16
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            0,
+            10,
+            16
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            0,
+            13,
+            16
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            0,
+            4,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Fork-front",
+      "from": [
+        7.87052,
+        2.54167,
+        9.10271
+      ],
+      "to": [
+        8.37052,
+        8.39455,
+        9.60271
+      ],
+      "rotationOrigin": [
+        8.12052,
+        5.46811,
+        9.35271
+      ],
+      "rotationX": 33.08047,
+      "rotationY": 0.17747,
+      "rotationZ": 0.59758,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            0,
+            5,
+            12
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            0,
+            8,
+            12
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            0,
+            11,
+            12
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            0,
+            14,
+            12
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "autoUv": false
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            0,
+            5,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Fork-a",
+      "from": [
+        3.90167,
+        6.26465,
+        9.33535
+      ],
+      "to": [
+        4.27167,
+        10.21773,
+        9.70535
+      ],
+      "rotationOrigin": [
+        4.08667,
+        8.24119,
+        9.52035
+      ],
+      "rotationX": 44.90121,
+      "rotationY": 10.98494,
+      "rotationZ": 26.20023,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            5,
+            0,
+            6,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            8,
+            0,
+            9,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            11,
+            0,
+            12,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            14,
+            0,
+            15,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Fork-b",
+      "from": [
+        4.08858,
+        6.27613,
+        6.42002
+      ],
+      "to": [
+        4.45858,
+        11.08787,
+        6.79002
+      ],
+      "rotationOrigin": [
+        4.27358,
+        8.682,
+        6.60502
+      ],
+      "rotationX": -44.8315,
+      "rotationY": -6.58138,
+      "rotationZ": 15.87049,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            0,
+            7,
+            9
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            0,
+            10,
+            9
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            0,
+            13,
+            9
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            1,
+            9
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            0,
+            4,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Fork-c",
+      "from": [
+        11.43235,
+        6.15655,
+        8.64274
+      ],
+      "to": [
+        11.85235,
+        10.41618,
+        9.06274
+      ],
+      "rotationOrigin": [
+        11.64235,
+        8.28637,
+        8.85274
+      ],
+      "rotationX": 51.3796,
+      "rotationY": -17.47031,
+      "rotationZ": -35.42754,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            0,
+            8,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            0,
+            11,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            0,
+            14,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            0,
+            2,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            0,
+            5,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Fork-d",
+      "from": [
+        11.06434,
+        6.74075,
+        5.62132
+      ],
+      "to": [
+        11.48434,
+        11.75787,
+        6.04132
+      ],
+      "rotationOrigin": [
+        11.27434,
+        9.24931,
+        5.83132
+      ],
+      "rotationX": -39.08901,
+      "rotationY": 6.57289,
+      "rotationZ": -18.37672,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            8,
+            0,
+            9,
+            10
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            11,
+            0,
+            12,
+            10
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            14,
+            0,
+            15,
+            10
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            2,
+            0,
+            3,
+            10
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            5,
+            0,
+            6,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Fork-e",
+      "from": [
+        7.45197,
+        9.63002,
+        4.8903
+      ],
+      "to": [
+        7.79197,
+        13.82506,
+        5.2303
+      ],
+      "rotationOrigin": [
+        7.62197,
+        11.72754,
+        5.0603
+      ],
+      "rotationX": -66.62125,
+      "rotationY": -9.2473,
+      "rotationZ": 14.03205,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            1,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            3,
+            0,
+            4,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            6,
+            0,
+            7,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            9,
+            0,
+            10,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            12,
+            0,
+            13,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Fork-f",
+      "from": [
+        8.12915,
+        7.4163,
+        11.94574
+      ],
+      "to": [
+        8.52915,
+        11.70345,
+        12.34574
+      ],
+      "rotationOrigin": [
+        8.32915,
+        9.55988,
+        12.14574
+      ],
+      "rotationX": 35.84162,
+      "rotationY": -2.17715,
+      "rotationZ": -6.7253,
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            1,
+            0,
+            2,
+            8
+          ],
+          "autoUv": false
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            4,
+            0,
+            5,
+            8
+          ],
+          "autoUv": false
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            7,
+            0,
+            8,
+            8
+          ],
+          "autoUv": false
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            10,
+            0,
+            11,
+            8
+          ],
+          "autoUv": false
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            13,
+            0,
+            14,
+            1
+          ],
+          "autoUv": false
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-fork-11",
+      "from": [
+        3.5705,
+        3.02,
+        7.81
+      ],
+      "to": [
+        12.7295,
+        9.452,
+        7.81
+      ],
+      "rotationOrigin": [
+        8.15,
+        3.1,
+        7.81
+      ],
+      "rotationX": 51.54575,
+      "rotationY": 15.47651,
+      "rotationZ": 19.42671,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-fork-12",
+      "from": [
+        3.5705,
+        3.02,
+        7.81
+      ],
+      "to": [
+        12.7295,
+        9.356,
+        7.81
+      ],
+      "rotationOrigin": [
+        8.15,
+        3.1,
+        7.81
+      ],
+      "rotationX": 116.97874,
+      "rotationY": 21.52231,
+      "rotationZ": -136.22079,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-fork-13",
+      "from": [
+        3.94325,
+        3.02,
+        7.81
+      ],
+      "to": [
+        12.35675,
+        8.78,
+        7.81
+      ],
+      "rotationOrigin": [
+        8.15,
+        3.1,
+        7.81
+      ],
+      "rotationX": 97.06368,
+      "rotationY": -32.31899,
+      "rotationZ": 101.04915,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            4,
+            28,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-fork-14",
+      "from": [
+        3.51725,
+        3.02,
+        7.81
+      ],
+      "to": [
+        12.78275,
+        9.452,
+        7.81
+      ],
+      "rotationOrigin": [
+        8.15,
+        3.1,
+        7.81
+      ],
+      "rotationX": 33.79541,
+      "rotationY": 17.69279,
+      "rotationZ": -53.49805,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-west-15",
+      "from": [
+        0.9595,
+        7.08,
+        8.22
+      ],
+      "to": [
+        8.8405,
+        12.456,
+        8.22
+      ],
+      "rotationOrigin": [
+        4.9,
+        7.16,
+        8.22
+      ],
+      "rotationX": 94.87745,
+      "rotationY": -34.7015,
+      "rotationZ": 136.52473,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-east-16",
+      "from": [
+        6.899,
+        7.45,
+        7.34
+      ],
+      "to": [
+        14.141,
+        12.442,
+        7.34
+      ],
+      "rotationOrigin": [
+        10.52,
+        7.53,
+        7.34
+      ],
+      "rotationX": 80.93841,
+      "rotationY": 23.39896,
+      "rotationZ": -47.11977,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-west-17",
+      "from": [
+        0.9595,
+        7.08,
+        8.22
+      ],
+      "to": [
+        8.8405,
+        13.032,
+        8.22
+      ],
+      "rotationOrigin": [
+        4.9,
+        7.16,
+        8.22
+      ],
+      "rotationX": 36.26062,
+      "rotationY": -29.44915,
+      "rotationZ": 31.831,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-west-18",
+      "from": [
+        0.7465,
+        7.08,
+        8.22
+      ],
+      "to": [
+        9.0535,
+        13.416,
+        8.22
+      ],
+      "rotationOrigin": [
+        4.9,
+        7.16,
+        8.22
+      ],
+      "rotationX": 114.64045,
+      "rotationY": -47.36398,
+      "rotationZ": 114.94348,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-west-19",
+      "from": [
+        0.37375,
+        7.08,
+        8.22
+      ],
+      "to": [
+        9.42625,
+        14.472,
+        8.22
+      ],
+      "rotationOrigin": [
+        4.9,
+        7.16,
+        8.22
+      ],
+      "rotationX": -17.53445,
+      "rotationY": 30.78798,
+      "rotationZ": 10.18679,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-east-20",
+      "from": [
+        6.52625,
+        7.45,
+        7.34
+      ],
+      "to": [
+        14.51375,
+        13.306,
+        7.34
+      ],
+      "rotationOrigin": [
+        10.52,
+        7.53,
+        7.34
+      ],
+      "rotationX": 41.20733,
+      "rotationY": 57.04484,
+      "rotationZ": -55.30708,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-east-21",
+      "from": [
+        6.52625,
+        7.45,
+        7.34
+      ],
+      "to": [
+        14.51375,
+        13.402,
+        7.34
+      ],
+      "rotationOrigin": [
+        10.52,
+        7.53,
+        7.34
+      ],
+      "rotationX": 141.44605,
+      "rotationY": 15.07067,
+      "rotationZ": -159.29278,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-east-22",
+      "from": [
+        6.5795,
+        7.45,
+        7.34
+      ],
+      "to": [
+        14.4605,
+        14.65,
+        7.34
+      ],
+      "rotationOrigin": [
+        10.52,
+        7.53,
+        7.34
+      ],
+      "rotationX": 19.06734,
+      "rotationY": -4.72696,
+      "rotationZ": 22.63154,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-high-23",
+      "from": [
+        3.84,
+        10.95,
+        6.87
+      ],
+      "to": [
+        12.36,
+        18.342,
+        6.87
+      ],
+      "rotationOrigin": [
+        8.1,
+        11.03,
+        6.87
+      ],
+      "rotationX": 12.96248,
+      "rotationY": -39.27345,
+      "rotationZ": 19.29012,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-high-24",
+      "from": [
+        3.46725,
+        10.95,
+        6.87
+      ],
+      "to": [
+        12.73275,
+        17.382,
+        6.87
+      ],
+      "rotationOrigin": [
+        8.1,
+        11.03,
+        6.87
+      ],
+      "rotationX": 48.82642,
+      "rotationY": 20.0483,
+      "rotationZ": -15.40298,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-high-25",
+      "from": [
+        3.57375,
+        10.95,
+        6.87
+      ],
+      "to": [
+        12.62625,
+        17.382,
+        6.87
+      ],
+      "rotationOrigin": [
+        8.1,
+        11.03,
+        6.87
+      ],
+      "rotationX": 138.76969,
+      "rotationY": 26.89755,
+      "rotationZ": -153.37335,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-front-26",
+      "from": [
+        4.09625,
+        7.84,
+        10.95
+      ],
+      "to": [
+        12.08375,
+        14.656,
+        10.95
+      ],
+      "rotationOrigin": [
+        8.09,
+        7.92,
+        10.95
+      ],
+      "rotationX": -8.85638,
+      "rotationY": 37.66709,
+      "rotationZ": 7.43901,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-front-27",
+      "from": [
+        3.88325,
+        7.84,
+        10.95
+      ],
+      "to": [
+        12.29675,
+        13.984,
+        10.95
+      ],
+      "rotationOrigin": [
+        8.09,
+        7.92,
+        10.95
+      ],
+      "rotationX": 24.84525,
+      "rotationY": -31.46997,
+      "rotationZ": -0.411,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            4,
+            28,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-a-28",
+      "from": [
+        -1.1365,
+        9.3,
+        10.89
+      ],
+      "to": [
+        7.5965,
+        14.196,
+        10.89
+      ],
+      "rotationOrigin": [
+        3.23,
+        9.38,
+        10.89
+      ],
+      "rotationX": 44.06983,
+      "rotationY": 2.87623,
+      "rotationZ": 8.21903,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-a-29",
+      "from": [
+        0.035,
+        9.3,
+        10.89
+      ],
+      "to": [
+        6.425,
+        14.292,
+        10.89
+      ],
+      "rotationOrigin": [
+        3.23,
+        9.38,
+        10.89
+      ],
+      "rotationX": 84.13543,
+      "rotationY": -62.8463,
+      "rotationZ": 71.41503,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-b-30",
+      "from": [
+        -0.427,
+        10.19,
+        4.92
+      ],
+      "to": [
+        7.667,
+        16.718,
+        4.92
+      ],
+      "rotationOrigin": [
+        3.62,
+        10.27,
+        4.92
+      ],
+      "rotationX": 142.05879,
+      "rotationY": -40.22171,
+      "rotationZ": 146.27719,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-b-31",
+      "from": [
+        -0.16075,
+        10.19,
+        4.92
+      ],
+      "to": [
+        7.40075,
+        16.43,
+        4.92
+      ],
+      "rotationOrigin": [
+        3.62,
+        10.27,
+        4.92
+      ],
+      "rotationX": 42.48544,
+      "rotationY": -40.30921,
+      "rotationZ": 32.64604,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            4,
+            60,
+            28
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-c-32",
+      "from": [
+        9.14575,
+        9,
+        10.44
+      ],
+      "to": [
+        16.49425,
+        14.856,
+        10.44
+      ],
+      "rotationOrigin": [
+        12.82,
+        9.08,
+        10.44
+      ],
+      "rotationX": 37.89121,
+      "rotationY": 16.85351,
+      "rotationZ": -26.71472,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-c-33",
+      "from": [
+        8.773,
+        9,
+        10.44
+      ],
+      "to": [
+        16.867,
+        14.184,
+        10.44
+      ],
+      "rotationOrigin": [
+        12.82,
+        9.08,
+        10.44
+      ],
+      "rotationX": 127.80637,
+      "rotationY": 47.8781,
+      "rotationZ": -123.28865,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-d-34",
+      "from": [
+        8.652,
+        10.96,
+        4.26
+      ],
+      "to": [
+        15.468,
+        15.952,
+        4.26
+      ],
+      "rotationOrigin": [
+        12.06,
+        11.04,
+        4.26
+      ],
+      "rotationX": 148.98458,
+      "rotationY": 1.71424,
+      "rotationZ": -164.96962,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-d-35",
+      "from": [
+        7.4805,
+        10.96,
+        4.26
+      ],
+      "to": [
+        16.6395,
+        16.24,
+        4.26
+      ],
+      "rotationOrigin": [
+        12.06,
+        11.04,
+        4.26
+      ],
+      "rotationX": 82.64482,
+      "rotationY": 50.614,
+      "rotationZ": -92.51841,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-e-36",
+      "from": [
+        3.55225,
+        12.38,
+        3.16
+      ],
+      "to": [
+        10.68775,
+        17.66,
+        3.16
+      ],
+      "rotationOrigin": [
+        7.12,
+        12.46,
+        3.16
+      ],
+      "rotationX": 146.53778,
+      "rotationY": 28.44742,
+      "rotationZ": -178.52396,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            36,
+            36,
+            60,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-e-37",
+      "from": [
+        2.86,
+        12.38,
+        3.16
+      ],
+      "to": [
+        11.38,
+        17.372,
+        3.16
+      ],
+      "rotationOrigin": [
+        7.12,
+        12.46,
+        3.16
+      ],
+      "rotationX": 140.0054,
+      "rotationY": -23.86033,
+      "rotationZ": 153.25495,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-f-38",
+      "from": [
+        4.4265,
+        11.2,
+        13.4
+      ],
+      "to": [
+        12.7335,
+        17.056,
+        13.4
+      ],
+      "rotationOrigin": [
+        8.58,
+        11.28,
+        13.4
+      ],
+      "rotationX": 28.83129,
+      "rotationY": 13.21017,
+      "rotationZ": 15.83017,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "uv": [
+        0,
+        0
+      ],
+      "children": [],
+      "stepParentName": "Bell-pepper-redRoot",
+      "name": "Sprig-f-39",
+      "from": [
+        5.01225,
+        11.2,
+        13.4
+      ],
+      "to": [
+        12.14775,
+        16.48,
+        13.4
+      ],
+      "rotationOrigin": [
+        8.58,
+        11.28,
+        13.4
+      ],
+      "rotationX": 24.59382,
+      "rotationY": -30.56159,
+      "rotationZ": 13.10106,
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            4,
+            36,
+            28,
+            60
+          ],
+          "autoUv": false,
+          "windMode": [
+            0,
+            7,
+            7,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

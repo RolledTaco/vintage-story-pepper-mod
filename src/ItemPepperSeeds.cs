@@ -1,93 +1,75 @@
+using System;
+using System.Linq;
+using Vintagestory.API.Client;
 using Vintagestory.API.Common;
+using Vintagestory.API.Config;
 using Vintagestory.API.MathTools;
+using Vintagestory.API.Server;
 
 namespace PepperMod
 {
     public class ItemPepperSeeds : Item
     {
-        public override void OnHeldInteractStart(
-            ItemSlot slot,
-            EntityAgent byEntity,
-            BlockSelection blockSel,
-            EntitySelection entitySel,
-            bool firstEvent,
-            ref EnumHandHandling handling)
-        {
-            if (blockSel == null || byEntity == null)
-            {
-                base.OnHeldInteractStart(slot, byEntity, blockSel, entitySel, firstEvent, ref handling);
-                return;
-            }
+        public override WorldInteraction[] GetHeldInteractionHelp(ItemSlot inSlot) =>
+            new[] { new WorldInteraction { ActionLangCode = "peppermod:help-plant", MouseButton = EnumMouseButton.Right } }
+                .Concat(base.GetHeldInteractionHelp(inSlot) ?? Array.Empty<WorldInteraction>()).ToArray();
 
-            if (byEntity.Controls != null && byEntity.Controls.ShiftKey)
+        public override void OnHeldInteractStart(ItemSlot slot, EntityAgent byEntity, BlockSelection blockSel,
+            EntitySelection entitySel, bool firstEvent, ref EnumHandHandling handling)
+        {
+            // GroundStorable uses the remappable interaction modifier, not the movement action Sneak.
+            if (blockSel?.Position == null || byEntity is not EntityPlayer player || player.Controls?.ShiftKey == true)
             {
                 base.OnHeldInteractStart(slot, byEntity, blockSel, entitySel, firstEvent, ref handling);
                 return;
             }
 
             handling = EnumHandHandling.PreventDefault;
-
-            IWorldAccessor world = byEntity.World;
-            if (world.Side != EnumAppSide.Server)
+            if (!firstEvent || player.World.Side != EnumAppSide.Server || player.Player == null) return;
+            if (!TryPlant(player.World, player.Player, slot, blockSel, out string reason)
+                && reason != null && reason != "claimed" && player.Player is IServerPlayer serverPlayer)
             {
-                return;
+                string key = "peppermod:plant-" + reason;
+                serverPlayer.SendIngameError(key, Lang.GetL(serverPlayer.LanguageCode, key));
+            }
+        }
+
+        public bool TryPlant(IWorldAccessor world, IPlayer player, ItemSlot slot, BlockSelection ground, out string reason)
+        {
+            reason = null;
+            if (world.Side != EnumAppSide.Server || player == null || ground?.Position == null || slot?.Empty != false
+                || slot.Itemstack.Item != this || !Code.Path.StartsWith("seeds-", StringComparison.Ordinal)) return false;
+            if (ground.Face != BlockFacing.UP) { reason = "face"; return false; }
+
+            if (!world.Claims.TryAccess(player, ground.Position, EnumBlockAccessFlags.BuildOrBreak))
+            {
+                reason = "claimed";
+                return false;
             }
 
-            if (blockSel.Face != BlockFacing.UP)
+            string type = PepperVarieties.PlantFor(Code.Path.Substring("seeds-".Length), world.Rand);
+            if (world.GetBlock(new AssetLocation(Code.Domain, "crop-" + type + "-1")) is not BlockPerennialPepperPlant plant
+                || plant.BlockId == 0) { reason = "missing"; return false; }
+
+            var selection = ground.Clone();
+            selection.Position = ground.Position.UpCopy();
+            selection.DidOffset = true;
+            if (!plant.TryPlaceBlock(world, player, slot.Itemstack, selection, ref reason)
+                || world.BlockAccessor.GetBlock(selection.Position).BlockId != plant.BlockId)
             {
-                return;
+                if (reason is not ("ground" or "fluid" or "claimed")) reason = "space";
+                return false;
             }
 
-            BlockPos plantPos = blockSel.Position.AddCopy(BlockFacing.UP);
-            Block targetBlock = world.BlockAccessor.GetBlock(plantPos);
-
-            if (targetBlock.Replaceable < 6000 || !CanPlantOn(world, plantPos.DownCopy()))
-            {
-                return;
-            }
-
-            string pepperType = GetPepperType(slot.Itemstack.Collectible.Code.Path);
-            Block plantBlock = world.GetBlock(new AssetLocation("peppermod", "crop-" + pepperType + "-1"));
-
-            if (plantBlock == null || plantBlock.Id == 0)
-            {
-                world.Logger.Warning("Pepper Mod: Could not find block crop-{0}-1", pepperType);
-                return;
-            }
-
-            world.BlockAccessor.SetBlock(plantBlock.BlockId, plantPos, slot.Itemstack);
-            world.BlockAccessor.TriggerNeighbourBlockUpdate(plantPos);
-
-            EntityPlayer player = byEntity as EntityPlayer;
-            bool isCreative = player != null && player.Player != null &&
-                player.Player.WorldData.CurrentGameMode == EnumGameMode.Creative;
-
-            if (!isCreative)
+            if (player.WorldData.CurrentGameMode != EnumGameMode.Creative)
             {
                 slot.TakeOut(1);
                 slot.MarkDirty();
             }
-        }
 
-        private static string GetPepperType(string itemPath)
-        {
-            const string prefix = "seeds-";
-            if (itemPath.StartsWith(prefix))
-            {
-                return itemPath.Substring(prefix.Length);
-            }
-
-            return itemPath;
-        }
-
-        private static bool CanPlantOn(IWorldAccessor world, BlockPos groundPos)
-        {
-            Block groundBlock = world.BlockAccessor.GetBlock(groundPos);
-            string path = groundBlock.Code == null ? "" : groundBlock.Code.Path;
-
-            return path.Contains("farmland") ||
-                   path.Contains("soil") ||
-                   path.Contains("compost");
+            world.BlockAccessor.TriggerNeighbourBlockUpdate(selection.Position);
+            if (plant.Sounds?.Place != null) world.PlaySoundAt(plant.Sounds.Place, selection.Position, 0);
+            return true;
         }
     }
 }

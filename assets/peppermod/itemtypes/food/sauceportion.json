@@ -1,0 +1,58 @@
+{
+  "code": "sauceportion",
+  "class": "ItemPepperSauce",
+  "matterState": "liquid",
+  "attributes": {
+    "handbook": {
+      "extraSections": [
+        {
+          "title": "peppermod:sauce-title",
+          "text": "peppermod:sauce-method"
+        },
+        {
+          "title": "peppermod:bottles-title",
+          "text": "peppermod:bottles-method"
+        }
+      ]
+    },
+    "waterTightContainerProps": {
+      "containable": true,
+      "itemsPerLitre": 100,
+      "texture": {
+        "base": "peppermod:block/food/sauce/brick"
+      },
+      "isOpaque": true,
+      "allowSpill": false
+    }
+  },
+  "shape": {
+    "base": "game:item/liquid"
+  },
+  "texture": {
+    "base": "block/food/sauce/ink"
+  },
+  "guiTransform": {
+    "translation": { "x": 0, "y": 1, "z": 0 },
+    "rotation": { "x": 123, "y": -33, "z": -13 },
+    "origin": { "x": 0.5, "y": 0, "z": 0.5 },
+    "scale": 1.4
+  },
+  "maxstacksize": 5000,
+  "materialDensity": 570,
+  "transitionableProps": [
+    {
+      "type": "Perish",
+      "freshHours": {
+        "avg": 2880
+      },
+      "transitionHours": {
+        "avg": 168
+      },
+      "transitionedStack": {
+        "type": "item",
+        "code": "game:rot"
+      },
+      "transitionRatio": 0.02
+    }
+  ]
+}
