@@ -3,10 +3,19 @@
     <TargetFramework>net10.0</TargetFramework>
     <OutputType>Library</OutputType>
     <AssemblyName>peppermod</AssemblyName>
-    <Version>1.0.0</Version>
+    <Authors>RolledTaco</Authors>
+    <Company>$(Authors)</Company>
+    <Version>1.0.1</Version>
     <RootNamespace>PepperMod</RootNamespace>
     <Nullable>disable</Nullable>
     <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <!-- Keep the local PDB path and checkout revision out of distributed DLLs. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(VINTAGE_STORY)' == ''">
@@ -46,6 +55,10 @@
     </Reference>
     <Reference Include="cairo-sharp">
       <HintPath>$(VintageStoryInstall)\Lib\cairo-sharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="SkiaSharp">
+      <HintPath>$(VintageStoryInstall)\Lib\SkiaSharp.dll</HintPath>
       <Private>false</Private>
     </Reference>
   </ItemGroup>

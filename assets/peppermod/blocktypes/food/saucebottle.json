@@ -30,6 +30,12 @@
     },
     "ink": {
       "base": "block/food/sauce/ink"
+    },
+    "clear": {
+      "base": "game:block/glass/plain"
+    },
+    "edge": {
+      "base": "game:block/glass/quartzglass"
     }
   },
   "behaviors": [
@@ -38,12 +44,12 @@
       "properties": {
         "layout": "Quadrants",
         "collisionBox": {
-          "x1": 0.34375,
+          "x1": 0.367,
           "y1": 0,
-          "z1": 0.34375,
-          "x2": 0.65625,
-          "y2": 0.72,
-          "z2": 0.65625
+          "z1": 0.378,
+          "x2": 0.633,
+          "y2": 0.615,
+          "z2": 0.622
         }
       }
     },
@@ -73,7 +79,7 @@
         "y": 0,
         "z": 0.5
       },
-      "scale": 1
+      "scale": 0.86
     },
     "onDisplayTransform": {
       "origin": {
@@ -81,14 +87,14 @@
         "y": 0,
         "z": 0.5
       },
-      "scale": 1
+      "scale": 0.86
     },
     "shelvable": true,
     "displayable": {
       "shelf": {
         "size": {
           "width": 5,
-          "height": 12,
+          "height": 10,
           "length": 5
         },
         "randYRotAngle": 4
@@ -121,20 +127,20 @@
     "all": false
   },
   "collisionbox": {
-    "x1": 0.34375,
+    "x1": 0.367,
     "y1": 0,
-    "z1": 0.34375,
-    "x2": 0.65625,
-    "y2": 0.72,
-    "z2": 0.65625
+    "z1": 0.378,
+    "x2": 0.633,
+    "y2": 0.615,
+    "z2": 0.622
   },
   "selectionbox": {
-    "x1": 0.34375,
+    "x1": 0.367,
     "y1": 0,
-    "z1": 0.34375,
-    "x2": 0.65625,
-    "y2": 0.72,
-    "z2": 0.65625
+    "z1": 0.378,
+    "x2": 0.633,
+    "y2": 0.615,
+    "z2": 0.622
   },
   "guiTransform": {
     "rotation": {
@@ -147,7 +153,7 @@
       "y": 0.36,
       "z": 0.5
     },
-    "scale": 1.16,
+    "scale": 1.08,
     "translation": {
       "x": 0,
       "y": 0.13,
@@ -165,7 +171,7 @@
       "y": 12,
       "z": 0
     },
-    "scale": 0.68
+    "scale": 0.585
   },
   "groundTransform": {
     "origin": {
@@ -173,6 +179,6 @@
       "y": 0,
       "z": 0.5
     },
-    "scale": 2.25
+    "scale": 1.94
   }
 }

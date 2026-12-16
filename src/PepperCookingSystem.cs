@@ -6,6 +6,7 @@ using Newtonsoft.Json.Linq;
 using Vintagestory.API.Common;
 using Vintagestory.API.Config;
 using Vintagestory.API.Datastructures;
+using Vintagestory.API.MathTools;
 using Vintagestory.GameContent;
 
 namespace PepperMod
@@ -67,6 +68,9 @@ namespace PepperMod
             Install(typeof(BlockEntityQuern), "grindInput", typeof(void), Type.EmptyTypes,
                 new HarmonyMethod(typeof(PepperGrindingPatch), nameof(PepperGrindingPatch.After)),
                 new HarmonyMethod(typeof(PepperGrindingPatch), nameof(PepperGrindingPatch.Before)));
+            foreach (string method in new[] { nameof(BlockEntityGroundStorage.GetSelectionBoxes), nameof(BlockEntityGroundStorage.GetCollisionBoxes) })
+                Install(typeof(BlockEntityGroundStorage), method, typeof(Cuboidf[]), Type.EmptyTypes,
+                    new HarmonyMethod(typeof(BottleStorage), nameof(BottleStorage.AlignBoxes)));
             SauceCooking.Install(harmony, logger);
         }
 

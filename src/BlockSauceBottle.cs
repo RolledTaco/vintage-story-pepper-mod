@@ -56,8 +56,19 @@ namespace PepperMod
                 dsc.AppendLine(Lang.Get("peppermod:sauce-season-hint", MealSeasoning.Sauce.Description));
             }
             else base.GetHeldItemInfo(slot, dsc, world, withDebugInfo);
-            if (api is ICoreClientAPI client && client.Input.GetHotKeyByCode(LabelSystem.Hotkey)?.CurrentMapping is { } keys)
-                dsc.AppendLine(Lang.Get("peppermod:label-hint", keys.ToString()));
+            dsc.AppendLine(Lang.Get("peppermod:label-hint"));
+        }
+
+        public override WorldInteraction[] GetHeldInteractionHelp(ItemSlot inSlot)
+        {
+            var help = base.GetHeldInteractionHelp(inSlot);
+            foreach (var action in help)
+            {
+                if (action.HotKeyCode != "ctrl" || action.ActionLangCode != "heldhelp-empty") continue;
+                action.ActionLangCode = "peppermod:label-open";
+                action.ShouldApply = null;
+            }
+            return help;
         }
 
         public override void GetContentInfo(ItemSlot inSlot, StringBuilder dsc, IWorldAccessor world)
@@ -76,6 +87,15 @@ namespace PepperMod
         public override void OnHeldInteractStart(ItemSlot slot, EntityAgent byEntity, BlockSelection blockSel,
             EntitySelection entitySel, bool firstEvent, ref EnumHandHandling handling)
         {
+            // Consume Ctrl on both sides before the liquid container can spill or drink.
+            if (byEntity.Controls.CtrlKey)
+            {
+                handling = EnumHandHandling.PreventDefault;
+                byEntity.Attributes.SetBool(MealSeasoning.Interacting, true);
+                if (firstEvent && byEntity.Api is ICoreClientAPI client)
+                    client.ModLoader.GetModSystem<LabelSystem>()?.RequestEdit(client);
+                return;
+            }
             if (MealSeasoning.TryInteract(slot, byEntity, blockSel, ref handling)) return;
             base.OnHeldInteractStart(slot, byEntity, blockSel, entitySel, firstEvent, ref handling);
         }

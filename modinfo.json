@@ -6,7 +6,7 @@
                     "RolledTaco"
                 ],
     "description":  "Grow eight varieties of perennial peppers, preserve your harvest, and make custom hot sauces with labels you draw yourself.",
-    "version":  "1.0.0",
+    "version":  "1.0.1",
     "dependencies":  {
                          "game":  "",
                          "survival": ""

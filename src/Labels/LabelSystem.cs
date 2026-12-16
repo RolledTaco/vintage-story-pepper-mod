@@ -31,7 +31,6 @@ namespace PepperMod
     public sealed class LabelSystem : ModSystem
     {
         private const string Channel = "peppermod:labels";
-        internal const string Hotkey = "peppermod-label";
         private ICoreServerAPI server;
         private IClientNetworkChannel channel;
         private IServerNetworkChannel serverChannel;
@@ -90,15 +89,15 @@ namespace PepperMod
                 dialog = new LabelDialog(api, design, label => channel.SendPacket(LabelMessage.From(msg.Slot, msg.Session, label)));
                 dialog.TryOpen();
             });
-            api.Input.RegisterHotKey(Hotkey, Lang.Get("peppermod:label-open"), GlKeys.L, HotkeyType.GUIOrOtherControls);
-            api.Input.SetHotKeyHandler(Hotkey, _ => {
-                if (dialog?.IsOpened() == true || api.World?.Player?.InventoryManager is not { } inv
-                    || inv.ActiveHotbarSlot?.Itemstack?.Block is not BlockSauceBottle) return false;
-                if (inv.ActiveHotbarSlot.StackSize != 1 || !channel.Connected)
-                    api.TriggerIngameError(this, Hotkey, Lang.Get("peppermod:label-need"));
-                else channel.SendPacket(new LabelMessage { Slot = inv.ActiveHotbarSlotNumber });
-                return true;
-            });
+        }
+
+        internal void RequestEdit(ICoreClientAPI api)
+        {
+            if (dialog?.IsOpened() == true || api.World?.Player?.InventoryManager is not { } inv
+                || inv.ActiveHotbarSlot?.Itemstack?.Block is not BlockSauceBottle) return;
+            if (inv.ActiveHotbarSlot.StackSize != 1 || channel?.Connected != true)
+                api.TriggerIngameError(this, "peppermod-label", Lang.Get("peppermod:label-need"));
+            else channel.SendPacket(new LabelMessage { Slot = inv.ActiveHotbarSlotNumber });
         }
 
         public override void Dispose()

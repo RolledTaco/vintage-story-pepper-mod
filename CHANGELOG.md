@@ -2,6 +2,13 @@
 
 ## Releases
 
+### 1.0.1 - Sauce bottle fixes
+
+- Hold one sauce bottle and use Ctrl + right-click to edit its label. This replaces the L shortcut and takes priority over drinking, spilling and seasoning. Shift + right-click still places the bottle.
+- Fixed blank artwork on placed bottles. Existing drawings and text use the same saved data; no need to redraw them.
+- Made the bottle smaller, replaced the heavy green bands with translucent glass, and closed the gap between the body and neck. Capacity is unchanged at 300 mL.
+- Fixed selection and collision so they follow the bottle in each ground-storage position instead of staying in the middle of the block.
+
 ### 1.0.0 - From Seed to Sauce
 
 **Garden**
